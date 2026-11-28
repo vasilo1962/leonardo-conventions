@@ -28,3 +28,17 @@
 .exercise-previous{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;padding:0;border:1px solid #b8c9d4;border-radius:6px;background:#f3f8fc;color:#0a3c6a;font-size:22px;line-height:1}
 .exercise-previous:disabled{opacity:.4;cursor:default}
 .exercise-previous:enabled:hover{background:#e7eef3}
+
+/* Compact success feedback with an optional explanation. */
+.exercise-feedback.correct{background:#effae8;border-color:#b6dca2;border-inline-start:.25em solid #4c8c20;padding:1em 1.2em}
+.exercise-feedback.correct #feedback-title{display:flex;align-items:center;gap:.5em;color:#285c13;margin-bottom:.65em}
+.feedback-check{display:inline-flex;align-items:center;justify-content:center;background:#4c8c20;color:#fff;border-radius:50%;width:1.5em;height:1.5em;font-size:.85em;flex:none}
+.exercise-feedback.correct #next-exercise{background:#36751b;border-color:#285c13;box-shadow:0 .18em 0 #245510}
+.feedback-details{margin:0 0 .8em}
+.feedback-details summary{cursor:pointer;color:#285c13;font-weight:600;width:fit-content;padding:.25em 0}
+.feedback-details summary:focus-visible{outline:.15em solid #0a3c6a;outline-offset:.15em}
+.feedback-details p{margin:.5em 0 0}
+.exercise-bidding button.correct-call:disabled{color:#245510!important;background:#d8f6b9;box-shadow:inset 0 0 0 .09em #43841b}
+.success-pulse{animation:answer-success .65s ease-out}
+@keyframes answer-success{0%{background:#fff;box-shadow:inset 0 0 0 .09em #43841b}40%{background:#a8e96f;box-shadow:inset 0 0 0 .14em #43841b}100%{background:#d8f6b9;box-shadow:inset 0 0 0 .09em #43841b}}
+@media(prefers-reduced-motion:reduce){.success-pulse{animation:none}}

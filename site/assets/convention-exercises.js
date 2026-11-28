@@ -94,6 +94,12 @@ function initializeExercises() {
   const bidding = $('#exercise-bidding');
   const feedback = $('#exercise-feedback');
   const summary = $('#exercise-summary');
+  const whyLabels = {el:'Γιατί;',en:'Why?',fr:'Pourquoi ?',nl:'Waarom?',zh:'为什么？',it:'Perché?',de:'Warum?',sv:'Varför?',da:'Hvorfor?',no:'Hvorfor?',pl:'Dlaczego?',ja:'なぜ？',he:'למה?',es:'¿Por qué?',pt:'Por quê?',hi:'क्यों?',tr:'Neden?',ru:'Почему?',fi:'Miksi?',cs:'Proč?',is:'Hvers vegna?',hu:'Miért?',id:'Mengapa?',ar:'لماذا؟',th:'ทำไม?',ko:'왜일까요?'};
+  const explanationDetails = node('details', {class:'feedback-details'});
+  const explanationToggle = node('summary', {}, whyLabels[document.documentElement.lang] || whyLabels.en);
+  explanationDetails.append(explanationToggle, $('#feedback-explanation'));
+  feedback.insertBefore(explanationDetails, $('#next-exercise'));
+
   let announceTimer;
   const voiceEnabled = () => document.documentElement.dataset.voiceMode === 'true';
   const answerSounds = createAnswerSounds();
@@ -172,10 +178,11 @@ function initializeExercises() {
     answerSounds.play(call === question.answer);
     showFeedback(question, call);
     drawBidding(question, call);
+    if (call === question.answer) bidding.querySelector('.correct-call')?.classList.add('success-pulse');
     $('.turn-label').textContent = t('answered', 'Απάντησες');
     if (voiceEnabled()) {
       feedback.tabIndex = -1;
-      feedback.setAttribute('aria-label', `${callSpeech(call)}. ${call === question.answer ? t('correct', 'Σωστά.') : t('rightBid', 'Η σωστή αγορά είναι ') + callSpeech(question.answer) + '.'} ${question.explanation}`);
+      feedback.setAttribute('aria-label', `${callSpeech(call)}. ${call === question.answer ? t('correct', 'Σωστά.') : t('rightBid', 'Η σωστή αγορά είναι ') + callSpeech(question.answer) + '.'} ${call === question.answer ? '' : question.explanation}`);
       feedback.focus({ preventScroll: true });
     } else $('#next-exercise').focus({ preventScroll: true });
     feedback.scrollIntoView({ block: 'nearest', behavior: 'instant' });
@@ -191,6 +198,10 @@ function initializeExercises() {
     const correct = call === question.answer;
     feedback.classList.toggle('correct', correct);
     $('#feedback-title').textContent = correct ? t('correct', 'Σωστά!') : t('rightBid', 'Η σωστή αγορά είναι ') + callLabel(question.answer);
+    if (correct) $('#feedback-title').prepend(node('span', {class:'feedback-check', 'aria-hidden':'true'}, '✓'));
+    $('#feedback-answer').hidden = correct;
+    explanationDetails.open = !correct;
+    explanationToggle.hidden = !correct;
     $('#feedback-answer').textContent = t('choice', 'Η επιλογή σου: ') + callLabel(call) + '.';
     $('#feedback-explanation').textContent = question.explanation;
     if (question.lessonLink) {
@@ -208,6 +219,7 @@ function initializeExercises() {
       const button = node('button', { type: 'button', 'data-call': call, 'aria-label': callSpeech(call) });
       button.disabled = selected !== null || !allowed.includes(call);
       if (selected === call) button.classList.add('selected-call');
+      if (selected === question.answer && selected === call) button.classList.add('correct-call');
       if (contractRank(call) >= 0) {
         button.style.color = COLORS[call.slice(1)];
         button.append(document.createTextNode(call[0]));
