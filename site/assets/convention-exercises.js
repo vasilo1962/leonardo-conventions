@@ -151,7 +151,6 @@ function initializeExercises() {
     const head = node('thead'); const headings = node('tr');
     for (const seat of SEATS) {
       const heading = node('th', { scope: 'col' }, positions[seat]);
-      heading.append(node('span', {}, seat === 'S' ? t('you', 'Εσύ') : seat === 'N' ? t('partner', 'Συμπαίκτης') : t('opponent', 'Αντίπαλος')));
       headings.append(heading);
     }
     head.append(headings); auction.append(head); const body = node('tbody');

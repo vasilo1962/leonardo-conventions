@@ -70,3 +70,9 @@
 .mistake-nudge{animation:answer-nudge .32s ease-out}
 @keyframes answer-nudge{0%,100%{transform:translateX(0)}30%{transform:translateX(-.06em)}65%{transform:translateX(.06em)}}
 @media(prefers-reduced-motion:reduce){.mistake-nudge{animation:none}}
+
+/* Agreed proportional auction typography, shared by every exercise. */
+.exercise-auction{--auction-type-unit:1vh}
+.exercise-auction th{font-size:calc(var(--auction-type-unit)*2);font-weight:650}
+.exercise-auction td{font-size:calc(var(--auction-type-unit)*3);font-weight:700}
+@media(max-width:767px){.exercise-auction{--auction-type-unit:2vw}}
