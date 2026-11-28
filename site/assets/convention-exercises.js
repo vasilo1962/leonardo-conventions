@@ -95,11 +95,15 @@ function initializeExercises() {
   const feedback = $('#exercise-feedback');
   const summary = $('#exercise-summary');
   const whyLabels = {el:'Γιατί;',en:'Why?',fr:'Pourquoi ?',nl:'Waarom?',zh:'为什么？',it:'Perché?',de:'Warum?',sv:'Varför?',da:'Hvorfor?',no:'Hvorfor?',pl:'Dlaczego?',ja:'なぜ？',he:'למה?',es:'¿Por qué?',pt:'Por quê?',hi:'क्यों?',tr:'Neden?',ru:'Почему?',fi:'Miksi?',cs:'Proč?',is:'Hvers vegna?',hu:'Miért?',id:'Mengapa?',ar:'لماذا؟',th:'ทำไม?',ko:'왜일까요?'};
-  const explanationDetails = node('details', {class:'feedback-details'});
-  const explanationToggle = node('summary', {}, whyLabels[document.documentElement.lang] || whyLabels.en);
-  explanationDetails.append(explanationToggle, $('#feedback-explanation'));
-  feedback.insertBefore(explanationDetails, $('#next-exercise'));
-
+  const explanationToggle = node('button', {type:'button', class:'feedback-why', 'aria-expanded':'false', 'aria-controls':'feedback-explanation'}, whyLabels[document.documentElement.lang] || whyLabels.en);
+  const feedbackRow = node('div', {class:'feedback-row'});
+  feedbackRow.append($('#feedback-title'), explanationToggle, $('#next-exercise'));
+  feedback.prepend(feedbackRow);
+  explanationToggle.addEventListener('click', () => {
+    const expanded = explanationToggle.getAttribute('aria-expanded') === 'true';
+    explanationToggle.setAttribute('aria-expanded', String(!expanded));
+    $('#feedback-explanation').hidden = expanded;
+  });
   let announceTimer;
   const voiceEnabled = () => document.documentElement.dataset.voiceMode === 'true';
   const answerSounds = createAnswerSounds();
@@ -179,6 +183,7 @@ function initializeExercises() {
     showFeedback(question, call);
     drawBidding(question, call);
     if (call === question.answer) bidding.querySelector('.correct-call')?.classList.add('success-pulse');
+    else bidding.querySelector('.selected-call')?.classList.add('mistake-nudge');
     $('.turn-label').textContent = t('answered', 'Απάντησες');
     if (voiceEnabled()) {
       feedback.tabIndex = -1;
@@ -197,10 +202,13 @@ function initializeExercises() {
     feedback.hidden = false;
     const correct = call === question.answer;
     feedback.classList.toggle('correct', correct);
+    feedback.classList.toggle('incorrect', !correct);
     $('#feedback-title').textContent = correct ? t('correct', 'Σωστά!') : t('rightBid', 'Η σωστή αγορά είναι ') + callLabel(question.answer);
-    if (correct) $('#feedback-title').prepend(node('span', {class:'feedback-check', 'aria-hidden':'true'}, '✓'));
+    $('#feedback-title').prepend(node('span', {class:'feedback-check', 'aria-hidden':'true'}, correct ? '✓' : '✕'));
     $('#feedback-answer').hidden = correct;
-    explanationDetails.open = !correct;
+    $('#feedback-explanation').hidden = correct;
+    explanationToggle.setAttribute('aria-expanded', 'false');
+    feedback.removeAttribute('aria-label');
     explanationToggle.hidden = !correct;
     $('#feedback-answer').textContent = t('choice', 'Η επιλογή σου: ') + callLabel(call) + '.';
     $('#feedback-explanation').textContent = question.explanation;
@@ -219,7 +227,7 @@ function initializeExercises() {
       const button = node('button', { type: 'button', 'data-call': call, 'aria-label': callSpeech(call) });
       button.disabled = selected !== null || !allowed.includes(call);
       if (selected === call) button.classList.add('selected-call');
-      if (selected === question.answer && selected === call) button.classList.add('correct-call');
+      if (selected !== null && question.answer === call) button.classList.add('correct-call');
       if (contractRank(call) >= 0) {
         button.style.color = COLORS[call.slice(1)];
         button.append(document.createTextNode(call[0]));
