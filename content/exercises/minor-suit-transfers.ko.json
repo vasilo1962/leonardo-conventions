@@ -1,0 +1,747 @@
+{
+  "title": "마이너 수트 Transfer",
+  "language": "ko",
+  "route": "ko/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "1NT에 응답",
+    "response": "수락 및 지속",
+    "overcallQuestion": "무엇을 비드하나요?",
+    "responseQuestion": "무엇을 비드하나요?",
+    "description": "1NT 후 마이너 수트 Transfer: 억셉트, 슈퍼 억셉트, 약한 손·게임 점수·슬램 관심에 따른 후속 비드. 이론, 예시와 연습.",
+    "agreements": "간섭 없이 1NT, 15–17 HCP 열기. 이번 강의에서 계약을 활용하세요.",
+    "locale": {
+      "exercises": "연습",
+      "back": "수업으로 돌아가기",
+      "eyebrow": "연습",
+      "intro": "자신의 핸드만 보입니다. 비딩 박스에서 비드를 선택하세요.",
+      "type": "연습 유형",
+      "previous": "이전 문제",
+      "exercise": "문제",
+      "correctCount": "정답",
+      "vulnerability": "양쪽 논벌너러블",
+      "table": "연습 테이블",
+      "question": "무엇을 비드하나요?",
+      "hand": "당신의 핸드, 13장",
+      "you": "당신",
+      "south": "남",
+      "turn": "당신 차례",
+      "result": "결과",
+      "next": "다음 문제",
+      "completed": "그룹 완료",
+      "restart": "같은 핸드 다시 풀기",
+      "return": "수업으로 돌아가기",
+      "noscript": "대화형 연습에는 JavaScript가 필요합니다.",
+      "footer": "컨벤션 연습",
+      "pass": "패스",
+      "double": "더블",
+      "redouble": "리더블",
+      "auction": "지금까지의 비드",
+      "partner": "파트너",
+      "opponent": "상대",
+      "noBid": "이번 라운드 비드 없음",
+      "answered": "응답 완료",
+      "correct": "정답!",
+      "rightBid": "올바른 비드",
+      "choice": "선택한 비드",
+      "seeResult": "결과 보기",
+      "bidLevels": "1부터 7까지 비드",
+      "actions": "패스, 더블, 리더블",
+      "groupDone": "그룹 완료",
+      "points": "점",
+      "alreadyAnswered": "이미 응답했습니다.",
+      "overcall": "1NT에 응답",
+      "response": "수락 및 지속"
+    },
+    "suitNames": {
+      "S": "스페이드",
+      "H": "하트",
+      "D": "다이아몬드",
+      "C": "클럽",
+      "NT": "노트럼프"
+    },
+    "rankNames": {
+      "A": "에이스",
+      "K": "킹",
+      "Q": "퀸",
+      "J": "잭",
+      "T": "텐"
+    },
+    "positions": {
+      "W": "서",
+      "N": "북",
+      "E": "동",
+      "S": "남"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. 올바른 비드: 2♠. 약한 손으로 Transfer를 하려면 6장 이상이 필요하며, 3레벨 마이너에서 멈추는 것이 목표입니다. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. 올바른 비드: 2NT. 약한 손으로 Transfer를 하려면 6장 이상이 필요하며, 3레벨 마이너에서 멈추는 것이 목표입니다. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. 올바른 비드: 2♠. 약한 손으로 Transfer를 하려면 6장 이상이 필요하며, 3레벨 마이너에서 멈추는 것이 목표입니다. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. 올바른 비드: 2NT. 약한 손으로 Transfer를 하려면 6장 이상이 필요하며, 3레벨 마이너에서 멈추는 것이 목표입니다. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. 올바른 비드: 2♠. Transfer는 점수를 제한하지 않습니다. 강한 손이면 5장 이상으로 슬램 탐색을 시작할 수 있습니다."
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. 올바른 비드: 2NT. Transfer는 점수를 제한하지 않습니다. 강한 손이면 5장 이상으로 슬램 탐색을 시작할 수 있습니다."
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. 올바른 비드: 2♠. Transfer는 점수를 제한하지 않습니다. 강한 손이면 5장 이상으로 슬램 탐색을 시작할 수 있습니다. 3♥. 3레벨 새 메이저는 그 수트의 싱글턴이나 보이드를 나타내는 게임 포싱입니다. 내추럴 수트나 단순 스토퍼가 아닙니다."
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. 올바른 비드: 2NT. Transfer는 점수를 제한하지 않습니다. 강한 손이면 5장 이상으로 슬램 탐색을 시작할 수 있습니다. 3♠. 3레벨 새 메이저는 그 수트의 싱글턴이나 보이드를 나타내는 게임 포싱입니다. 내추럴 수트나 단순 스토퍼가 아닙니다."
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. 올바른 비드: 패스. 약한 5장 마이너로는 부족합니다. 1NT에 패스합니다. 1NT."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "파트너가 1NT로 오픈하고 동이 패스합니다. 어떻게 응답하나요?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. 올바른 비드: 3NT. 균형형 손에 게임 점수가 있고 4장 메이저가 없으면 바로 3NT를 비드합니다."
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. 올바른 비드: 3♣. 모든 조건을 충족합니다. 최대 점수, 3장 이상 서포트, A·K·Q 중 하나입니다."
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. 올바른 비드: 3♦. 모든 조건을 충족합니다. 최대 점수, 3장 이상 서포트, A·K·Q 중 하나입니다."
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. 올바른 비드: 2NT. 최대 점수만으로는 부족합니다. 필요한 서포트가 없으므로 중간 비드를 합니다."
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. 올바른 비드: 3♣. 서포트가 있어도 최대 점수가 아니면 부족합니다. 중간 비드 후 파트너가 3레벨 마이너로 완성하면 패스합니다. 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. 올바른 비드: 패스. 약한 손은 패스합니다. 슈퍼 억셉트가 게임을 강제하지는 않습니다. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. 올바른 비드: 3♦. 중간 응답은 인위적이므로 패스할 수 없습니다. 마이너로 Transfer를 완성하여 플레이합니다. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. 올바른 비드: 3♥. 3레벨 새 메이저는 그 수트의 싱글턴이나 보이드를 나타내는 게임 포싱입니다. 내추럴 수트나 단순 스토퍼가 아닙니다."
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. 올바른 비드: 3♠. 3레벨 새 메이저는 그 수트의 싱글턴이나 보이드를 나타내는 게임 포싱입니다. 내추럴 수트나 단순 스토퍼가 아닙니다. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. 올바른 비드: 3NT. KQJxxx가 Axx 이상과 마주하면 4–0 분포에도 6트릭이 있습니다. 3NT를 비드합니다."
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. 올바른 비드: 4♦. 4레벨 마이너는 내추럴 슬램 트라이이며 게임 포싱입니다. Minorwood나 에이스 질문이 아니고, 슈퍼 억셉트도 필수가 아닙니다. 3♣."
+    }
+  ]
+}

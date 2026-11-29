@@ -1,0 +1,747 @@
+{
+  "title": "Transfer para os menores",
+  "language": "pt",
+  "route": "pt/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "Respondo a 1ST",
+    "response": "Aceitação e continuações",
+    "overcallQuestion": "O que marcas?",
+    "responseQuestion": "O que marcas?",
+    "description": "Transfer para os menores após 1ST: aceitação, superaceitação e continuações com mão fraca, valores de manga ou interesse em cheleme. Teoria e exercícios.",
+    "agreements": "Abertura 1ST, 15–17 HCP, sem interferência. Use os acordos nesta lição.",
+    "locale": {
+      "exercises": "Exercícios",
+      "back": "Voltar à lição",
+      "eyebrow": "EXERCÍCIOS",
+      "intro": "Vês apenas a tua mão. Escolhe a voz no bidding box.",
+      "type": "Tipo de exercício",
+      "previous": "Exercício anterior",
+      "exercise": "Exercício",
+      "correctCount": "Certas",
+      "vulnerability": "Ninguém vulnerável",
+      "table": "Mesa de exercício",
+      "question": "O que marcas?",
+      "hand": "A tua mão, 13 cartas",
+      "you": "Tu",
+      "south": "Sul",
+      "turn": "A tua vez",
+      "result": "Resultado",
+      "next": "Exercício seguinte",
+      "completed": "Grupo concluído",
+      "restart": "Repetir as mesmas mãos",
+      "return": "Voltar à lição",
+      "noscript": "Os exercícios interativos precisam de JavaScript.",
+      "footer": "Exercícios de convenções",
+      "pass": "Passo",
+      "double": "Dobro",
+      "redouble": "Redobro",
+      "auction": "Leilão até agora",
+      "partner": "Parceiro",
+      "opponent": "Adversário",
+      "noBid": "sem voz nesta volta",
+      "answered": "Respondeste",
+      "correct": "Certo!",
+      "rightBid": "A voz certa é",
+      "choice": "A tua escolha",
+      "seeResult": "Ver resultado",
+      "bidLevels": "Vozes de 1 a 7",
+      "actions": "Passo, dobro e redobro",
+      "groupDone": "Grupo concluído",
+      "points": "pontos",
+      "alreadyAnswered": "Já respondeste.",
+      "overcall": "Respondo a 1ST",
+      "response": "Aceitação e continuações"
+    },
+    "suitNames": {
+      "S": "espadas",
+      "H": "copas",
+      "D": "ouros",
+      "C": "paus",
+      "NT": "sem trunfo"
+    },
+    "rankNames": {
+      "A": "ás",
+      "K": "rei",
+      "Q": "dama",
+      "J": "valete",
+      "T": "dez"
+    },
+    "positions": {
+      "W": "Oeste",
+      "N": "Norte",
+      "E": "Este",
+      "S": "Sul"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. A voz certa é: 2♠. Com mão fraca são necessárias pelo menos seis cartas para o Transfer, visando parar em três do menor. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. A voz certa é: 2ST. Com mão fraca são necessárias pelo menos seis cartas para o Transfer, visando parar em três do menor. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. A voz certa é: 2♠. Com mão fraca são necessárias pelo menos seis cartas para o Transfer, visando parar em três do menor. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. A voz certa é: 2ST. Com mão fraca são necessárias pelo menos seis cartas para o Transfer, visando parar em três do menor. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. A voz certa é: 2♠. O Transfer não limita a força: com mão forte, cinco ou mais cartas bastam para explorar cheleme."
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. A voz certa é: 2ST. O Transfer não limita a força: com mão forte, cinco ou mais cartas bastam para explorar cheleme."
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. A voz certa é: 2♠. O Transfer não limita a força: com mão forte, cinco ou mais cartas bastam para explorar cheleme. 3♥. Um novo maior ao nível três mostra seca ou chicana e é forcing a manga; não é natural nem mostra apenas uma pega."
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. A voz certa é: 2ST. O Transfer não limita a força: com mão forte, cinco ou mais cartas bastam para explorar cheleme. 3♠. Um novo maior ao nível três mostra seca ou chicana e é forcing a manga; não é natural nem mostra apenas uma pega."
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. A voz certa é: Passo. Um menor quinto numa mão fraca não basta. Passar sobre 1ST. 1ST."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O parceiro abre 1ST e Este passa. O que respondes?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. A voz certa é: 3ST. Com mão equilibrada, valores de manga e sem maior quarto, marcar diretamente 3ST."
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. A voz certa é: 3♣. Todas as condições estão reunidas: máximo, apoio de pelo menos três cartas e A, R ou D."
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. A voz certa é: 3♦. Todas as condições estão reunidas: máximo, apoio de pelo menos três cartas e A, R ou D."
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. A voz certa é: 2ST. O máximo não basta: falta o apoio necessário. Usar a marcação intermédia."
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. A voz certa é: 3♣. O apoio sem máximo não basta. Usar a marcação intermédia e passar quando o respondente completar em três do menor. 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. A voz certa é: Passo. Passar com a mão fraca: a superaceitação não obriga à manga. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. A voz certa é: 3♦. A resposta intermédia é convencional e não pode ser passada. Completar o Transfer no menor, para jogar. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. A voz certa é: 3♥. Um novo maior ao nível três mostra seca ou chicana e é forcing a manga; não é natural nem mostra apenas uma pega."
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. A voz certa é: 3♠. Um novo maior ao nível três mostra seca ou chicana e é forcing a manga; não é natural nem mostra apenas uma pega. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. A voz certa é: 3ST. KQJxxx em frente de Axx ou mais dá seis vazas, mesmo com divisão 4–0. Marcar 3ST."
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "O que marcas?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. A voz certa é: 4♦. Quatro do menor é um convite natural a cheleme, forcing a manga. Não é Minorwood nem pergunta de ases; não exige superaceitação. 3♣."
+    }
+  ]
+}

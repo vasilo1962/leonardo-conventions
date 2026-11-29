@@ -1,0 +1,747 @@
+{
+  "title": "Minör Transfer",
+  "language": "tr",
+  "route": "tr/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "1NT’ye cevap veriyorum",
+    "response": "Kabul ve devamlar",
+    "overcallQuestion": "Ne dersin?",
+    "responseQuestion": "Ne dersin?",
+    "description": "1NT sonrası Minör Transfer: kabul, süper kabul ve zayıf el, zon gücü veya şlem ilgisiyle devamlar. Teori, örnekler ve alıştırmalar.",
+    "agreements": "1NT, 15–17 HCP, müdahale olmadan açılıyor. Bu dersteki anlaşmaları kullanın.",
+    "locale": {
+      "exercises": "Alıştırmalar",
+      "back": "Derse dön",
+      "eyebrow": "ALIŞTIRMALAR",
+      "intro": "Yalnızca kendi elini görürsün. Konuşmanı bidding box’tan seç.",
+      "type": "Alıştırma türü",
+      "previous": "Önceki alıştırma",
+      "exercise": "Alıştırma",
+      "correctCount": "Doğru",
+      "vulnerability": "Kimse zonda değil",
+      "table": "Alıştırma masası",
+      "question": "Ne dersin?",
+      "hand": "Elin, 13 kart",
+      "you": "Sen",
+      "south": "Güney",
+      "turn": "Sıra sende",
+      "result": "Sonuç",
+      "next": "Sonraki alıştırma",
+      "completed": "Grup tamamlandı",
+      "restart": "Aynı elleri tekrar dene",
+      "return": "Derse dön",
+      "noscript": "Etkileşimli alıştırmalar JavaScript gerektirir.",
+      "footer": "Konvansiyon alıştırmaları",
+      "pass": "Pas",
+      "double": "Kontr",
+      "redouble": "Sürkontr",
+      "auction": "Şimdiye kadarki konuşmalar",
+      "partner": "Ortak",
+      "opponent": "Rakip",
+      "noBid": "bu turda konuşma yok",
+      "answered": "Yanıtladın",
+      "correct": "Doğru!",
+      "rightBid": "Doğru konuşma",
+      "choice": "Seçimin",
+      "seeResult": "Sonucu gör",
+      "bidLevels": "1’den 7’ye konuşmalar",
+      "actions": "Pas, kontr ve sürkontr",
+      "groupDone": "Grup tamamlandı",
+      "points": "puan",
+      "alreadyAnswered": "Zaten yanıtladın.",
+      "overcall": "1NT’ye cevap veriyorum",
+      "response": "Kabul ve devamlar"
+    },
+    "suitNames": {
+      "S": "pik",
+      "H": "kör",
+      "D": "karo",
+      "C": "trefli",
+      "NT": "sanzatu"
+    },
+    "rankNames": {
+      "A": "as",
+      "K": "rua",
+      "Q": "dam",
+      "J": "vale",
+      "T": "on"
+    },
+    "positions": {
+      "W": "Batı",
+      "N": "Kuzey",
+      "E": "Doğu",
+      "S": "Güney"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. Doğru konuşma: 2♠. Zayıf elle Transfer için en az altı kart gerekir; amaç minörde üç seviyesinde durmaktır. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Doğru konuşma: 2NT. Zayıf elle Transfer için en az altı kart gerekir; amaç minörde üç seviyesinde durmaktır. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. Doğru konuşma: 2♠. Zayıf elle Transfer için en az altı kart gerekir; amaç minörde üç seviyesinde durmaktır. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. Doğru konuşma: 2NT. Zayıf elle Transfer için en az altı kart gerekir; amaç minörde üç seviyesinde durmaktır. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. Doğru konuşma: 2♠. Transfer gücü sınırlamaz: güçlü elle beş veya daha fazla kart şlem araştırmasına başlamak için yeterlidir."
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. Doğru konuşma: 2NT. Transfer gücü sınırlamaz: güçlü elle beş veya daha fazla kart şlem araştırmasına başlamak için yeterlidir."
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. Doğru konuşma: 2♠. Transfer gücü sınırlamaz: güçlü elle beş veya daha fazla kart şlem araştırmasına başlamak için yeterlidir. 3♥. Üç seviyesinde yeni majör singleton veya şikan gösterir ve zon forsingdir; doğal renk ya da yalnızca durdurucu değildir."
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. Doğru konuşma: 2NT. Transfer gücü sınırlamaz: güçlü elle beş veya daha fazla kart şlem araştırmasına başlamak için yeterlidir. 3♠. Üç seviyesinde yeni majör singleton veya şikan gösterir ve zon forsingdir; doğal renk ya da yalnızca durdurucu değildir."
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. Doğru konuşma: Pas. Zayıf elde beşli minör yeterli değildir. 1NT'ye pas geçin. 1NT."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ortak 1NT açar, Doğu pas geçer. Ne cevap verirsin?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. Doğru konuşma: 3NT. Dengeli, zon gücünde ve dörtlü majörü olmayan elle doğrudan 3NT deyin."
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. Doğru konuşma: 3♣. Bütün koşullar var: maksimum güç, en az üç kart destek ve A, K veya Q."
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. Doğru konuşma: 3♦. Bütün koşullar var: maksimum güç, en az üç kart destek ve A, K veya Q."
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. Doğru konuşma: 2NT. Maksimum tek başına yetmez: gerekli destek yok. Ara basamağı söyleyin."
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. Doğru konuşma: 3♣. Maksimum olmadan destek yetmez. Ara basamağı söyleyin; ortak minörü üçte tamamlayınca pas geçin. 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. Doğru konuşma: Pas. Zayıf elle pas geçin: süper kabul zonu zorunlu kılmaz. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Doğru konuşma: 3♦. Ara yanıt konvansiyoneldir, pas geçilmez. Transferi minörde tamamlayın; oynamak içindir. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. Doğru konuşma: 3♥. Üç seviyesinde yeni majör singleton veya şikan gösterir ve zon forsingdir; doğal renk ya da yalnızca durdurucu değildir."
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. Doğru konuşma: 3♠. Üç seviyesinde yeni majör singleton veya şikan gösterir ve zon forsingdir; doğal renk ya da yalnızca durdurucu değildir. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. Doğru konuşma: 3NT. KQJxxx karşısında Axx veya daha fazlası 4–0 dağılımda bile altı löve verir. 3NT deyin."
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Ne dersin?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Doğru konuşma: 4♦. Minörde dört doğal şlem davetidir ve zon forsingdir. Minorwood ya da as sorusu değildir; süper kabul gerekli değildir. 3♣."
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "title": "Minor-suit Transfers",
+  "language": "en",
+  "route": "en/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "Respond to 1NT",
+    "response": "Acceptance and continuations",
+    "overcallQuestion": "What do you bid?",
+    "responseQuestion": "What do you bid?",
+    "description": "Minor-suit Transfers after 1NT: acceptance, superaccepts and continuations with weak hands, game values or slam interest. Theory, examples and interactive exercises.",
+    "agreements": "Opening 1NT, 15–17 HCP, without interference. Use the agreements in this lesson.",
+    "locale": {
+      "exercises": "Exercises",
+      "back": "Back to lesson",
+      "eyebrow": "EXERCISES",
+      "intro": "You see only your hand. Choose your bid from the bidding box.",
+      "type": "Exercise type",
+      "previous": "Previous exercise",
+      "exercise": "Exercise",
+      "correctCount": "Correct",
+      "vulnerability": "Neither side vulnerable",
+      "table": "Exercise table",
+      "question": "What do you bid?",
+      "hand": "Your hand, 13 cards",
+      "you": "You",
+      "south": "South",
+      "turn": "Your turn",
+      "result": "Result",
+      "next": "Next exercise",
+      "completed": "You completed the group",
+      "restart": "Try the same hands again",
+      "return": "Return to lesson",
+      "noscript": "JavaScript is required for interactive exercises.",
+      "footer": "Convention exercises",
+      "pass": "Pass",
+      "double": "Double",
+      "redouble": "Redouble",
+      "auction": "Auction so far",
+      "partner": "Partner",
+      "opponent": "Opponent",
+      "noBid": "no bid in this round",
+      "answered": "Answered",
+      "correct": "Correct!",
+      "rightBid": "The correct bid is",
+      "choice": "Your choice",
+      "seeResult": "See the result",
+      "bidLevels": "Bids from 1 to 7",
+      "actions": "Pass, double and redouble",
+      "groupDone": "Group completed",
+      "points": "points",
+      "alreadyAnswered": "You have already answered.",
+      "overcall": "Respond to 1NT",
+      "response": "Acceptance and continuations"
+    },
+    "suitNames": {
+      "S": "spades",
+      "H": "hearts",
+      "D": "diamonds",
+      "C": "clubs",
+      "NT": "no trumps"
+    },
+    "rankNames": {
+      "A": "ace",
+      "K": "king",
+      "Q": "queen",
+      "J": "jack",
+      "T": "ten"
+    },
+    "positions": {
+      "W": "West",
+      "N": "North",
+      "E": "East",
+      "S": "South"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. The correct bid is: 2♠. With a weak hand, Transfer with at least six cards and stop in the minor at the three level. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. The correct bid is: 2NT. With a weak hand, Transfer with at least six cards and stop in the minor at the three level. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. The correct bid is: 2♠. With a weak hand, Transfer with at least six cards and stop in the minor at the three level. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. The correct bid is: 2NT. With a weak hand, Transfer with at least six cards and stop in the minor at the three level. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. The correct bid is: 2♠. The Transfer does not limit strength: with a strong hand, five or more cards are enough to begin exploring slam."
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. The correct bid is: 2NT. The Transfer does not limit strength: with a strong hand, five or more cards are enough to begin exploring slam."
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. The correct bid is: 2♠. The Transfer does not limit strength: with a strong hand, five or more cards are enough to begin exploring slam. 3♥. A new major at the three level shows a singleton or void in that major and is game forcing, not natural or merely a stopper."
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. The correct bid is: 2NT. The Transfer does not limit strength: with a strong hand, five or more cards are enough to begin exploring slam. 3♠. A new major at the three level shows a singleton or void in that major and is game forcing, not natural or merely a stopper."
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. The correct bid is: Pass. A weak five-card minor is insufficient for a Transfer. Pass 1NT. 1NT."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner opens 1NT and East passes. What do you respond?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. The correct bid is: 3NT. A balanced hand with game values and no four-card major can bid 3NT directly."
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. The correct bid is: 3♣. All superaccept conditions are met: maximum strength, at least three-card support and A, K or Q."
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. The correct bid is: 3♦. All superaccept conditions are met: maximum strength, at least three-card support and A, K or Q."
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. The correct bid is: 2NT. A maximum alone is insufficient: the required support is missing. Use the intermediate bid."
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. The correct bid is: 3♣. Support alone is insufficient without a maximum. Use the intermediate bid; pass responder's completion to three of the minor. 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. The correct bid is: Pass. Pass with a weak hand: a superaccept does not force game. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. The correct bid is: 3♦. The intermediate response is conventional and cannot be passed. Complete the Transfer in the minor, to play. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. The correct bid is: 3♥. A new major at the three level shows a singleton or void in that major and is game forcing, not natural or merely a stopper."
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. The correct bid is: 3♠. A new major at the three level shows a singleton or void in that major and is game forcing, not natural or merely a stopper. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. The correct bid is: 3NT. KQJxxx opposite Axx or longer provides six tricks even against a 4–0 break. Bid 3NT."
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "What do you bid?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. The correct bid is: 4♦. Four of the minor is a natural slam try, game forcing. It is not Minorwood or an ace ask; opener need not have superaccepted. 3♣."
+    }
+  ]
+}

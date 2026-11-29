@@ -1,0 +1,747 @@
+{
+  "title": "Transfer ไปชุดไมเนอร์",
+  "language": "th",
+  "route": "th/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "ตอบ 1NT",
+    "response": "การยอมรับและความต่อเนื่อง",
+    "overcallQuestion": "คุณบิดอะไร?",
+    "responseQuestion": "คุณบิดอะไร?",
+    "description": "Transfer ไปชุดไมเนอร์หลัง 1NT: การรับ superaccept และการบิดต่อด้วยมืออ่อน แต้มถึงเกม หรือสนใจสแลม พร้อมคำอธิบาย ตัวอย่าง และแบบฝึกหัด",
+    "agreements": "การเปิด 1NT, 15–17 HCP โดยไม่มีการรบกวน ใช้ข้อตกลงในบทเรียนนี้",
+    "locale": {
+      "exercises": "แบบฝึกหัด",
+      "back": "กลับบทเรียน",
+      "eyebrow": "แบบฝึกหัด",
+      "intro": "เห็นเฉพาะมือของคุณ เลือกบิดจากกล่องบิด",
+      "type": "ประเภทแบบฝึกหัด",
+      "previous": "ข้อก่อนหน้า",
+      "exercise": "ข้อ",
+      "correctCount": "ถูก",
+      "vulnerability": "ทั้งสองฝ่ายไม่อยู่ในโซน",
+      "table": "โต๊ะฝึก",
+      "question": "คุณบิดอะไร?",
+      "hand": "มือของคุณ 13 ใบ",
+      "you": "คุณ",
+      "south": "ทิศใต้",
+      "turn": "ตาคุณ",
+      "result": "ผลลัพธ์",
+      "next": "ข้อถัดไป",
+      "completed": "จบกลุ่มแล้ว",
+      "restart": "ทำมือเดิมอีกครั้ง",
+      "return": "กลับบทเรียน",
+      "noscript": "แบบฝึกหัดโต้ตอบต้องใช้ JavaScript",
+      "footer": "แบบฝึกคอนเวนชัน",
+      "pass": "พาส",
+      "double": "ดับเบิล",
+      "redouble": "รีดับเบิล",
+      "auction": "บิดที่ผ่านมา",
+      "partner": "คู่",
+      "opponent": "ฝ่ายตรงข้าม",
+      "noBid": "ไม่มีบิดในรอบนี้",
+      "answered": "ตอบแล้ว",
+      "correct": "ถูกต้อง!",
+      "rightBid": "บิดที่ถูกต้องคือ",
+      "choice": "ตัวเลือกของคุณ",
+      "seeResult": "ดูผลลัพธ์",
+      "bidLevels": "บิดระดับ 1 ถึง 7",
+      "actions": "พาส ดับเบิล และรีดับเบิล",
+      "groupDone": "จบกลุ่มแล้ว",
+      "points": "แต้ม",
+      "alreadyAnswered": "คุณตอบแล้ว",
+      "overcall": "ตอบ 1NT",
+      "response": "การยอมรับและความต่อเนื่อง"
+    },
+    "suitNames": {
+      "S": "โพดำ",
+      "H": "โพแดง",
+      "D": "ข้าวหลามตัด",
+      "C": "ดอกจิก",
+      "NT": "โนทรัมป์"
+    },
+    "rankNames": {
+      "A": "เอซ",
+      "K": "คิง",
+      "Q": "ควีน",
+      "J": "แจ็ก",
+      "T": "สิบ"
+    },
+    "positions": {
+      "W": "ตะวันตก",
+      "N": "เหนือ",
+      "E": "ตะวันออก",
+      "S": "ใต้"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. บิดที่ถูกต้องคือ: 2♠. มืออ่อนต้องมีอย่างน้อยหกใบเพื่อทำ Transfer โดยตั้งใจหยุดที่สามในชุดไมเนอร์ 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. บิดที่ถูกต้องคือ: 2NT. มืออ่อนต้องมีอย่างน้อยหกใบเพื่อทำ Transfer โดยตั้งใจหยุดที่สามในชุดไมเนอร์ 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. บิดที่ถูกต้องคือ: 2♠. มืออ่อนต้องมีอย่างน้อยหกใบเพื่อทำ Transfer โดยตั้งใจหยุดที่สามในชุดไมเนอร์ 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. บิดที่ถูกต้องคือ: 2NT. มืออ่อนต้องมีอย่างน้อยหกใบเพื่อทำ Transfer โดยตั้งใจหยุดที่สามในชุดไมเนอร์ 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. บิดที่ถูกต้องคือ: 2♠. Transfer ไม่จำกัดแต้ม: มือแข็งที่มีอย่างน้อยห้าใบเริ่มสำรวจสแลมได้"
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. บิดที่ถูกต้องคือ: 2NT. Transfer ไม่จำกัดแต้ม: มือแข็งที่มีอย่างน้อยห้าใบเริ่มสำรวจสแลมได้"
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. บิดที่ถูกต้องคือ: 2♠. Transfer ไม่จำกัดแต้ม: มือแข็งที่มีอย่างน้อยห้าใบเริ่มสำรวจสแลมได้ 3♥. เมเจอร์ใหม่ที่ระดับสามแสดงไพ่ใบเดียวหรือไม่มีไพ่ในชุดนั้น และบังคับถึงเกม ไม่ใช่ชุดธรรมชาติหรือเพียงตัวหยุด"
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. บิดที่ถูกต้องคือ: 2NT. Transfer ไม่จำกัดแต้ม: มือแข็งที่มีอย่างน้อยห้าใบเริ่มสำรวจสแลมได้ 3♠. เมเจอร์ใหม่ที่ระดับสามแสดงไพ่ใบเดียวหรือไม่มีไพ่ในชุดนั้น และบังคับถึงเกม ไม่ใช่ชุดธรรมชาติหรือเพียงตัวหยุด"
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. บิดที่ถูกต้องคือ: พาส. ไมเนอร์ห้าใบในมืออ่อนไม่พอ ให้ผ่าน 1NT 1NT."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คู่เปิด 1NT และทิศตะวันออกพาส คุณตอบอะไร?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. บิดที่ถูกต้องคือ: 3NT. มือสมดุล มีแต้มถึงเกม และไม่มีเมเจอร์สี่ใบ ให้บิด 3NT โดยตรง"
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. บิดที่ถูกต้องคือ: 3♣. ครบทุกเงื่อนไข: แต้มสูงสุด สนับสนุนอย่างน้อยสามใบ และ A, K หรือ Q"
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. บิดที่ถูกต้องคือ: 3♦. ครบทุกเงื่อนไข: แต้มสูงสุด สนับสนุนอย่างน้อยสามใบ และ A, K หรือ Q"
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. บิดที่ถูกต้องคือ: 2NT. แต้มสูงสุดอย่างเดียวไม่พอ เพราะไม่มีไพ่สนับสนุนตามเกณฑ์ ให้บิดขั้นกลาง"
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. บิดที่ถูกต้องคือ: 3♣. มีไพ่สนับสนุนแต่แต้มไม่สูงสุดก็ไม่พอ ให้บิดขั้นกลางแล้วผ่านเมื่อคู่จบที่สามไมเนอร์ 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. บิดที่ถูกต้องคือ: พาส. ผ่านด้วยมืออ่อน: superaccept ไม่บังคับให้เล่นเกม 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. บิดที่ถูกต้องคือ: 3♦. คำตอบขั้นกลางเป็นข้อตกลงและห้ามผ่าน ให้ทำ Transfer ให้จบในไมเนอร์เพื่อเล่น 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. บิดที่ถูกต้องคือ: 3♥. เมเจอร์ใหม่ที่ระดับสามแสดงไพ่ใบเดียวหรือไม่มีไพ่ในชุดนั้น และบังคับถึงเกม ไม่ใช่ชุดธรรมชาติหรือเพียงตัวหยุด"
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. บิดที่ถูกต้องคือ: 3♠. เมเจอร์ใหม่ที่ระดับสามแสดงไพ่ใบเดียวหรือไม่มีไพ่ในชุดนั้น และบังคับถึงเกม ไม่ใช่ชุดธรรมชาติหรือเพียงตัวหยุด 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. บิดที่ถูกต้องคือ: 3NT. KQJxxx ตรงข้าม Axx หรือยาวกว่า ให้หกทริกแม้แบ่ง 4–0 ให้บิด 3NT"
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "คุณบิดอะไร?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. บิดที่ถูกต้องคือ: 4♦. สี่ไมเนอร์เป็นการเชิญสแลมตามธรรมชาติและบังคับถึงเกม ไม่ใช่ Minorwood หรือถามเอซ และไม่จำเป็นต้องมี superaccept ก่อน 3♣."
+    }
+  ]
+}

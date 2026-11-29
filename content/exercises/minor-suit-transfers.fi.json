@@ -1,0 +1,747 @@
+{
+  "title": "Transfer alaväreihin",
+  "language": "fi",
+  "route": "fi/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "Vastaan 1NT:iin",
+    "response": "Hyväksyminen ja jatkot",
+    "overcallQuestion": "Mitä tarjoat?",
+    "responseQuestion": "Mitä tarjoat?",
+    "description": "Transfer alaväreihin 1NT-avauksen jälkeen: hyväksyntä, superhyväksyntä ja jatkot heikoilla käsillä, täyspelivoimalla tai slammikiinnostuksella. Teoria ja harjoitukset.",
+    "agreements": "Avaaminen 1NT, 15–17 HCP, ilman häiriöitä. Käytä tämän oppitunnin sopimuksia.",
+    "locale": {
+      "exercises": "Harjoitukset",
+      "back": "Takaisin oppituntiin",
+      "eyebrow": "HARJOITUKSET",
+      "intro": "Näet vain oman kätesi. Valitse tarjous tarjouslaatikosta.",
+      "type": "Harjoituksen tyyppi",
+      "previous": "Edellinen harjoitus",
+      "exercise": "Harjoitus",
+      "correctCount": "Oikein",
+      "vulnerability": "Ei vaarassa",
+      "table": "Harjoituspöytä",
+      "question": "Mitä tarjoat?",
+      "hand": "Kätesi, 13 korttia",
+      "you": "Sinä",
+      "south": "Etelä",
+      "turn": "Sinun vuorosi",
+      "result": "Tulos",
+      "next": "Seuraava harjoitus",
+      "completed": "Ryhmä valmis",
+      "restart": "Samat kädet uudelleen",
+      "return": "Takaisin oppituntiin",
+      "noscript": "Vuorovaikutteiset harjoitukset vaativat JavaScriptin.",
+      "footer": "Konventioharjoitukset",
+      "pass": "Passi",
+      "double": "Kahdennus",
+      "redouble": "Vastakahdennus",
+      "auction": "Tarjoussarja tähän asti",
+      "partner": "Partneri",
+      "opponent": "Vastustaja",
+      "noBid": "ei tarjousta tällä kierroksella",
+      "answered": "Vastattu",
+      "correct": "Oikein!",
+      "rightBid": "Oikea tarjous on",
+      "choice": "Valintasi",
+      "seeResult": "Katso tulos",
+      "bidLevels": "Tarjoukset 1–7",
+      "actions": "Passi, kahdennus ja vastakahdennus",
+      "groupDone": "Ryhmä valmis",
+      "points": "pistettä",
+      "alreadyAnswered": "Olet jo vastannut.",
+      "overcall": "Vastaan 1NT:iin",
+      "response": "Hyväksyminen ja jatkot"
+    },
+    "suitNames": {
+      "S": "pata",
+      "H": "hertta",
+      "D": "ruutu",
+      "C": "risti",
+      "NT": "sangi"
+    },
+    "rankNames": {
+      "A": "ässä",
+      "K": "kuningas",
+      "Q": "rouva",
+      "J": "sotamies",
+      "T": "kymmenen"
+    },
+    "positions": {
+      "W": "Länsi",
+      "N": "Pohjoinen",
+      "E": "Itä",
+      "S": "Etelä"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. Oikea tarjous on: 2♠. Heikko käsi tarvitsee Transferiin vähintään kuusi korttia. Tavoitteena on pysähtyä alaväriin kolmen tasolle. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Oikea tarjous on: 2NT. Heikko käsi tarvitsee Transferiin vähintään kuusi korttia. Tavoitteena on pysähtyä alaväriin kolmen tasolle. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. Oikea tarjous on: 2♠. Heikko käsi tarvitsee Transferiin vähintään kuusi korttia. Tavoitteena on pysähtyä alaväriin kolmen tasolle. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. Oikea tarjous on: 2NT. Heikko käsi tarvitsee Transferiin vähintään kuusi korttia. Tavoitteena on pysähtyä alaväriin kolmen tasolle. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. Oikea tarjous on: 2♠. Transfer ei rajoita voimaa: vahvalla kädellä vähintään viisi korttia riittää slammin tutkimiseen."
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. Oikea tarjous on: 2NT. Transfer ei rajoita voimaa: vahvalla kädellä vähintään viisi korttia riittää slammin tutkimiseen."
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. Oikea tarjous on: 2♠. Transfer ei rajoita voimaa: vahvalla kädellä vähintään viisi korttia riittää slammin tutkimiseen. 3♥. Uusi yläväri kolmen tasolla näyttää singeltonin tai renonssin ja on täyspelivaatimus; ei luonnollinen väri tai pelkkä pito."
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. Oikea tarjous on: 2NT. Transfer ei rajoita voimaa: vahvalla kädellä vähintään viisi korttia riittää slammin tutkimiseen. 3♠. Uusi yläväri kolmen tasolla näyttää singeltonin tai renonssin ja on täyspelivaatimus; ei luonnollinen väri tai pelkkä pito."
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. Oikea tarjous on: Passi. Heikko viiden kortin alaväri ei riitä. Passaa 1NT. 1NT."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partneri avaa 1NT ja itä passaa. Mitä vastaat?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. Oikea tarjous on: 3NT. Tasaisella kädellä, täyspelivoimalla ja ilman neljän kortin yläväriä tarjoa suoraan 3NT."
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. Oikea tarjous on: 3♣. Kaikki ehdot täyttyvät: maksimi, vähintään kolmen kortin tuki sekä A, K tai Q."
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. Oikea tarjous on: 3♦. Kaikki ehdot täyttyvät: maksimi, vähintään kolmen kortin tuki sekä A, K tai Q."
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. Oikea tarjous on: 2NT. Maksimi ei yksin riitä: tarvittava tuki puuttuu. Käytä välitarjousta."
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. Oikea tarjous on: 3♣. Tuki ilman maksimia ei riitä. Käytä välitarjousta ja passaa vastaajan päätökseen alavärissä kolmen tasolla. 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. Oikea tarjous on: Passi. Passaa heikolla kädellä: superhyväksyntä ei pakota täyspeliin. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Oikea tarjous on: 3♦. Välitarjous on keinotekoinen eikä sitä saa passata. Täydennä Transfer alaväriin loppusitoumukseksi. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. Oikea tarjous on: 3♥. Uusi yläväri kolmen tasolla näyttää singeltonin tai renonssin ja on täyspelivaatimus; ei luonnollinen väri tai pelkkä pito."
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. Oikea tarjous on: 3♠. Uusi yläväri kolmen tasolla näyttää singeltonin tai renonssin ja on täyspelivaatimus; ei luonnollinen väri tai pelkkä pito. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. Oikea tarjous on: 3NT. KQJxxx vastapäätä Axx tai pidempää antaa kuusi tikkiä myös 4–0-jaolla. Tarjoa 3NT."
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Oikea tarjous on: 4♦. Neljä alavärissä on luonnollinen täyspeliin pakottava slammivihje. Ei Minorwood tai ässäkysely; superhyväksyntää ei tarvita. 3♣."
+    }
+  ]
+}

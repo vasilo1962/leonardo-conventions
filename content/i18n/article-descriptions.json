@@ -395,6 +395,31 @@
     "ko": "1NT 오프닝 후 Stayman: 조건, 오프너의 응답과 메이저 핏 유무에 따른 후속 비드. 이론, 예시, 대화형 연습."
   },
   "minor-suit-transfers": {
-    "el": "Transfer στα μινέρ μετά από άνοιγμα 1ΝΤ: αποδοχή, υπεραποδοχή και συνέχειες με αδύναμο χέρι, δύναμη για μανς ή βλέψεις για σλεμ. Θεωρία και παραδείγματα."
+    "el": "Transfer στα μινέρ μετά από άνοιγμα 1ΝΤ: αποδοχή, υπεραποδοχή και συνέχειες με αδύναμο χέρι, δύναμη για μανς ή βλέψεις για σλεμ. Θεωρία και παραδείγματα.",
+    "en": "Minor-suit Transfers after 1NT: acceptance, superaccepts and continuations with weak hands, game values or slam interest. Theory, examples and interactive exercises.",
+    "fr": "Transfer en mineure après 1SA : acceptation, super-acceptation et suites avec une main faible, des valeurs de manche ou des ambitions de chelem. Théorie et exercices.",
+    "de": "Transfer auf Unterfarben nach 1SA: Annahme, Superakzept und Fortsetzungen mit schwachen Händen, Vollspielstärke oder Schlemminteresse. Theorie und Übungen.",
+    "it": "Transfer per i minori dopo 1SA: accettazione, superaccettazione e sviluppi con mano debole, forza di manche o interesse a slam. Teoria ed esercizi.",
+    "es": "Transfer a los menores tras 1ST: aceptación, superaceptación y continuaciones con mano débil, valores de manga o interés en slam. Teoría y ejercicios.",
+    "pt": "Transfer para os menores após 1ST: aceitação, superaceitação e continuações com mão fraca, valores de manga ou interesse em cheleme. Teoria e exercícios.",
+    "nl": "Transfer naar de lage kleuren na 1SA: aannemen, superaccept en vervolgen met zwakke handen, manchewaarden of sleminteresse. Theorie en oefeningen.",
+    "tr": "1NT sonrası Minör Transfer: kabul, süper kabul ve zayıf el, zon gücü veya şlem ilgisiyle devamlar. Teori, örnekler ve alıştırmalar.",
+    "sv": "Transfer till lågfärg efter 1NT: accept, superaccept och fortsättningar med svaga händer, utgångsstyrka eller slamintresse. Teori och övningar.",
+    "da": "Transfer til minor efter 1UT: accept, superaccept og fortsættelser med svage hænder, udgangsstyrke eller sleminteresse. Teori og øvelser.",
+    "no": "Transfer til minor etter 1NT: aksept, superaksept og fortsettelser med svake hender, utgangsstyrke eller sleminteresse. Teori og øvelser.",
+    "fi": "Transfer alaväreihin 1NT-avauksen jälkeen: hyväksyntä, superhyväksyntä ja jatkot heikoilla käsillä, täyspelivoimalla tai slammikiinnostuksella. Teoria ja harjoitukset.",
+    "pl": "Transfery na kolory młodsze po 1BA: przyjęcie, superakcept i kontynuacje ze słabą ręką, siłą końcówki lub zainteresowaniem szlemikiem. Teoria i ćwiczenia.",
+    "cs": "Transfery do levných barev po 1BT: přijetí, superakceptace a pokračování se slabou rukou, silou na manš nebo zájmem o slem. Teorie a cvičení.",
+    "hu": "Transfer minor színre 1NT után: elfogadás, szuperelfogadás és folytatások gyenge kézzel, gémerővel vagy szlemérdeklődéssel. Elmélet és feladatok.",
+    "is": "Transfer í láglit eftir 1G: samþykki, superaccept og framhald með veika hönd, geimstyrk eða slemmuáhuga. Skýringar og æfingar.",
+    "zh": "1NT开叫后的低花Transfer：接受、超级接受，以及弱牌、有成局实力或满贯兴趣时的后续叫牌。理论、例子与互动练习。",
+    "ja": "1NT後のマイナースートのTransfer：アクセプト、スーパーアクセプト、弱い手・ゲームの強さ・スラムへの関心に応じた継続。解説と練習。",
+    "he": "Transfer למיינור אחרי 1NT: קבלה, סופר אקספט והמשכים עם יד חלשה, כוח למשחק מלא או עניין בסלם. הסברים ותרגילים.",
+    "hi": "1NT के बाद माइनर Transfer: स्वीकृति, superaccept और कमजोर हाथ, गेम की शक्ति या स्लैम की रुचि के साथ आगे की बोलियाँ। सिद्धांत और अभ्यास।",
+    "ru": "Трансферы в миноры после 1БК: приём, суперакцепт и продолжения со слабой рукой, силой для гейма или интересом к шлему. Теория и упражнения.",
+    "id": "Transfer ke warna minor setelah 1NT: penerimaan, superaccept dan kelanjutan dengan tangan lemah, kekuatan game atau minat slam. Teori dan latihan.",
+    "ar": "Transfer للألوان الصغيرة بعد 1NT: القبول وSuperaccept والمتابعات بيد ضعيفة أو قوة للجيم أو اهتمام بالسلم. شرح وأمثلة وتمارين.",
+    "th": "Transfer ไปชุดไมเนอร์หลัง 1NT: การรับ superaccept และการบิดต่อด้วยมืออ่อน แต้มถึงเกม หรือสนใจสแลม พร้อมคำอธิบาย ตัวอย่าง และแบบฝึกหัด",
+    "ko": "1NT 후 마이너 수트 Transfer: 억셉트, 슈퍼 억셉트, 약한 손·게임 점수·슬램 관심에 따른 후속 비드. 이론, 예시와 연습."
   }
 }

@@ -1,0 +1,747 @@
+{
+  "title": "Transfery na kolory młodsze",
+  "language": "pl",
+  "route": "pl/minor-suit-transfers/practice/",
+  "lessonHref": "../",
+  "ui": {
+    "overcall": "Odpowiadam na 1BA",
+    "response": "Akceptacja i kontynuacja",
+    "overcallQuestion": "Co licytujesz?",
+    "responseQuestion": "Co licytujesz?",
+    "description": "Transfery na kolory młodsze po 1BA: przyjęcie, superakcept i kontynuacje ze słabą ręką, siłą końcówki lub zainteresowaniem szlemikiem. Teoria i ćwiczenia.",
+    "agreements": "Otwarcie 1BA, 15–17 HCP, bez ingerencji. Wykorzystaj porozumienia zawarte w tej lekcji.",
+    "locale": {
+      "exercises": "Ćwiczenia",
+      "back": "Powrót do lekcji",
+      "eyebrow": "ĆWICZENIA",
+      "intro": "Widzisz tylko własną rękę. Wybierz odzywkę z kasety licytacyjnej.",
+      "type": "Rodzaj ćwiczenia",
+      "previous": "Poprzednie ćwiczenie",
+      "exercise": "Ćwiczenie",
+      "correctCount": "Poprawne",
+      "vulnerability": "Obie strony przed partią",
+      "table": "Stół ćwiczeniowy",
+      "question": "Co licytujesz?",
+      "hand": "Twoja ręka, 13 kart",
+      "you": "Ty",
+      "south": "Południe",
+      "turn": "Twoja kolej",
+      "result": "Wynik",
+      "next": "Następne ćwiczenie",
+      "completed": "Grupa ukończona",
+      "restart": "Powtórz te same ręce",
+      "return": "Powrót do lekcji",
+      "noscript": "Ćwiczenia interaktywne wymagają JavaScript.",
+      "footer": "Ćwiczenia konwencji",
+      "pass": "Pas",
+      "double": "Kontra",
+      "redouble": "Rekontra",
+      "auction": "Dotychczasowa licytacja",
+      "partner": "Partner",
+      "opponent": "Przeciwnik",
+      "noBid": "brak odzywki w tym okrążeniu",
+      "answered": "Odpowiedziano",
+      "correct": "Dobrze!",
+      "rightBid": "Poprawna odzywka to",
+      "choice": "Twój wybór",
+      "seeResult": "Zobacz wynik",
+      "bidLevels": "Odzywki od 1 do 7",
+      "actions": "Pas, kontra i rekontra",
+      "groupDone": "Grupa ukończona",
+      "points": "punktów",
+      "alreadyAnswered": "Już udzielono odpowiedzi.",
+      "overcall": "Odpowiadam na 1BA",
+      "response": "Akceptacja i kontynuacja"
+    },
+    "suitNames": {
+      "S": "piki",
+      "H": "kiery",
+      "D": "kara",
+      "C": "trefle",
+      "NT": "bez atu"
+    },
+    "rankNames": {
+      "A": "as",
+      "K": "król",
+      "Q": "dama",
+      "J": "walet",
+      "T": "dziesiątka"
+    },
+    "positions": {
+      "W": "Zachód",
+      "N": "Północ",
+      "E": "Wschód",
+      "S": "Południe"
+    }
+  },
+  "questions": [
+    {
+      "id": "minor-transfer-overcall-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "95",
+        "H": "J84",
+        "D": "76",
+        "C": "Q98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 2. ♣: 6. Poprawna odzywka to: 2♠. Słaba ręka wymaga co najmniej sześciu kart do Transferu; celem jest gra w kolor młodszy na wysokości trzech. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "T84",
+        "H": "95",
+        "D": "K98742",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Poprawna odzywka to: 2BA. Słaba ręka wymaga co najmniej sześciu kart do Transferu; celem jest gra w kolor młodszy na wysokości trzech. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-clubs",
+      "hand": {
+        "S": "J7",
+        "H": "864",
+        "D": "9",
+        "C": "Q987643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 3. ♦: 1. ♣: 7. Poprawna odzywka to: 2♠. Słaba ręka wymaga co najmniej sześciu kart do Transferu; celem jest gra w kolor młodszy na wysokości trzech. 3♣."
+    },
+    {
+      "id": "minor-transfer-overcall-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "weak-diamonds",
+      "hand": {
+        "S": "95",
+        "H": "7",
+        "D": "QJ98764",
+        "C": "864"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 1. ♦: 7. ♣: 3. Poprawna odzywka to: 2BA. Słaba ręka wymaga co najmniej sześciu kart do Transferu; celem jest gra w kolor młodszy na wysokości trzech. 3♦."
+    },
+    {
+      "id": "minor-transfer-overcall-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-clubs",
+      "hand": {
+        "S": "AQ4",
+        "H": "K7",
+        "D": "A6",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 2. ♦: 2. ♣: 6. Poprawna odzywka to: 2♠. Transfer nie ogranicza siły: z silną ręką co najmniej pięć kart wystarcza do poszukiwania szlemika."
+    },
+    {
+      "id": "minor-transfer-overcall-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "slam-diamonds",
+      "hand": {
+        "S": "K7",
+        "H": "AQ4",
+        "D": "KQJ973",
+        "C": "A6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 19. ♠: 2. ♥: 3. ♦: 6. ♣: 2. Poprawna odzywka to: 2BA. Transfer nie ogranicza siły: z silną ręką co najmniej pięć kart wystarcza do poszukiwania szlemika."
+    },
+    {
+      "id": "minor-transfer-overcall-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-clubs-slam",
+      "hand": {
+        "S": "AQ4",
+        "H": "7",
+        "D": "KQJ8",
+        "C": "AK973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 19. ♠: 3. ♥: 1. ♦: 4. ♣: 5. Poprawna odzywka to: 2♠. Transfer nie ogranicza siły: z silną ręką co najmniej pięć kart wystarcza do poszukiwania szlemika. 3♥. Nowy kolor starszy na wysokości trzech pokazuje singla lub renons i forsuje do końcówki; nie jest naturalny ani samym zatrzymaniem."
+    },
+    {
+      "id": "minor-transfer-overcall-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-card-diamonds-slam",
+      "hand": {
+        "S": "7",
+        "H": "AQ4",
+        "D": "AK973",
+        "C": "KQJ8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 19. ♠: 1. ♥: 3. ♦: 5. ♣: 4. Poprawna odzywka to: 2BA. Transfer nie ogranicza siły: z silną ręką co najmniej pięć kart wystarcza do poszukiwania szlemika. 3♠. Nowy kolor starszy na wysokości trzech pokazuje singla lub renons i forsuje do końcówki; nie jest naturalny ani samym zatrzymaniem."
+    },
+    {
+      "id": "minor-transfer-overcall-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-card",
+      "hand": {
+        "S": "J84",
+        "H": "963",
+        "D": "Q9874",
+        "C": "76"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 3. ♦: 5. ♣: 2. Poprawna odzywka to: Pas. Słaby pięciokartowy kolor młodszy nie wystarcza. Pas na 1BA. 1BA."
+    },
+    {
+      "id": "minor-transfer-overcall-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "direct-game",
+      "hand": {
+        "S": "AQ4",
+        "H": "K83",
+        "D": "96",
+        "C": "QJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Partner otwiera 1BA, a Wschód pasuje. Co odpowiadasz?",
+      "explanation": "HCP: 12. ♠: 3. ♥: 3. ♦: 2. ♣: 5. Poprawna odzywka to: 3BA. Ze zrównoważoną ręką, siłą końcówki i bez starszej czwórki zalicytuj bezpośrednio 3BA."
+    },
+    {
+      "id": "minor-transfer-response-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-clubs",
+      "hand": {
+        "S": "QJ5",
+        "H": "AK84",
+        "D": "K73",
+        "C": "A96"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 3. ♣: 3. Poprawna odzywka to: 3♣. Wszystkie warunki są spełnione: maksimum, co najmniej trzy karty poparcia oraz A, K lub D."
+    },
+    {
+      "id": "minor-transfer-response-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-super-diamonds",
+      "hand": {
+        "S": "K84",
+        "H": "AQ7",
+        "D": "QJ6",
+        "C": "AJ95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 3. ♦: 3. ♣: 4. Poprawna odzywka to: 3♦. Wszystkie warunki są spełnione: maksimum, co najmniej trzy karty poparcia oraz A, K lub D."
+    },
+    {
+      "id": "minor-transfer-response-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-no-fit",
+      "hand": {
+        "S": "AQ4",
+        "H": "KJ83",
+        "D": "AK76",
+        "C": "95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 4. ♦: 4. ♣: 2. Poprawna odzywka to: 2BA. Samo maksimum nie wystarcza: brak wymaganego poparcia. Zgłoś odzywkę pośrednią."
+    },
+    {
+      "id": "minor-transfer-response-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "opener-minimum",
+      "hand": {
+        "S": "AQ4",
+        "H": "AQ83",
+        "D": "Q76",
+        "C": "J95"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3C",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 15. ♠: 3. ♥: 4. ♦: 3. ♣: 3. Poprawna odzywka to: 3♣. Poparcie bez maksimum nie wystarcza. Zgłoś odzywkę pośrednią i spasuj na zakończenie partnera w trzech w kolor młodszy. 3♦."
+    },
+    {
+      "id": "minor-transfer-response-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-pass-superaccept",
+      "hand": {
+        "S": "84",
+        "H": "Q7",
+        "D": "963",
+        "C": "J98742"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "PASS",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 3. ♠: 2. ♥: 2. ♦: 3. ♣: 6. Poprawna odzywka to: Pas. Pas ze słabą ręką: superakcept nie wymusza końcówki. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "weak-complete-transfer",
+      "hand": {
+        "S": "J84",
+        "H": "75",
+        "D": "Q98742",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 3. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Poprawna odzywka to: 3♦. Odzywka pośrednia jest sztuczna i nie wolno na nią pasować. Dokończ Transfer w kolorze młodszym do gry. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-hearts",
+      "hand": {
+        "S": "K84",
+        "H": "6",
+        "D": "AQ7",
+        "C": "AQJ953"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 16. ♠: 3. ♥: 1. ♦: 3. ♣: 6. Poprawna odzywka to: 3♥. Nowy kolor starszy na wysokości trzech pokazuje singla lub renons i forsuje do końcówki; nie jest naturalny ani samym zatrzymaniem."
+    },
+    {
+      "id": "minor-transfer-response-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "short-spades",
+      "hand": {
+        "S": "6",
+        "H": "K84",
+        "D": "AQJ953",
+        "C": "AQ7"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 16. ♠: 1. ♥: 3. ♦: 6. ♣: 3. Poprawna odzywka to: 3♠. Nowy kolor starszy na wysokości trzech pokazuje singla lub renons i forsuje do końcówki; nie jest naturalny ani samym zatrzymaniem. 3♣."
+    },
+    {
+      "id": "minor-transfer-response-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "running-clubs-game",
+      "hand": {
+        "S": "K7",
+        "H": "842",
+        "D": "95",
+        "C": "KQJ973"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 9. ♠: 2. ♥: 3. ♦: 2. ♣: 6. Poprawna odzywka to: 3BA. KQJxxx naprzeciw Axx lub dłuższego daje sześć lew nawet przy 4–0. Licytuj 3BA."
+    },
+    {
+      "id": "minor-transfer-response-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "natural-slam-try",
+      "hand": {
+        "S": "K84",
+        "H": "A7",
+        "D": "AQJ973",
+        "C": "K5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Poprawna odzywka to: 4♦. Cztery w kolor młodszy to naturalna próba szlemikowa forsująca do końcówki. Nie Minorwood ani pytanie o asy; superakcept nie jest konieczny. 3♣."
+    }
+  ]
+}
