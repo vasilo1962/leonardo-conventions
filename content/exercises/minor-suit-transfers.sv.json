@@ -1,8 +1,8 @@
 {
   "title": "Transfer till lågfärg",
   "language": "sv",
-  "route": "sv/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "sv/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Svara på 1NT",
     "response": "Acceptans och fortsättningar",
@@ -743,5 +743,8 @@
       "situation": "Vad bjuder du?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Rätt bud är: 4♦. Fyra i lågfärgen är en naturlig slaminvit med utgångskrav. Inte Minorwood eller essfråga; superaccept behövs inte. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "sv/minor-suit-transfers/practice/"
   ]
 }

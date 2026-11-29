@@ -1,8 +1,8 @@
 {
   "title": "Transfer í láglit",
   "language": "is",
-  "route": "is/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "is/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Ég svara 1G",
     "response": "Samþykki og framhald",
@@ -743,5 +743,8 @@
       "situation": "Hvað segirðu?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Rétt sögn er: 4♦. Fjórir í láglitnum er eðlileg slemmutilraun með geimkröfu. Ekki Minorwood eða ásaspurning; superaccept er ekki nauðsynlegt. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "is/minor-suit-transfers/practice/"
   ]
 }

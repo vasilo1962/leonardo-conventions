@@ -1,8 +1,8 @@
 {
   "title": "Minör Transfer",
   "language": "tr",
-  "route": "tr/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "tr/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "1NT’ye cevap veriyorum",
     "response": "Kabul ve devamlar",
@@ -743,5 +743,8 @@
       "situation": "Ne dersin?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Doğru konuşma: 4♦. Minörde dört doğal şlem davetidir ve zon forsingdir. Minorwood ya da as sorusu değildir; süper kabul gerekli değildir. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "tr/minor-suit-transfers/practice/"
   ]
 }

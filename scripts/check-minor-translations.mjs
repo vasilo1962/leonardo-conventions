@@ -21,7 +21,8 @@ for(const {code,dir} of langs){
   assert.ok(explanation.trim());assert.ok(situation.trim());
   if(code!=='el')assert.ok(!/[\u0370-\u03ff]/.test(explanation+situation),code);
  }
- const html=read(`site/${code}/minor-suit-transfers/practice/index.html`);
+ assert.equal(q.route,code==='el'?'el/minor-suit-transfers/practice/':`${code}/minor-suit-transfers-practice/`);
+ const html=read(`site/${q.route}index.html`);
  assert.ok(html.includes(`<html lang="${code}"`),code);
  assert.equal(html.includes('dir="rtl"'),dir==='rtl',code);
  assert.deepEqual(JSON.parse(html.match(/<script type="application\/json" id="exercise-data">([\s\S]*?)<\/script>/)[1]),q,code);

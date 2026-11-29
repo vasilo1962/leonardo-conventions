@@ -1,8 +1,8 @@
 {
   "title": "低花Transfer",
   "language": "zh",
-  "route": "zh/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "zh/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "应叫1NT",
     "response": "接受和延续",
@@ -743,5 +743,8 @@
       "situation": "你叫什么？",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. 正确叫品是: 4♦. 四阶低花是自然的满贯试探，逼叫成局。不是Minorwood或问A；不要求开叫人先超级接受。 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "zh/minor-suit-transfers/practice/"
   ]
 }

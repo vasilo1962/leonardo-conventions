@@ -1,8 +1,8 @@
 {
   "title": "Transfery na kolory młodsze",
   "language": "pl",
-  "route": "pl/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "pl/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Odpowiadam na 1BA",
     "response": "Akceptacja i kontynuacja",
@@ -743,5 +743,8 @@
       "situation": "Co licytujesz?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Poprawna odzywka to: 4♦. Cztery w kolor młodszy to naturalna próba szlemikowa forsująca do końcówki. Nie Minorwood ani pytanie o asy; superakcept nie jest konieczny. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "pl/minor-suit-transfers/practice/"
   ]
 }

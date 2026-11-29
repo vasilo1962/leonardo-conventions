@@ -1,8 +1,8 @@
 {
   "title": "Transfer a los menores",
   "language": "es",
-  "route": "es/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "es/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Respondo a 1ST",
     "response": "Aceptación y continuaciones",
@@ -743,5 +743,8 @@
       "situation": "¿Qué declaras?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. La voz correcta es: 4♦. Cuatro del menor es una invitación natural a slam, forcing a manga. No es Minorwood ni pregunta de ases; no hace falta superaceptación. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "es/minor-suit-transfers/practice/"
   ]
 }

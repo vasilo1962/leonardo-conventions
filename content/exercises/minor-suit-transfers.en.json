@@ -1,8 +1,8 @@
 {
   "title": "Minor-suit Transfers",
   "language": "en",
-  "route": "en/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "en/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Respond to 1NT",
     "response": "Acceptance and continuations",
@@ -743,5 +743,8 @@
       "situation": "What do you bid?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. The correct bid is: 4♦. Four of the minor is a natural slam try, game forcing. It is not Minorwood or an ace ask; opener need not have superaccepted. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "en/minor-suit-transfers/practice/"
   ]
 }

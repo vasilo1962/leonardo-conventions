@@ -1,8 +1,8 @@
 {
   "title": "マイナースートのTransfer",
   "language": "ja",
-  "route": "ja/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "ja/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "1NTに応答する",
     "response": "承認と継続",
@@ -743,5 +743,8 @@
       "situation": "何をビッドしますか？",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. 正しいビッドは: 4♦. 4の代のマイナーはナチュラルなスラムトライでゲームフォーシングです。Minorwoodやエースアスクではなく、スーパーアクセプトも必須ではありません。 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "ja/minor-suit-transfers/practice/"
   ]
 }

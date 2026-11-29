@@ -1,8 +1,8 @@
 {
   "title": "Transfer למיינור",
   "language": "he",
-  "route": "he/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "he/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "משיבים ל־1NT",
     "response": "קבלה והמשך",
@@ -743,5 +743,8 @@
       "situation": "מה תכריזו?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. ההכרזה הנכונה היא: 4♦. ארבע במיינור היא הזמנה טבעית לסלם ומחייבת למשחק מלא. לא Minorwood או שאלת אסים; אין צורך בסופר אקספט. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "he/minor-suit-transfers/practice/"
   ]
 }

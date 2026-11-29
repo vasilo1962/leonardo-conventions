@@ -1,8 +1,8 @@
 {
   "title": "Transfer naar de lage kleuren",
   "language": "nl",
-  "route": "nl/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "nl/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Antwoorden op 1SA",
     "response": "Acceptatie en voortzettingen",
@@ -743,5 +743,8 @@
       "situation": "Wat bied je?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Het juiste bod is: 4♦. Vier in de lage kleur is een natuurlijke mancheforcing slempoging. Geen Minorwood of azenvraag; een superaccept is niet nodig. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "nl/minor-suit-transfers/practice/"
   ]
 }

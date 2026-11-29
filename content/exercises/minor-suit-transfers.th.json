@@ -1,8 +1,8 @@
 {
   "title": "Transfer ไปชุดไมเนอร์",
   "language": "th",
-  "route": "th/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "th/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "ตอบ 1NT",
     "response": "การยอมรับและความต่อเนื่อง",
@@ -743,5 +743,8 @@
       "situation": "คุณบิดอะไร?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. บิดที่ถูกต้องคือ: 4♦. สี่ไมเนอร์เป็นการเชิญสแลมตามธรรมชาติและบังคับถึงเกม ไม่ใช่ Minorwood หรือถามเอซ และไม่จำเป็นต้องมี superaccept ก่อน 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "th/minor-suit-transfers/practice/"
   ]
 }

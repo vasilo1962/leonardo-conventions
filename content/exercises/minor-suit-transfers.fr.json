@@ -1,8 +1,8 @@
 {
   "title": "Transfer en mineure",
   "language": "fr",
-  "route": "fr/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "fr/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Répondre à 1SA",
     "response": "Acceptation et continuations",
@@ -743,5 +743,8 @@
       "situation": "Que dites-vous ?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. La bonne enchère est: 4♦. Quatre dans la mineure est une proposition naturelle de chelem, forcing de manche. Ce n'est ni Minorwood ni une demande d'as; la super-acceptation n'est pas indispensable. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "fr/minor-suit-transfers/practice/"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "title": "마이너 수트 Transfer",
   "language": "ko",
-  "route": "ko/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "ko/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "1NT에 응답",
     "response": "수락 및 지속",
@@ -743,5 +743,8 @@
       "situation": "무엇을 비드하나요?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. 올바른 비드: 4♦. 4레벨 마이너는 내추럴 슬램 트라이이며 게임 포싱입니다. Minorwood나 에이스 질문이 아니고, 슈퍼 억셉트도 필수가 아닙니다. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "ko/minor-suit-transfers/practice/"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "title": "Transfer minor színre",
   "language": "hu",
-  "route": "hu/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "hu/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Válaszolok 1NT-re",
     "response": "Elfogadás és folytatás",
@@ -743,5 +743,8 @@
       "situation": "Mit licitálsz?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. A helyes licit: 4♦. Négy a minor színben természetes, gémforsz szlemkísérlet. Nem Minorwood vagy ászkérdés; nem szükséges szuperelfogadás. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "hu/minor-suit-transfers/practice/"
   ]
 }

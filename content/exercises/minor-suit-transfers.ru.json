@@ -1,8 +1,8 @@
 {
   "title": "Трансферы в миноры",
   "language": "ru",
-  "route": "ru/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "ru/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Отвечаю на 1БК",
     "response": "Принятие и продолжение",
@@ -743,5 +743,8 @@
       "situation": "Что заявляете?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Правильная заявка: 4♦. Четыре в миноре — натуральная попытка шлема, форсирующая до гейма. Не Minorwood и не вопрос о тузах; суперакцепт не обязателен. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "ru/minor-suit-transfers/practice/"
   ]
 }

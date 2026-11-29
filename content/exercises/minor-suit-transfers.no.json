@@ -1,8 +1,8 @@
 {
   "title": "Transfer til minor",
   "language": "no",
-  "route": "no/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "no/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Svar på 1NT",
     "response": "Aksept og fortsettelser",
@@ -743,5 +743,8 @@
       "situation": "Hva melder du?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Riktig melding er: 4♦. Fire i minorfargen er en naturlig sleminvitt med utgangskrav. Ikke Minorwood eller ess-spørsmål; superaksept er ikke nødvendig. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "no/minor-suit-transfers/practice/"
   ]
 }

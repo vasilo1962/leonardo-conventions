@@ -1,8 +1,8 @@
 {
   "title": "Transfer para os menores",
   "language": "pt",
-  "route": "pt/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "pt/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Respondo a 1ST",
     "response": "Aceitação e continuações",
@@ -743,5 +743,8 @@
       "situation": "O que marcas?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. A voz certa é: 4♦. Quatro do menor é um convite natural a cheleme, forcing a manga. Não é Minorwood nem pergunta de ases; não exige superaceitação. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "pt/minor-suit-transfers/practice/"
   ]
 }

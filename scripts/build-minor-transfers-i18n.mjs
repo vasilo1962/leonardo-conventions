@@ -24,7 +24,7 @@ for(const {code} of langs.filter(l=>l.code!=='el')){
  a.titles[code]=t.title;desc[slug][code]=t.meta;
  const old=JSON.parse(read(`content/exercises/jacoby-transfer.${code}.json`));
  const data=structuredClone(greek);
- data.language=code;data.route=`${code}/${slug}/practice/`;data.lessonHref='../';data.title=t.title;
+ data.language=code;data.route=`${code}/${slug}-practice/`;data.lessonHref=`../${slug}/`;data.legacyRoutes=[`${code}/${slug}/practice/`];data.title=t.title;
  data.ui=structuredClone(old.ui);
  Object.assign(data.ui,{response:t.response||old.ui.response,responseQuestion:old.ui.locale.question,description:t.meta,agreements:t.agreements||old.ui.agreements});
  Object.assign(data.ui.locale,{response:data.ui.response});
@@ -35,7 +35,7 @@ for(const {code} of langs.filter(l=>l.code!=='el')){
   q.situation=i<10?old.questions.find(x=>x.role==='overcall').situation:old.ui.locale.question;
  });
  write(`content/exercises/${slug}.${code}.json`,JSON.stringify(data,null,2)+'\n');
- a.exerciseUi[code]={title:`${old.ui.locale.exercises} · ${t.title}`,text:t.meta,button:old.ui.locale.exercises,href:'practice/'};
+ a.exerciseUi[code]={title:`${old.ui.locale.exercises} · ${t.title}`,text:t.meta,button:old.ui.locale.exercises,href:`../${slug}-practice/`};
 }
 let source=read('scripts/articles.mjs');
 source=source.replace(/  \{ slug: 'minor-suit-transfers',[\s\S]*?description: '[^']*' \},/, '  '+JSON.stringify(a)+',');

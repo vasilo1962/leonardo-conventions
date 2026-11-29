@@ -1,8 +1,8 @@
 {
   "title": "Transfer per i minori",
   "language": "it",
-  "route": "it/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "it/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Rispondo a 1SA",
     "response": "Accettazione e continuazione",
@@ -743,5 +743,8 @@
       "situation": "Cosa dichiari?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. La dichiarazione corretta è: 4♦. Quattro nel minore è un invito naturale a slam, forzante a manche. Non è Minorwood né richiesta d'assi; non serve la superaccettazione. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "it/minor-suit-transfers/practice/"
   ]
 }

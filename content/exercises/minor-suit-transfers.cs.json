@@ -1,8 +1,8 @@
 {
   "title": "Transfery do levných barev",
   "language": "cs",
-  "route": "cs/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "cs/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Odpovídám na 1BT",
     "response": "Přijetí a pokračování",
@@ -743,5 +743,8 @@
       "situation": "Co dražíš?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Správná hláška je: 4♦. Čtyři v levné barvě je přirozený slemový pokus forsující do manše. Nejde o Minorwood ani dotaz na esa; superakceptace není nutná. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "cs/minor-suit-transfers/practice/"
   ]
 }

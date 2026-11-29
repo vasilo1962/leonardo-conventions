@@ -1,8 +1,8 @@
 {
   "title": "Transfer alaväreihin",
   "language": "fi",
-  "route": "fi/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "fi/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Vastaan 1NT:iin",
     "response": "Hyväksyminen ja jatkot",
@@ -743,5 +743,8 @@
       "situation": "Mitä tarjoat?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Oikea tarjous on: 4♦. Neljä alavärissä on luonnollinen täyspeliin pakottava slammivihje. Ei Minorwood tai ässäkysely; superhyväksyntää ei tarvita. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "fi/minor-suit-transfers/practice/"
   ]
 }

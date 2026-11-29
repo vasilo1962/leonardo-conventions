@@ -1,8 +1,8 @@
 {
   "title": "माइनर सूट के लिए Transfer",
   "language": "hi",
-  "route": "hi/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "hi/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "1NT का जवाब",
     "response": "स्वीकृति और निरंतरता",
@@ -743,5 +743,8 @@
       "situation": "क्या बोलेंगे?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. सही बोली है: 4♦. चार माइनर प्राकृतिक स्लैम आमंत्रण है और गेम फोर्सिंग है। यह Minorwood या ऐस पूछना नहीं है; superaccept आवश्यक नहीं। 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "hi/minor-suit-transfers/practice/"
   ]
 }

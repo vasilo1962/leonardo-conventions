@@ -1,8 +1,8 @@
 {
   "title": "Transfer للألوان الصغيرة",
   "language": "ar",
-  "route": "ar/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "ar/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "أجيب على 1NT",
     "response": "القبول والاستمرار",
@@ -743,5 +743,8 @@
       "situation": "ماذا تعلن؟",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. الإعلان الصحيح هو: 4♦. أربعة في اللون الصغير دعوة طبيعية إلى السلم تُلزم بالجيم. ليست Minorwood أو سؤال الآسات، ولا تتطلب Superaccept سابقًا. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "ar/minor-suit-transfers/practice/"
   ]
 }

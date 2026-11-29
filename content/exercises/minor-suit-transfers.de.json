@@ -1,8 +1,8 @@
 {
   "title": "Transfer auf Unterfarben",
   "language": "de",
-  "route": "de/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "de/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Auf 1SA antworten",
     "response": "Annahme und Fortsetzungen",
@@ -743,5 +743,8 @@
       "situation": "Was bietest du?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Das richtige Gebot ist: 4♦. Vier in der Unterfarbe ist ein natürlicher, partieforcierender Schlemmversuch. Keine Assfrage und kein Minorwood; ein Superakzept ist nicht nötig. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "de/minor-suit-transfers/practice/"
   ]
 }

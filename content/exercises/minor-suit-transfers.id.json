@@ -1,8 +1,8 @@
 {
   "title": "Transfer ke warna minor",
   "language": "id",
-  "route": "id/minor-suit-transfers/practice/",
-  "lessonHref": "../",
+  "route": "id/minor-suit-transfers-practice/",
+  "lessonHref": "../minor-suit-transfers/",
   "ui": {
     "overcall": "Menjawab 1NT",
     "response": "Penerimaan dan kelanjutan",
@@ -743,5 +743,8 @@
       "situation": "Apa tawaranmu?",
       "explanation": "HCP: 17. ♠: 3. ♥: 2. ♦: 6. ♣: 2. Tawaran yang benar adalah: 4♦. Empat minor adalah ajakan slam alami, forcing ke game. Bukan Minorwood atau pertanyaan as; superaccept tidak diperlukan. 3♣."
     }
+  ],
+  "legacyRoutes": [
+    "id/minor-suit-transfers/practice/"
   ]
 }
