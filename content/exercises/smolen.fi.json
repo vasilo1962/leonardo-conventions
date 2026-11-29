@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "fi",
+  "route": "fi/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Tee tarjous vastaajana",
+    "response": "Jatka avaajana",
+    "overcallQuestion": "Mitä tarjoat?",
+    "responseQuestion": "Mitä tarjoat?",
+    "description": "Smolen 1NT-avauksen jälkeen: 5–4-jakauma pääväreissä, 5–3-sopin etsiminen ja avaajan jatkotoimenpiteet. Teoriaa, esimerkkejä ja interaktiivisia harjoituksia.",
+    "agreements": "1NT: 15–17 HCP. Sarjan 1NT – 2♣ – 2♦ jälkeen hyppäämme kolmannelle tasolle neljän kortin ylämaassamme. Se viittaa viiteen korttiin toisessa ylämaassa ja täyspelivoimaan. Smolen on konventionaalinen ja täyspelivaatimus. Pari ei saa passata eikä tulkita tarjousta luonnolliseksi täyspelikutsuksi tarjotussa maassa.",
+    "locale": {
+      "exercises": "Harjoitukset",
+      "back": "Takaisin oppituntiin",
+      "eyebrow": "HARJOITUKSET",
+      "intro": "Näet vain oman kätesi. Valitse tarjous tarjouslaatikosta.",
+      "type": "Harjoituksen tyyppi",
+      "previous": "Edellinen harjoitus",
+      "exercise": "Harjoitus",
+      "correctCount": "Oikein",
+      "vulnerability": "Ei vaarassa",
+      "table": "Harjoituspöytä",
+      "question": "Mitä tarjoat?",
+      "hand": "Kätesi, 13 korttia",
+      "you": "Sinä",
+      "south": "Etelä",
+      "turn": "Sinun vuorosi",
+      "result": "Tulos",
+      "next": "Seuraava harjoitus",
+      "completed": "Ryhmä valmis",
+      "restart": "Samat kädet uudelleen",
+      "return": "Takaisin oppituntiin",
+      "noscript": "Vuorovaikutteiset harjoitukset vaativat JavaScriptin.",
+      "footer": "Konventioharjoitukset",
+      "pass": "Passi",
+      "double": "Kahdennus",
+      "redouble": "Vastakahdennus",
+      "auction": "Tarjoussarja tähän asti",
+      "partner": "Partneri",
+      "opponent": "Vastustaja",
+      "noBid": "ei tarjousta tällä kierroksella",
+      "answered": "Vastattu",
+      "correct": "Oikein!",
+      "rightBid": "Oikea tarjous on",
+      "choice": "Valintasi",
+      "seeResult": "Katso tulos",
+      "bidLevels": "Tarjoukset 1–7",
+      "actions": "Passi, kahdennus ja vastakahdennus",
+      "groupDone": "Ryhmä valmis",
+      "points": "pistettä",
+      "alreadyAnswered": "Olet jo vastannut.",
+      "overcall": "Tee tarjous vastaajana",
+      "response": "Jatka avaajana"
+    },
+    "suitNames": {
+      "S": "pata",
+      "H": "hertta",
+      "D": "ruutu",
+      "C": "risti",
+      "NT": "sangi"
+    },
+    "rankNames": {
+      "A": "ässä",
+      "K": "kuningas",
+      "Q": "rouva",
+      "J": "sotamies",
+      "T": "kymmenen"
+    },
+    "positions": {
+      "W": "Länsi",
+      "N": "Pohjoinen",
+      "E": "Itä",
+      "S": "Etelä"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "11 arvopistettä. Viisi korttia maassa pata, neljä maassa hertta ja täyspelivoima. Tarjoamme 3♥, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "12 arvopistettä. Viisi korttia maassa hertta, neljä maassa pata ja täyspelivoima. Tarjoamme 3♠, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "13 arvopistettä. Viisi korttia maassa pata, neljä maassa hertta ja täyspelivoima. Tarjoamme 3♥, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "11 arvopistettä. Viisi korttia maassa hertta, neljä maassa pata ja täyspelivoima. Tarjoamme 3♠, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "12 arvopistettä. Viisi korttia maassa pata, neljä maassa hertta ja täyspelivoima. Tarjoamme 3♥, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "13 arvopistettä. Viisi korttia maassa hertta, neljä maassa pata ja täyspelivoima. Tarjoamme 3♠, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "13 arvopistettä. Viisi korttia maassa pata, neljä maassa hertta ja täyspelivoima. Tarjoamme 3♥, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "12 arvopistettä. Viisi korttia maassa hertta, neljä maassa pata ja täyspelivoima. Tarjoamme 3♠, Smolen: neljän kortin ylämaa viittaa viiteen korttiin toisessa ylämaassa. Avaaja etsii 5–3-valttiyhteyttä. Tarjous on täyspelivaatimus."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "5 arvopistettä, viisi pataa ja neljä herttaa. Tarjoamme 2♥, Jacoby Transfer pataan, ja passaamme 2♠:iin. Smolenin vaatima täyspelivoima puuttuu."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "12 arvopistettä ja viisi herttaa, mutta vain kaksi pataa. Tarjoamme 2♦, Jacoby Transfer herttaan, ja 2♥:n jälkeen 3NT. Avaaja valitsee 3NT:n tai 4♥:n. Smolen vaatii myös neljä korttia toisessa ylämaassa."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "15 arvopistettä. Parin 3♥ Smolen näyttää viisi pataa ja neljä herttaa. Kolmella padalla tarjoamme 3♠, näyttäen 5–3-valttiyhteyden ja jättäen tilaa slammille. 3♠:iin ei saa passata: sarja on täyspelivaatimus. Ilman slammi-innostusta vastaaja tarjoaa 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "17 arvopistettä. 3♠ Smolen näyttää viisi herttaa ja neljä pataa. Kolmella hertalla tarjoamme 4♥. Pari on näyttänyt täyspelivoiman; maksimia ei tarvita."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "17 arvopistettä. 3♥ Smolen näyttää viisi korttia maassa pata ja neljä maassa hertta. Vain kahdella kortilla maassa pata tarjoamme 3NT. Kolme korttia maassa hertta ei anna kahdeksan kortin valttiyhteyttä. Ilman slammikiinnostusta vastaaja passaa."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "15 arvopistettä. 3♠ Smolen näyttää viisi korttia maassa hertta ja neljä maassa pata. Vain kahdella kortilla maassa hertta tarjoamme 3NT. Kolme korttia maassa pata ei anna kahdeksan kortin valttiyhteyttä. Ilman slammikiinnostusta vastaaja passaa."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "16 arvopistettä. Parin 3♥ Smolen näyttää viisi pataa ja neljä herttaa. Kolmella padalla tarjoamme 3♠, näyttäen 5–3-valttiyhteyden ja jättäen tilaa slammille. 3♠:iin ei saa passata: sarja on täyspelivaatimus. Ilman slammi-innostusta vastaaja tarjoaa 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "15 arvopistettä. 3♠ Smolen näyttää viisi herttaa ja neljä pataa. Kolmella hertalla tarjoamme 4♥. Pari on näyttänyt täyspelivoiman; maksimia ei tarvita."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "15 arvopistettä. 3♥ Smolen näyttää viisi korttia maassa pata ja neljä maassa hertta. Vain kahdella kortilla maassa pata tarjoamme 3NT. Kolme korttia maassa hertta ei anna kahdeksan kortin valttiyhteyttä. Ilman slammikiinnostusta vastaaja passaa."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "17 arvopistettä. 3♠ Smolen näyttää viisi korttia maassa hertta ja neljä maassa pata. Vain kahdella kortilla maassa hertta tarjoamme 3NT. Kolme korttia maassa pata ei anna kahdeksan kortin valttiyhteyttä. Ilman slammikiinnostusta vastaaja passaa."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "17 arvopistettä. Parin 3♥ Smolen näyttää viisi pataa ja neljä herttaa. Kolmella padalla tarjoamme 3♠, näyttäen 5–3-valttiyhteyden ja jättäen tilaa slammille. 3♠:iin ei saa passata: sarja on täyspelivaatimus. Ilman slammi-innostusta vastaaja tarjoaa 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mitä tarjoat?",
+      "explanation": "16 arvopistettä. 3♠ Smolen näyttää viisi herttaa ja neljä pataa. Kolmella hertalla tarjoamme 4♥. Pari on näyttänyt täyspelivoiman; maksimia ei tarvita."
+    }
+  ],
+  "legacyRoutes": [
+    "fi/smolen/practice/"
+  ]
+}

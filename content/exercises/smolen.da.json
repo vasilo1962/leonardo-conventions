@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "da",
+  "route": "da/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Meld som svarhånd",
+    "response": "Fortsæt som åbner",
+    "overcallQuestion": "Hvad melder du?",
+    "responseQuestion": "Hvad melder du?",
+    "description": "Smolen efter en 1UT-åbning: 5–4 i de store farver, at finde en 5–3-tilpasning samt åbnerens videre meldinger. Teori, eksempler og interaktive øvelser.",
+    "agreements": "1UT: 15–17 HCP. Efter 1UT – 2♣ – 2♦ springer vi til tre i vores firekorts majorfarve. Det antyder fem kort i den anden major og udgangsstyrke. Smolen er konventionelt og udgangskrævende. Makker må ikke passe eller opfatte meldingen som en naturlig invitation i farven.",
+    "locale": {
+      "exercises": "Øvelser",
+      "back": "Tilbage til lektionen",
+      "eyebrow": "ØVELSER",
+      "intro": "Du ser kun din hånd. Vælg din melding i meldekassen.",
+      "type": "Øvelsestype",
+      "previous": "Forrige øvelse",
+      "exercise": "Øvelse",
+      "correctCount": "Rigtige",
+      "vulnerability": "Ingen i zonen",
+      "table": "Øvelsesbord",
+      "question": "Hvad melder du?",
+      "hand": "Din hånd, 13 kort",
+      "you": "Du",
+      "south": "Syd",
+      "turn": "Din tur",
+      "result": "Resultat",
+      "next": "Næste øvelse",
+      "completed": "Gruppen er færdig",
+      "restart": "Samme hænder igen",
+      "return": "Tilbage til lektionen",
+      "noscript": "Interaktive øvelser kræver JavaScript.",
+      "footer": "Konventionsøvelser",
+      "pass": "Pas",
+      "double": "Dobler",
+      "redouble": "Redobler",
+      "auction": "Meldinger hidtil",
+      "partner": "Makker",
+      "opponent": "Modstander",
+      "noBid": "ingen melding i denne runde",
+      "answered": "Du har svaret",
+      "correct": "Rigtigt!",
+      "rightBid": "Den rigtige melding er",
+      "choice": "Dit valg",
+      "seeResult": "Se resultatet",
+      "bidLevels": "Meldinger fra 1 til 7",
+      "actions": "Pas, dobler og redobler",
+      "groupDone": "Gruppen er færdig",
+      "points": "point",
+      "alreadyAnswered": "Du har allerede svaret.",
+      "overcall": "Meld som svarhånd",
+      "response": "Fortsæt som åbner"
+    },
+    "suitNames": {
+      "S": "spar",
+      "H": "hjerter",
+      "D": "ruder",
+      "C": "klør",
+      "NT": "sans"
+    },
+    "rankNames": {
+      "A": "es",
+      "K": "konge",
+      "Q": "dame",
+      "J": "knægt",
+      "T": "ti"
+    },
+    "positions": {
+      "W": "Vest",
+      "N": "Nord",
+      "E": "Øst",
+      "S": "Syd"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "11 honnørpoint. Fem spar, fire hjerter og udgangsstyrke. Vi melder 3♥, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "12 honnørpoint. Fem hjerter, fire spar og udgangsstyrke. Vi melder 3♠, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "13 honnørpoint. Fem spar, fire hjerter og udgangsstyrke. Vi melder 3♥, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "11 honnørpoint. Fem hjerter, fire spar og udgangsstyrke. Vi melder 3♠, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "12 honnørpoint. Fem spar, fire hjerter og udgangsstyrke. Vi melder 3♥, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "13 honnørpoint. Fem hjerter, fire spar og udgangsstyrke. Vi melder 3♠, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "13 honnørpoint. Fem spar, fire hjerter og udgangsstyrke. Vi melder 3♥, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "12 honnørpoint. Fem hjerter, fire spar og udgangsstyrke. Vi melder 3♠, Smolen: firekortsfarven antyder fem kort i den anden major. Åbner søger en 5–3-tilpasning. Meldingen er udgangskrævende."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "5 honnørpoint, fem spar og fire hjerter. Vi melder 2♥, Jacoby Transfer til spar, og passer til 2♠. Vi har ikke udgangsstyrke til Smolen."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "12 honnørpoint og fem hjerter, men kun to spar. Vi melder 2♦, Jacoby Transfer til hjerter, og derefter 3UT efter 2♥. Åbner vælger 3UT eller 4♥. Smolen kræver også fire kort i den anden major."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "15 honnørpoint. Makkers 3♥ Smolen viser fem spar og fire hjerter. Med tre spar melder vi 3♠ og viser 5–3-tilpasningen med plads til slem. 3♠ må ikke passes; forløbet er udgangskrævende. Uden sleminteresse melder svarer 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "17 honnørpoint. 3♠ Smolen viser fem hjerter og fire spar. Med tre hjerter melder vi 4♥. Makker har vist udgangsstyrke; vi behøver ikke maksimum."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "17 honnørpoint. 3♥ Smolen viser fem spar og fire hjerter. Med kun to spar melder vi 3UT. Tre hjerter giver ikke en ottekortstilpasning. Uden sleminteresse passer svarer."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "15 honnørpoint. 3♠ Smolen viser fem hjerter og fire spar. Med kun to hjerter melder vi 3UT. Tre spar giver ikke en ottekortstilpasning. Uden sleminteresse passer svarer."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "16 honnørpoint. Makkers 3♥ Smolen viser fem spar og fire hjerter. Med tre spar melder vi 3♠ og viser 5–3-tilpasningen med plads til slem. 3♠ må ikke passes; forløbet er udgangskrævende. Uden sleminteresse melder svarer 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "15 honnørpoint. 3♠ Smolen viser fem hjerter og fire spar. Med tre hjerter melder vi 4♥. Makker har vist udgangsstyrke; vi behøver ikke maksimum."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "15 honnørpoint. 3♥ Smolen viser fem spar og fire hjerter. Med kun to spar melder vi 3UT. Tre hjerter giver ikke en ottekortstilpasning. Uden sleminteresse passer svarer."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "17 honnørpoint. 3♠ Smolen viser fem hjerter og fire spar. Med kun to hjerter melder vi 3UT. Tre spar giver ikke en ottekortstilpasning. Uden sleminteresse passer svarer."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "17 honnørpoint. Makkers 3♥ Smolen viser fem spar og fire hjerter. Med tre spar melder vi 3♠ og viser 5–3-tilpasningen med plads til slem. 3♠ må ikke passes; forløbet er udgangskrævende. Uden sleminteresse melder svarer 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Hvad melder du?",
+      "explanation": "16 honnørpoint. 3♠ Smolen viser fem hjerter og fire spar. Med tre hjerter melder vi 4♥. Makker har vist udgangsstyrke; vi behøver ikke maksimum."
+    }
+  ],
+  "legacyRoutes": [
+    "da/smolen/practice/"
+  ]
+}

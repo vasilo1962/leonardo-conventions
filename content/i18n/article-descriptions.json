@@ -423,6 +423,31 @@
     "ko": "1NT 후 마이너 수트 Transfer: 억셉트, 슈퍼 억셉트, 약한 손·게임 점수·슬램 관심에 따른 후속 비드. 이론, 예시와 연습."
   },
   "smolen": {
-    "el": "Smolen μετά από άνοιγμα 1ΝΤ: 5–4 στα μαζέρ, αναζήτηση φιτ 5–3 και συνέχειες του ανοίξαντος. Θεωρία, παραδείγματα και διαδραστικές ασκήσεις."
+    "el": "Smolen μετά από άνοιγμα 1ΝΤ: 5–4 στα μαζέρ, αναζήτηση φιτ 5–3 και συνέχειες του ανοίξαντος. Θεωρία, παραδείγματα και διαδραστικές ασκήσεις.",
+    "en": "Smolen after a 1NT opening: 5–4 in the majors, finding a 5–3 fit and opener’s continuations. Theory, examples and interactive exercises.",
+    "fr": "Smolen après l’ouverture de 1SA : 5–4 dans les majeures, recherche d’un fit 5–3 et suites de l’ouvreur. Théorie, exemples et exercices interactifs.",
+    "de": "Smolen nach einer 1SA-Eröffnung: 5–4 in den Oberfarben, Suche nach einem 5–3-Fit und Fortsetzungen des Eröffners. Theorie, Beispiele und interaktive Übungen.",
+    "it": "Smolen dopo l’apertura di 1SA: 5–4 nei nobili, ricerca del fit 5–3 e continuazioni dell’apertore. Teoria, esempi ed esercizi interattivi.",
+    "es": "Smolen tras una apertura de 1ST: 5–4 en los mayores, búsqueda del fit 5–3 y continuaciones del abridor. Teoría, ejemplos y ejercicios interactivos.",
+    "pt": "Smolen após a abertura de 1ST: 5–4 nos naipes ricos, procura de um fit 5–3 e continuações do abridor. Teoria, exemplos e exercícios interativos.",
+    "nl": "Smolen na een 1SA-opening: 5–4 in de hoge kleuren, zoeken naar een 5–3-fit en vervolgbiedingen van de openaar. Theorie, voorbeelden en interactieve oefeningen.",
+    "tr": "1NT açışından sonra Smolen: Majörlerde 5–4 dağılım, 5–3 uyumunu bulma ve açıcının devam hamleleri. Teori, örnekler ve interaktif alıştırmalar.",
+    "sv": "Smolen efter en 1NT-öppning: 5–4 i högfärgerna, att hitta en 5–3-anpassning samt öppnarens fortsatta bud. Teori, exempel och interaktiva övningar.",
+    "da": "Smolen efter en 1UT-åbning: 5–4 i de store farver, at finde en 5–3-tilpasning samt åbnerens videre meldinger. Teori, eksempler og interaktive øvelser.",
+    "no": "Smolen etter en 1NT-åpning: 5–4 i majorfargene, hvordan finne en 5–3-tilpasning, og åpnerens videre meldinger. Teori, eksempler og interaktive øvelser.",
+    "fi": "Smolen 1NT-avauksen jälkeen: 5–4-jakauma pääväreissä, 5–3-sopin etsiminen ja avaajan jatkotoimenpiteet. Teoriaa, esimerkkejä ja interaktiivisia harjoituksia.",
+    "pl": "Konwencja Smolen po otwarciu 1BA: układ 5–4 w kolorach starszych, poszukiwanie uzgodnienia 5–3 oraz dalsze odzywki otwierającego. Teoria, przykłady i ćwiczenia interaktywne.",
+    "cs": "Smolen po zahájení 1BT: rozloha 5–4 v barvách vyšších (majorech), hledání shody 5–3 a pokračování zahajovatele. Teorie, příklady a interaktivní cvičení.",
+    "hu": "Smolen 1NT-nyitás után: 5–4 elosztás a major színekben, az 5–3-as összhang megtalálása, valamint a nyitó további licitjei. Elmélet, példák és interaktív feladatok.",
+    "is": "Smolen eftir 1G-opnun: 5–4 í litunum (hjarta og spaða), leit að 5–3-samstæðu og framhald hjá opnara. Kenning, dæmi og gagnvirkar æfingar.",
+    "zh": "开叫 1NT 后的 Smolen 约定：一手牌包含五张和四张高花（5–4 分布），旨在寻找 5–3 配合；同时介绍开叫方的后续叫牌。包含理论讲解、示例及互动练习。",
+    "ja": "1NTオープンに対する「Smolen」：メジャーが5枚・4枚の構成で、5-3のフィットを探す手法と、それに対するオープナーの対応。理論、実例、およびインタラクティブな練習問題。",
+    "he": "Smolen לאחר פתיחת 1NT: התפלגות 5-4 בסדרות המייג'ור (Major), מציאת התאמה של 5-3, והמשך ההכרזות מצד הפותח. תיאוריה, דוגמאות ותרגילים אינטראקטיביים.",
+    "hi": "1NT ओपनिंग के बाद Smolen: मेजर सूट में 5–4 का वितरण, 5–3 का फिट खोजना और ओपनर की आगे की बोलियाँ। सिद्धांत, उदाहरण और इंटरैक्टिव अभ्यास।",
+    "ru": "Конвенция «Smolen» после открытия 1БК: расклад 5–4 в мажорных мастях, поиск фита 5–3 и дальнейшие действия открывающего. Теория, примеры и интерактивные упражнения.",
+    "id": "Smolen setelah pembukaan 1NT: pola 5–4 pada suit mayor, untuk menemukan kecocokan (fit) 5–3, serta langkah lanjutan bagi pihak pembuka (opener). Mencakup teori, contoh, dan latihan interaktif.",
+    "ar": "Smolen بعد افتتاح 1NT: 5-4 في الأوراق الرئيسية، إيجاد توافق 5-3، واستمراريات المُفتتح. نظرية، أمثلة، وتمارين تفاعلية.",
+    "th": "Smolen หลังจากเปิดประมูลด้วย 1NT: กรณีที่มีไพ่ชุดเมเจอร์ (Major suit) 5 ใบและ 4 ใบ เพื่อค้นหาชุดไพ่ที่รวมกันได้ 8 ใบ (5–3 fit) พร้อมแนวทางการประมูลต่อสำหรับผู้เปิด (Opener) ประกอบด้วยทฤษฎี ตัวอย่าง และแบบฝึกหัดเชิงโต้ตอบ",
+    "ko": "1NT 오프닝 이후의 Smolen(Smolen) 컨벤션: 메이저 수트 5-4 분포에서 5-3 핏(fit)을 찾는 방법과 오프너의 후속 비딩. 이론, 예시, 그리고 연습 문제."
   }
 }

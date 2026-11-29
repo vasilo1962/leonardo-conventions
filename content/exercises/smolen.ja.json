@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "ja",
+  "route": "ja/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "レスポンダーとしてのビッド",
+    "response": "オープナーとしての継続ビッド",
+    "overcallQuestion": "あなたならどうビッドしますか？",
+    "responseQuestion": "あなたならどうビッドしますか？",
+    "description": "1NTオープンに対する「Smolen」：メジャーが5枚・4枚の構成で、5-3のフィットを探す手法と、それに対するオープナーの対応。理論、実例、およびインタラクティブな練習問題。",
+    "agreements": "1NT: 15–17 HCP. 1NT – 2♣ – 2♦の後、自分の4枚のメジャーを3のレベルでジャンプビッドします。もう一方のメジャーが5枚で、ゲームを目指す強さがあることを示唆します。 Smolenはコンベンショナルでゲームフォーシングです。パートナーはパスできず、ビッドしたスートのナチュラルなインビテーションとして扱うこともできません。",
+    "locale": {
+      "exercises": "練習",
+      "back": "レッスンに戻る",
+      "eyebrow": "練習",
+      "intro": "自分の手だけが見えます。ビディングボックスから選んでください。",
+      "type": "練習の種類",
+      "previous": "前の問題",
+      "exercise": "問題",
+      "correctCount": "正解",
+      "vulnerability": "双方ノンバル",
+      "table": "練習テーブル",
+      "question": "何をビッドしますか？",
+      "hand": "あなたの手、13枚",
+      "you": "あなた",
+      "south": "南",
+      "turn": "あなたの番",
+      "result": "結果",
+      "next": "次の問題",
+      "completed": "グループ完了",
+      "restart": "同じ手でもう一度",
+      "return": "レッスンに戻る",
+      "noscript": "対話式練習にはJavaScriptが必要です。",
+      "footer": "コンベンション練習",
+      "pass": "パス",
+      "double": "ダブル",
+      "redouble": "リダブル",
+      "auction": "ここまでのビッド",
+      "partner": "パートナー",
+      "opponent": "相手",
+      "noBid": "このラウンドのビッドなし",
+      "answered": "回答済み",
+      "correct": "正解！",
+      "rightBid": "正しいビッドは",
+      "choice": "あなたの選択",
+      "seeResult": "結果を見る",
+      "bidLevels": "1から7のビッド",
+      "actions": "パス、ダブル、リダブル",
+      "groupDone": "グループ完了",
+      "points": "点",
+      "alreadyAnswered": "すでに回答しています。",
+      "overcall": "レスポンダーとしてのビッド",
+      "response": "オープナーとしての継続ビッド"
+    },
+    "suitNames": {
+      "S": "スペード",
+      "H": "ハート",
+      "D": "ダイヤモンド",
+      "C": "クラブ",
+      "NT": "ノートランプ"
+    },
+    "rankNames": {
+      "A": "エース",
+      "K": "キング",
+      "Q": "クイーン",
+      "J": "ジャック",
+      "T": "テン"
+    },
+    "positions": {
+      "W": "西",
+      "N": "北",
+      "E": "東",
+      "S": "南"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "11 HCP。スペードが5枚、ハートが4枚でゲームの強さがあります。3♥、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "12 HCP。ハートが5枚、スペードが4枚でゲームの強さがあります。3♠、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "13 HCP。スペードが5枚、ハートが4枚でゲームの強さがあります。3♥、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "11 HCP。ハートが5枚、スペードが4枚でゲームの強さがあります。3♠、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "12 HCP。スペードが5枚、ハートが4枚でゲームの強さがあります。3♥、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "13 HCP。ハートが5枚、スペードが4枚でゲームの強さがあります。3♠、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "13 HCP。スペードが5枚、ハートが4枚でゲームの強さがあります。3♥、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "12 HCP。ハートが5枚、スペードが4枚でゲームの強さがあります。3♠、Smolenをビッドします。4枚のメジャーをビッドして、もう一方が5枚であると示唆します。オープナーは5–3フィットを探します。ゲームフォーシングです。"
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "5 HCP、スペード5枚、ハート4枚。2♥、Jacoby Transferでスペードを示し、2♠にパスします。Smolenに必要なゲームの強さがありません。"
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "12 HCP、ハート5枚ですがスペードは2枚だけです。2♦、Jacoby Transferでハートを示し、2♥の後に3NTをビッドします。オープナーが3NTか4♥を選びます。Smolenにはもう一方のメジャー4枚も必要です。"
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "15 HCP。パートナーの3♥ Smolenはスペード5枚、ハート4枚です。スペードが3枚あるので3♠で5–3フィットを示し、スラムの余地を残します。すでにゲームフォーシングなので3♠にパスしてはいけません。スラムへの関心がなければレスポンダーは4♠です。"
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "17 HCP。3♠ Smolenはハート5枚、スペード4枚です。ハートが3枚あるので4♥をビッドします。パートナーはゲームの強さを示しており、こちらがマキシマムである必要はありません。"
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "17 HCP。3♥ Smolenはスペード5枚、ハート4枚です。スペードは2枚しかないので3NTをビッドします。ハートが3枚あっても合計8枚のフィットにはなりません。スラムへの関心がなければレスポンダーはパスします。"
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "15 HCP。3♠ Smolenはハート5枚、スペード4枚です。ハートは2枚しかないので3NTをビッドします。スペードが3枚あっても合計8枚のフィットにはなりません。スラムへの関心がなければレスポンダーはパスします。"
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "16 HCP。パートナーの3♥ Smolenはスペード5枚、ハート4枚です。スペードが3枚あるので3♠で5–3フィットを示し、スラムの余地を残します。すでにゲームフォーシングなので3♠にパスしてはいけません。スラムへの関心がなければレスポンダーは4♠です。"
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "15 HCP。3♠ Smolenはハート5枚、スペード4枚です。ハートが3枚あるので4♥をビッドします。パートナーはゲームの強さを示しており、こちらがマキシマムである必要はありません。"
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "15 HCP。3♥ Smolenはスペード5枚、ハート4枚です。スペードは2枚しかないので3NTをビッドします。ハートが3枚あっても合計8枚のフィットにはなりません。スラムへの関心がなければレスポンダーはパスします。"
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "17 HCP。3♠ Smolenはハート5枚、スペード4枚です。ハートは2枚しかないので3NTをビッドします。スペードが3枚あっても合計8枚のフィットにはなりません。スラムへの関心がなければレスポンダーはパスします。"
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "17 HCP。パートナーの3♥ Smolenはスペード5枚、ハート4枚です。スペードが3枚あるので3♠で5–3フィットを示し、スラムの余地を残します。すでにゲームフォーシングなので3♠にパスしてはいけません。スラムへの関心がなければレスポンダーは4♠です。"
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "何をビッドしますか？",
+      "explanation": "16 HCP。3♠ Smolenはハート5枚、スペード4枚です。ハートが3枚あるので4♥をビッドします。パートナーはゲームの強さを示しており、こちらがマキシマムである必要はありません。"
+    }
+  ],
+  "legacyRoutes": [
+    "ja/smolen/practice/"
+  ]
+}

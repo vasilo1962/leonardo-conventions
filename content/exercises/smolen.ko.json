@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "ko",
+  "route": "ko/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "리스폰더(Responder)로서 비딩하기",
+    "response": "오프너(Opener)로서 후속 비딩하기",
+    "overcallQuestion": "어떤 비딩을 하시겠습니까?",
+    "responseQuestion": "어떤 비딩을 하시겠습니까?",
+    "description": "1NT 오프닝 이후의 Smolen(Smolen) 컨벤션: 메이저 수트 5-4 분포에서 5-3 핏(fit)을 찾는 방법과 오프너의 후속 비딩. 이론, 예시, 그리고 연습 문제.",
+    "agreements": "1NT: 15–17 HCP. 1NT – 2♣ – 2♦ 이후에는 4장인 메이저를 3레벨로 점프 비드합니다. 다른 메이저에 5장이 있고 게임에 충분한 힘이 있음을 암시합니다. Smolen은 컨벤셔널 비드이며 게임 포싱입니다. 파트너는 패스하거나 비드한 수트의 내추럴 인비테이션으로 해석할 수 없습니다.",
+    "locale": {
+      "exercises": "연습",
+      "back": "수업으로 돌아가기",
+      "eyebrow": "연습",
+      "intro": "자신의 핸드만 보입니다. 비딩 박스에서 비드를 선택하세요.",
+      "type": "연습 유형",
+      "previous": "이전 문제",
+      "exercise": "문제",
+      "correctCount": "정답",
+      "vulnerability": "양쪽 논벌너러블",
+      "table": "연습 테이블",
+      "question": "무엇을 비드하나요?",
+      "hand": "당신의 핸드, 13장",
+      "you": "당신",
+      "south": "남",
+      "turn": "당신 차례",
+      "result": "결과",
+      "next": "다음 문제",
+      "completed": "그룹 완료",
+      "restart": "같은 핸드 다시 풀기",
+      "return": "수업으로 돌아가기",
+      "noscript": "대화형 연습에는 JavaScript가 필요합니다.",
+      "footer": "컨벤션 연습",
+      "pass": "패스",
+      "double": "더블",
+      "redouble": "리더블",
+      "auction": "지금까지의 비드",
+      "partner": "파트너",
+      "opponent": "상대",
+      "noBid": "이번 라운드 비드 없음",
+      "answered": "응답 완료",
+      "correct": "정답!",
+      "rightBid": "올바른 비드",
+      "choice": "선택한 비드",
+      "seeResult": "결과 보기",
+      "bidLevels": "1부터 7까지 비드",
+      "actions": "패스, 더블, 리더블",
+      "groupDone": "그룹 완료",
+      "points": "점",
+      "alreadyAnswered": "이미 응답했습니다.",
+      "overcall": "리스폰더(Responder)로서 비딩하기",
+      "response": "오프너(Opener)로서 후속 비딩하기"
+    },
+    "suitNames": {
+      "S": "스페이드",
+      "H": "하트",
+      "D": "다이아몬드",
+      "C": "클럽",
+      "NT": "노트럼프"
+    },
+    "rankNames": {
+      "A": "에이스",
+      "K": "킹",
+      "Q": "퀸",
+      "J": "잭",
+      "T": "텐"
+    },
+    "positions": {
+      "W": "서",
+      "N": "북",
+      "E": "동",
+      "S": "남"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "11 HCP. 스페이드 5장, 하트 4장이며 게임에 충분한 힘이 있습니다. 3♥, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "12 HCP. 하트 5장, 스페이드 4장이며 게임에 충분한 힘이 있습니다. 3♠, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "13 HCP. 스페이드 5장, 하트 4장이며 게임에 충분한 힘이 있습니다. 3♥, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "11 HCP. 하트 5장, 스페이드 4장이며 게임에 충분한 힘이 있습니다. 3♠, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "12 HCP. 스페이드 5장, 하트 4장이며 게임에 충분한 힘이 있습니다. 3♥, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "13 HCP. 하트 5장, 스페이드 4장이며 게임에 충분한 힘이 있습니다. 3♠, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "13 HCP. 스페이드 5장, 하트 4장이며 게임에 충분한 힘이 있습니다. 3♥, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "12 HCP. 하트 5장, 스페이드 4장이며 게임에 충분한 힘이 있습니다. 3♠, Smolen을 비드합니다. 4장 메이저를 비드해 다른 메이저에 5장이 있음을 암시합니다. 오프너가 5–3 피트를 찾습니다. 게임 포싱입니다."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "5 HCP, 스페이드 5장과 하트 4장입니다. 2♥, Jacoby Transfer로 스페이드를 보인 뒤 2♠에 패스합니다. 게임의 힘이 없으므로 Smolen을 쓰지 않습니다."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "12 HCP, 하트 5장이지만 스페이드는 2장뿐입니다. 2♦, Jacoby Transfer로 하트를 보인 뒤 2♥ 이후 3NT를 비드합니다. 오프너가 3NT와 4♥ 중 선택합니다. Smolen에는 다른 메이저 4장도 필요합니다."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "15 HCP. 파트너의 3♥ Smolen은 스페이드 5장과 하트 4장을 보입니다. 스페이드 3장으로 3♠를 비드해 5–3 피트를 보이며 슬램 탐색의 공간을 남깁니다. 3♠에 패스하면 안 됩니다. 이미 게임 포싱이기 때문입니다. 슬램에 관심이 없으면 리스폰더가 4♠를 비드합니다."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "17 HCP. 3♠ Smolen은 하트 5장과 스페이드 4장을 보입니다. 하트 3장으로 4♥를 비드합니다. 파트너가 게임의 힘을 보였으므로 맥시멈일 필요가 없습니다."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "17 HCP. 3♥ Smolen은 스페이드 5장과 하트 4장을 보입니다. 스페이드가 2장뿐이므로 3NT를 비드합니다. 하트 3장으로는 8장 피트가 되지 않습니다. 슬램에 관심이 없으면 리스폰더는 패스합니다."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "15 HCP. 3♠ Smolen은 하트 5장과 스페이드 4장을 보입니다. 하트가 2장뿐이므로 3NT를 비드합니다. 스페이드 3장으로는 8장 피트가 되지 않습니다. 슬램에 관심이 없으면 리스폰더는 패스합니다."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "16 HCP. 파트너의 3♥ Smolen은 스페이드 5장과 하트 4장을 보입니다. 스페이드 3장으로 3♠를 비드해 5–3 피트를 보이며 슬램 탐색의 공간을 남깁니다. 3♠에 패스하면 안 됩니다. 이미 게임 포싱이기 때문입니다. 슬램에 관심이 없으면 리스폰더가 4♠를 비드합니다."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "15 HCP. 3♠ Smolen은 하트 5장과 스페이드 4장을 보입니다. 하트 3장으로 4♥를 비드합니다. 파트너가 게임의 힘을 보였으므로 맥시멈일 필요가 없습니다."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "15 HCP. 3♥ Smolen은 스페이드 5장과 하트 4장을 보입니다. 스페이드가 2장뿐이므로 3NT를 비드합니다. 하트 3장으로는 8장 피트가 되지 않습니다. 슬램에 관심이 없으면 리스폰더는 패스합니다."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "17 HCP. 3♠ Smolen은 하트 5장과 스페이드 4장을 보입니다. 하트가 2장뿐이므로 3NT를 비드합니다. 스페이드 3장으로는 8장 피트가 되지 않습니다. 슬램에 관심이 없으면 리스폰더는 패스합니다."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "17 HCP. 파트너의 3♥ Smolen은 스페이드 5장과 하트 4장을 보입니다. 스페이드 3장으로 3♠를 비드해 5–3 피트를 보이며 슬램 탐색의 공간을 남깁니다. 3♠에 패스하면 안 됩니다. 이미 게임 포싱이기 때문입니다. 슬램에 관심이 없으면 리스폰더가 4♠를 비드합니다."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "무엇을 비드하나요?",
+      "explanation": "16 HCP. 3♠ Smolen은 하트 5장과 스페이드 4장을 보입니다. 하트 3장으로 4♥를 비드합니다. 파트너가 게임의 힘을 보였으므로 맥시멈일 필요가 없습니다."
+    }
+  ],
+  "legacyRoutes": [
+    "ko/smolen/practice/"
+  ]
+}

@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "fr",
+  "route": "fr/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Enchérir comme répondant",
+    "response": "Continuer comme ouvreur",
+    "overcallQuestion": "Que proposez-vous ?",
+    "responseQuestion": "Que proposez-vous ?",
+    "description": "Smolen après l’ouverture de 1SA : 5–4 dans les majeures, recherche d’un fit 5–3 et suites de l’ouvreur. Théorie, exemples et exercices interactifs.",
+    "agreements": "1SA: 15–17 HCP. Après 1SA – 2♣ – 2♦, nous faisons un saut au palier de trois dans notre majeure quatrième, sous-entendant cinq cartes dans l’autre majeure et des valeurs de manche. Smolen est conventionnel et forcing de manche. Le partenaire ne peut pas passer ni l’interpréter comme une invitation naturelle dans la couleur annoncée.",
+    "locale": {
+      "exercises": "Exercices",
+      "back": "Retour à la leçon",
+      "eyebrow": "EXERCICES",
+      "intro": "Vous ne voyez que votre main. Choisissez votre enchère dans la boîte d’enchères.",
+      "type": "Type d’exercice",
+      "previous": "Exercice précédent",
+      "exercise": "Exercice",
+      "correctCount": "Bonnes réponses",
+      "vulnerability": "Personne vulnérable",
+      "table": "Table d’exercice",
+      "question": "Que dites-vous ?",
+      "hand": "Votre main, 13 cartes",
+      "you": "Vous",
+      "south": "Sud",
+      "turn": "À vous",
+      "result": "Résultat",
+      "next": "Exercice suivant",
+      "completed": "Groupe terminé",
+      "restart": "Rejouer les mêmes mains",
+      "return": "Retour à la leçon",
+      "noscript": "JavaScript est nécessaire aux exercices interactifs.",
+      "footer": "Exercices de conventions",
+      "pass": "Passe",
+      "double": "Contre",
+      "redouble": "Surcontre",
+      "auction": "Enchères précédentes",
+      "partner": "Partenaire",
+      "opponent": "Adversaire",
+      "noBid": "aucune enchère à ce tour",
+      "answered": "Réponse donnée",
+      "correct": "Correct !",
+      "rightBid": "La bonne enchère est",
+      "choice": "Votre choix",
+      "seeResult": "Voir le résultat",
+      "bidLevels": "Enchères de 1 à 7",
+      "actions": "Passe, contre et surcontre",
+      "groupDone": "Groupe terminé",
+      "points": "points",
+      "alreadyAnswered": "Vous avez déjà répondu.",
+      "overcall": "Enchérir comme répondant",
+      "response": "Continuer comme ouvreur"
+    },
+    "suitNames": {
+      "S": "piques",
+      "H": "cœurs",
+      "D": "carreaux",
+      "C": "trèfles",
+      "NT": "sans atout"
+    },
+    "rankNames": {
+      "A": "as",
+      "K": "roi",
+      "Q": "dame",
+      "J": "valet",
+      "T": "dix"
+    },
+    "positions": {
+      "W": "Ouest",
+      "N": "Nord",
+      "E": "Est",
+      "S": "Sud"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "11 points d’honneur. Nous avons cinq cartes à pique et quatre à cœur, avec des valeurs de manche. Nous annonçons 3♥, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "12 points d’honneur. Nous avons cinq cartes à cœur et quatre à pique, avec des valeurs de manche. Nous annonçons 3♠, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "13 points d’honneur. Nous avons cinq cartes à pique et quatre à cœur, avec des valeurs de manche. Nous annonçons 3♥, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "11 points d’honneur. Nous avons cinq cartes à cœur et quatre à pique, avec des valeurs de manche. Nous annonçons 3♠, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "12 points d’honneur. Nous avons cinq cartes à pique et quatre à cœur, avec des valeurs de manche. Nous annonçons 3♥, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "13 points d’honneur. Nous avons cinq cartes à cœur et quatre à pique, avec des valeurs de manche. Nous annonçons 3♠, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "13 points d’honneur. Nous avons cinq cartes à pique et quatre à cœur, avec des valeurs de manche. Nous annonçons 3♥, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "12 points d’honneur. Nous avons cinq cartes à cœur et quatre à pique, avec des valeurs de manche. Nous annonçons 3♠, Smolen : la majeure quatrième implique cinq cartes dans l’autre majeure. L’ouvreur recherche le fit 5–3. Cette enchère est forcing de manche."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "5 points d’honneur, cinq piques et quatre cœurs. Nous annonçons 2♥, Jacoby Transfer pour les piques, puis passons sur 2♠. Nous n’avons pas la force nécessaire pour une manche : pas de Smolen."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "12 points d’honneur et cinq cœurs, mais seulement deux piques. Nous annonçons 2♦, Jacoby Transfer pour les cœurs, puis 3SA après 2♥. L’ouvreur choisit entre 3SA et 4♥. Smolen exige une seconde majeure quatrième."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "15 points d’honneur. Le 3♥ Smolen du partenaire indique cinq piques et quatre cœurs. Avec trois piques, nous annonçons 3♠ pour montrer le fit 5–3 et garder de la place pour un chelem. 3♠ ne peut pas être passé : la séquence est forcing de manche. Sans ambition de chelem, le répondant annonce 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "17 points d’honneur. Le 3♠ Smolen du partenaire indique cinq cœurs et quatre piques. Avec trois cœurs, nous annonçons 4♥. Les valeurs de manche sont déjà promises : le fit suffit, même avec un minimum."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "17 points d’honneur. 3♥ Smolen indique cinq cartes à pique et quatre à cœur. Avec seulement deux cartes à pique, nous annonçons 3SA. Trois cartes à cœur ne donnent pas huit atouts ensemble. Sans ambition de chelem, le répondant passe."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "15 points d’honneur. 3♠ Smolen indique cinq cartes à cœur et quatre à pique. Avec seulement deux cartes à cœur, nous annonçons 3SA. Trois cartes à pique ne donnent pas huit atouts ensemble. Sans ambition de chelem, le répondant passe."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "16 points d’honneur. Le 3♥ Smolen du partenaire indique cinq piques et quatre cœurs. Avec trois piques, nous annonçons 3♠ pour montrer le fit 5–3 et garder de la place pour un chelem. 3♠ ne peut pas être passé : la séquence est forcing de manche. Sans ambition de chelem, le répondant annonce 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "15 points d’honneur. Le 3♠ Smolen du partenaire indique cinq cœurs et quatre piques. Avec trois cœurs, nous annonçons 4♥. Les valeurs de manche sont déjà promises : le fit suffit, même avec un minimum."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "15 points d’honneur. 3♥ Smolen indique cinq cartes à pique et quatre à cœur. Avec seulement deux cartes à pique, nous annonçons 3SA. Trois cartes à cœur ne donnent pas huit atouts ensemble. Sans ambition de chelem, le répondant passe."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "17 points d’honneur. 3♠ Smolen indique cinq cartes à cœur et quatre à pique. Avec seulement deux cartes à cœur, nous annonçons 3SA. Trois cartes à pique ne donnent pas huit atouts ensemble. Sans ambition de chelem, le répondant passe."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "17 points d’honneur. Le 3♥ Smolen du partenaire indique cinq piques et quatre cœurs. Avec trois piques, nous annonçons 3♠ pour montrer le fit 5–3 et garder de la place pour un chelem. 3♠ ne peut pas être passé : la séquence est forcing de manche. Sans ambition de chelem, le répondant annonce 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Que dites-vous ?",
+      "explanation": "16 points d’honneur. Le 3♠ Smolen du partenaire indique cinq cœurs et quatre piques. Avec trois cœurs, nous annonçons 4♥. Les valeurs de manche sont déjà promises : le fit suffit, même avec un minimum."
+    }
+  ],
+  "legacyRoutes": [
+    "fr/smolen/practice/"
+  ]
+}

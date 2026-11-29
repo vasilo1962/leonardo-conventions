@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "sv",
+  "route": "sv/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Bjud som svarshand",
+    "response": "Fortsätt som öppnare",
+    "overcallQuestion": "Vad bjuder du?",
+    "responseQuestion": "Vad bjuder du?",
+    "description": "Smolen efter en 1NT-öppning: 5–4 i högfärgerna, att hitta en 5–3-anpassning samt öppnarens fortsatta bud. Teori, exempel och interaktiva övningar.",
+    "agreements": "1NT: 15–17 HCP. Efter 1NT – 2♣ – 2♦ hoppar vi till tre i vår fyrkorts högfärg. Det antyder fem kort i den andra högfärgen och utgångsstyrka. Smolen är konventionellt och utgångskrävande. Partnern får inte passa eller tolka budet som en naturlig invit i den bjudna färgen.",
+    "locale": {
+      "exercises": "Övningar",
+      "back": "Tillbaka till lektionen",
+      "eyebrow": "ÖVNINGAR",
+      "intro": "Du ser bara din hand. Välj ditt bud i budlådan.",
+      "type": "Övningstyp",
+      "previous": "Föregående övning",
+      "exercise": "Övning",
+      "correctCount": "Rätt",
+      "vulnerability": "Ingen i zonen",
+      "table": "Övningsbord",
+      "question": "Vad bjuder du?",
+      "hand": "Din hand, 13 kort",
+      "you": "Du",
+      "south": "Syd",
+      "turn": "Din tur",
+      "result": "Resultat",
+      "next": "Nästa övning",
+      "completed": "Gruppen är klar",
+      "restart": "Samma händer igen",
+      "return": "Tillbaka till lektionen",
+      "noscript": "JavaScript krävs för interaktiva övningar.",
+      "footer": "Konventionsövningar",
+      "pass": "Pass",
+      "double": "Dubbelt",
+      "redouble": "Redubbelt",
+      "auction": "Budgivningen hittills",
+      "partner": "Partner",
+      "opponent": "Motståndare",
+      "noBid": "inget bud i denna rond",
+      "answered": "Du har svarat",
+      "correct": "Rätt!",
+      "rightBid": "Rätt bud är",
+      "choice": "Ditt val",
+      "seeResult": "Se resultatet",
+      "bidLevels": "Bud från 1 till 7",
+      "actions": "Pass, dubbelt och redubbelt",
+      "groupDone": "Gruppen är klar",
+      "points": "poäng",
+      "alreadyAnswered": "Du har redan svarat.",
+      "overcall": "Bjud som svarshand",
+      "response": "Fortsätt som öppnare"
+    },
+    "suitNames": {
+      "S": "spader",
+      "H": "hjärter",
+      "D": "ruter",
+      "C": "klöver",
+      "NT": "sang"
+    },
+    "rankNames": {
+      "A": "ess",
+      "K": "kung",
+      "Q": "dam",
+      "J": "knekt",
+      "T": "tio"
+    },
+    "positions": {
+      "W": "Väst",
+      "N": "Nord",
+      "E": "Öst",
+      "S": "Syd"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "11 honnörspoäng. Fem spader, fyra hjärter och utgångsstyrka. Vi bjuder 3♥, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "12 honnörspoäng. Fem hjärter, fyra spader och utgångsstyrka. Vi bjuder 3♠, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "13 honnörspoäng. Fem spader, fyra hjärter och utgångsstyrka. Vi bjuder 3♥, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "11 honnörspoäng. Fem hjärter, fyra spader och utgångsstyrka. Vi bjuder 3♠, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "12 honnörspoäng. Fem spader, fyra hjärter och utgångsstyrka. Vi bjuder 3♥, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "13 honnörspoäng. Fem hjärter, fyra spader och utgångsstyrka. Vi bjuder 3♠, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "13 honnörspoäng. Fem spader, fyra hjärter och utgångsstyrka. Vi bjuder 3♥, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "12 honnörspoäng. Fem hjärter, fyra spader och utgångsstyrka. Vi bjuder 3♠, Smolen: fyrkortsfärgen antyder fem kort i den andra högfärgen. Öppnaren söker en 5–3-anpassning. Budet är utgångskrävande."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "5 honnörspoäng, fem spader och fyra hjärter. Vi bjuder 2♥, Jacoby Transfer till spader, och passar på 2♠. Styrkan räcker inte till Smolen."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "12 honnörspoäng och fem hjärter men bara två spader. Vi bjuder 2♦, Jacoby Transfer till hjärter, och sedan 3NT efter 2♥. Öppnaren väljer mellan 3NT och 4♥. Smolen kräver även fyra kort i den andra högfärgen."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "15 honnörspoäng. Partners 3♥ Smolen visar fem spader och fyra hjärter. Med tre spader bjuder vi 3♠ och visar en 5–3-anpassning med utrymme för slam. 3♠ får inte passas; budgivningen är utgångskrävande. Utan slamintresse bjuder svarshanden 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "17 honnörspoäng. 3♠ Smolen visar fem hjärter och fyra spader. Med tre hjärter bjuder vi 4♥. Partnern har utgångsstyrka; vi behöver inte maximum."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "17 honnörspoäng. 3♥ Smolen visar fem spader och fyra hjärter. Med bara två spader bjuder vi 3NT. Tre hjärter ger inte åtta gemensamma trumf. Utan slamintresse passar svarshanden."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "15 honnörspoäng. 3♠ Smolen visar fem hjärter och fyra spader. Med bara två hjärter bjuder vi 3NT. Tre spader ger inte åtta gemensamma trumf. Utan slamintresse passar svarshanden."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "16 honnörspoäng. Partners 3♥ Smolen visar fem spader och fyra hjärter. Med tre spader bjuder vi 3♠ och visar en 5–3-anpassning med utrymme för slam. 3♠ får inte passas; budgivningen är utgångskrävande. Utan slamintresse bjuder svarshanden 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "15 honnörspoäng. 3♠ Smolen visar fem hjärter och fyra spader. Med tre hjärter bjuder vi 4♥. Partnern har utgångsstyrka; vi behöver inte maximum."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "15 honnörspoäng. 3♥ Smolen visar fem spader och fyra hjärter. Med bara två spader bjuder vi 3NT. Tre hjärter ger inte åtta gemensamma trumf. Utan slamintresse passar svarshanden."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "17 honnörspoäng. 3♠ Smolen visar fem hjärter och fyra spader. Med bara två hjärter bjuder vi 3NT. Tre spader ger inte åtta gemensamma trumf. Utan slamintresse passar svarshanden."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "17 honnörspoäng. Partners 3♥ Smolen visar fem spader och fyra hjärter. Med tre spader bjuder vi 3♠ och visar en 5–3-anpassning med utrymme för slam. 3♠ får inte passas; budgivningen är utgångskrävande. Utan slamintresse bjuder svarshanden 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Vad bjuder du?",
+      "explanation": "16 honnörspoäng. 3♠ Smolen visar fem hjärter och fyra spader. Med tre hjärter bjuder vi 4♥. Partnern har utgångsstyrka; vi behöver inte maximum."
+    }
+  ],
+  "legacyRoutes": [
+    "sv/smolen/practice/"
+  ]
+}

@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "pl",
+  "route": "pl/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Licytacja z perspektywy odpowiadającego",
+    "response": "Dalsza licytacja z perspektywy otwierającego",
+    "overcallQuestion": "Co licytujesz?",
+    "responseQuestion": "Co licytujesz?",
+    "description": "Konwencja Smolen po otwarciu 1BA: układ 5–4 w kolorach starszych, poszukiwanie uzgodnienia 5–3 oraz dalsze odzywki otwierającego. Teoria, przykłady i ćwiczenia interaktywne.",
+    "agreements": "1BA: 15–17 HCP. Po 1BA – 2♣ – 2♦ licytujemy skokiem nasz czterokartowy kolor starszy na poziomie trzech. Sugerujemy pięć kart w drugim starszym i siłę do końcówki. Smolen jest konwencjonalny i forsuje do końcówki. Partner nie może spasować ani uznać odzywki za naturalny inwit w zgłoszonym kolorze.",
+    "locale": {
+      "exercises": "Ćwiczenia",
+      "back": "Powrót do lekcji",
+      "eyebrow": "ĆWICZENIA",
+      "intro": "Widzisz tylko własną rękę. Wybierz odzywkę z kasety licytacyjnej.",
+      "type": "Rodzaj ćwiczenia",
+      "previous": "Poprzednie ćwiczenie",
+      "exercise": "Ćwiczenie",
+      "correctCount": "Poprawne",
+      "vulnerability": "Obie strony przed partią",
+      "table": "Stół ćwiczeniowy",
+      "question": "Co licytujesz?",
+      "hand": "Twoja ręka, 13 kart",
+      "you": "Ty",
+      "south": "Południe",
+      "turn": "Twoja kolej",
+      "result": "Wynik",
+      "next": "Następne ćwiczenie",
+      "completed": "Grupa ukończona",
+      "restart": "Powtórz te same ręce",
+      "return": "Powrót do lekcji",
+      "noscript": "Ćwiczenia interaktywne wymagają JavaScript.",
+      "footer": "Ćwiczenia konwencji",
+      "pass": "Pas",
+      "double": "Kontra",
+      "redouble": "Rekontra",
+      "auction": "Dotychczasowa licytacja",
+      "partner": "Partner",
+      "opponent": "Przeciwnik",
+      "noBid": "brak odzywki w tym okrążeniu",
+      "answered": "Odpowiedziano",
+      "correct": "Dobrze!",
+      "rightBid": "Poprawna odzywka to",
+      "choice": "Twój wybór",
+      "seeResult": "Zobacz wynik",
+      "bidLevels": "Odzywki od 1 do 7",
+      "actions": "Pas, kontra i rekontra",
+      "groupDone": "Grupa ukończona",
+      "points": "punktów",
+      "alreadyAnswered": "Już udzielono odpowiedzi.",
+      "overcall": "Licytacja z perspektywy odpowiadającego",
+      "response": "Dalsza licytacja z perspektywy otwierającego"
+    },
+    "suitNames": {
+      "S": "piki",
+      "H": "kiery",
+      "D": "kara",
+      "C": "trefle",
+      "NT": "bez atu"
+    },
+    "rankNames": {
+      "A": "as",
+      "K": "król",
+      "Q": "dama",
+      "J": "walet",
+      "T": "dziesiątka"
+    },
+    "positions": {
+      "W": "Zachód",
+      "N": "Północ",
+      "E": "Wschód",
+      "S": "Południe"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "11 punktów honorowych. Pięć kart w kolorze pik, cztery w kier i siła do końcówki. Licytujemy 3♥, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "12 punktów honorowych. Pięć kart w kolorze kier, cztery w pik i siła do końcówki. Licytujemy 3♠, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "13 punktów honorowych. Pięć kart w kolorze pik, cztery w kier i siła do końcówki. Licytujemy 3♥, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "11 punktów honorowych. Pięć kart w kolorze kier, cztery w pik i siła do końcówki. Licytujemy 3♠, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "12 punktów honorowych. Pięć kart w kolorze pik, cztery w kier i siła do końcówki. Licytujemy 3♥, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "13 punktów honorowych. Pięć kart w kolorze kier, cztery w pik i siła do końcówki. Licytujemy 3♠, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "13 punktów honorowych. Pięć kart w kolorze pik, cztery w kier i siła do końcówki. Licytujemy 3♥, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "12 punktów honorowych. Pięć kart w kolorze kier, cztery w pik i siła do końcówki. Licytujemy 3♠, Smolen: zgłoszona czwórka sugeruje piątkę w drugim starszym. Otwierający szuka fitu 5–3. Odzywka forsuje do końcówki."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "5 punktów honorowych, pięć pików i cztery kiery. Licytujemy 2♥, Jacoby Transfer na piki, i pasujemy na 2♠. Brakuje siły do końcówki wymaganej przez Smolen."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "12 punktów honorowych i pięć kierów, ale tylko dwa piki. Licytujemy 2♦, Jacoby Transfer na kiery, a po 2♥ zgłaszamy 3BA. Otwierający wybiera 3BA albo 4♥. Smolen wymaga także czwórki w drugim starszym."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "15 punktów honorowych. 3♥ Smolen partnera pokazuje pięć pików i cztery kiery. Z trzema pikami licytujemy 3♠, pokazując fit 5–3 i zostawiając miejsce na szlemika. Na 3♠ nie wolno spasować: licytacja forsuje do końcówki. Bez zainteresowania szlemikiem odpowiadający licytuje 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "17 punktów honorowych. 3♠ Smolen pokazuje pięć kierów i cztery piki. Z trzema kierami licytujemy 4♥. Partner pokazał siłę do końcówki; maksimum nie jest potrzebne."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "17 punktów honorowych. 3♥ Smolen pokazuje pięć kart w kolorze pik i cztery w kier. Z tylko dwiema kartami w pik licytujemy 3BA. Trzy karty w kier nie dają ośmiokartowego fitu. Bez zainteresowania szlemikiem odpowiadający pasuje."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "15 punktów honorowych. 3♠ Smolen pokazuje pięć kart w kolorze kier i cztery w pik. Z tylko dwiema kartami w kier licytujemy 3BA. Trzy karty w pik nie dają ośmiokartowego fitu. Bez zainteresowania szlemikiem odpowiadający pasuje."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "16 punktów honorowych. 3♥ Smolen partnera pokazuje pięć pików i cztery kiery. Z trzema pikami licytujemy 3♠, pokazując fit 5–3 i zostawiając miejsce na szlemika. Na 3♠ nie wolno spasować: licytacja forsuje do końcówki. Bez zainteresowania szlemikiem odpowiadający licytuje 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "15 punktów honorowych. 3♠ Smolen pokazuje pięć kierów i cztery piki. Z trzema kierami licytujemy 4♥. Partner pokazał siłę do końcówki; maksimum nie jest potrzebne."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "15 punktów honorowych. 3♥ Smolen pokazuje pięć kart w kolorze pik i cztery w kier. Z tylko dwiema kartami w pik licytujemy 3BA. Trzy karty w kier nie dają ośmiokartowego fitu. Bez zainteresowania szlemikiem odpowiadający pasuje."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "17 punktów honorowych. 3♠ Smolen pokazuje pięć kart w kolorze kier i cztery w pik. Z tylko dwiema kartami w kier licytujemy 3BA. Trzy karty w pik nie dają ośmiokartowego fitu. Bez zainteresowania szlemikiem odpowiadający pasuje."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "17 punktów honorowych. 3♥ Smolen partnera pokazuje pięć pików i cztery kiery. Z trzema pikami licytujemy 3♠, pokazując fit 5–3 i zostawiając miejsce na szlemika. Na 3♠ nie wolno spasować: licytacja forsuje do końcówki. Bez zainteresowania szlemikiem odpowiadający licytuje 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Co licytujesz?",
+      "explanation": "16 punktów honorowych. 3♠ Smolen pokazuje pięć kierów i cztery piki. Z trzema kierami licytujemy 4♥. Partner pokazał siłę do końcówki; maksimum nie jest potrzebne."
+    }
+  ],
+  "legacyRoutes": [
+    "pl/smolen/practice/"
+  ]
+}

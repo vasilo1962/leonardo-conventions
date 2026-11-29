@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "hu",
+  "route": "hu/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Licitalj válaszolóként!",
+    "response": "Folytasd a licitet nyitóként!",
+    "overcallQuestion": "Mit licitálsz?",
+    "responseQuestion": "Mit licitálsz?",
+    "description": "Smolen 1NT-nyitás után: 5–4 elosztás a major színekben, az 5–3-as összhang megtalálása, valamint a nyitó további licitjei. Elmélet, példák és interaktív feladatok.",
+    "agreements": "1NT: 15–17 HCP. Az 1NT – 2♣ – 2♦ sorozat után négyes majorunkat ugrással a harmadik szinten mondjuk be. Ez öt lapot sejtet a másik majorban és gémerőt mutat. A Smolen konvencionális és gémforsz. A partner nem passzolhat, és nem értelmezheti természetes géminvitként a bemondott színben.",
+    "locale": {
+      "exercises": "Gyakorlatok",
+      "back": "Vissza a leckéhez",
+      "eyebrow": "GYAKORLATOK",
+      "intro": "Csak saját kezedet látod. Válassz licitet a licitdobozból.",
+      "type": "Gyakorlat típusa",
+      "previous": "Előző gyakorlat",
+      "exercise": "Gyakorlat",
+      "correctCount": "Helyes",
+      "vulnerability": "Senki sincs bellben",
+      "table": "Gyakorlóasztal",
+      "question": "Mit licitálsz?",
+      "hand": "A kezed, 13 lap",
+      "you": "Te",
+      "south": "Dél",
+      "turn": "Te következel",
+      "result": "Eredmény",
+      "next": "Következő gyakorlat",
+      "completed": "A csoport elkészült",
+      "restart": "Ugyanezek a kezek újra",
+      "return": "Vissza a leckéhez",
+      "noscript": "Az interaktív gyakorlatokhoz JavaScript kell.",
+      "footer": "Konvenciógyakorlatok",
+      "pass": "Passz",
+      "double": "Kontra",
+      "redouble": "Rekontra",
+      "auction": "Eddigi licitmenet",
+      "partner": "Partner",
+      "opponent": "Ellenfél",
+      "noBid": "nincs licit ebben a körben",
+      "answered": "Válaszoltál",
+      "correct": "Helyes!",
+      "rightBid": "A helyes licit",
+      "choice": "Választásod",
+      "seeResult": "Eredmény megtekintése",
+      "bidLevels": "Licitek 1-től 7-ig",
+      "actions": "Passz, kontra és rekontra",
+      "groupDone": "A csoport elkészült",
+      "points": "pont",
+      "alreadyAnswered": "Már válaszoltál.",
+      "overcall": "Licitalj válaszolóként!",
+      "response": "Folytasd a licitet nyitóként!"
+    },
+    "suitNames": {
+      "S": "pikk",
+      "H": "kőr",
+      "D": "káró",
+      "C": "treff",
+      "NT": "szan"
+    },
+    "rankNames": {
+      "A": "ász",
+      "K": "király",
+      "Q": "dáma",
+      "J": "bubi",
+      "T": "tíz"
+    },
+    "positions": {
+      "W": "Nyugat",
+      "N": "Észak",
+      "E": "Kelet",
+      "S": "Dél"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "11 figurapont. Öt lap a(z) pikk, négy a(z) kőr színben, gémerővel. 3♥, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "12 figurapont. Öt lap a(z) kőr, négy a(z) pikk színben, gémerővel. 3♠, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "13 figurapont. Öt lap a(z) pikk, négy a(z) kőr színben, gémerővel. 3♥, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "11 figurapont. Öt lap a(z) kőr, négy a(z) pikk színben, gémerővel. 3♠, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "12 figurapont. Öt lap a(z) pikk, négy a(z) kőr színben, gémerővel. 3♥, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "13 figurapont. Öt lap a(z) kőr, négy a(z) pikk színben, gémerővel. 3♠, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "13 figurapont. Öt lap a(z) pikk, négy a(z) kőr színben, gémerővel. 3♥, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "12 figurapont. Öt lap a(z) kőr, négy a(z) pikk színben, gémerővel. 3♠, Smolen: a négyes major öt lapot sejtet a másik majorban. Az induló az 5–3-as találkozást keresi. A licit gémforsz."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "5 figurapont, öt pikk és négy kőr. 2♥, Jacoby Transfer pikkre, majd a 2♠ teljesítésre passzolunk. A Smolenhez szükséges gémerő hiányzik."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "12 figurapont és öt kőr, de csak két pikk. 2♦, Jacoby Transfer kőrre, majd 2♥ után 3NT. Az induló 3NT és 4♥ között választ. A Smolen a másik majorban is négy lapot igényel."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "15 figurapont. A partner 3♥ Smolenje öt pikket és négy kőrt mutat. Három pikkel 3♠-et mondunk, jelezve az 5–3-as találkozást, és helyet hagyva a szlemnek. A 3♠ nem passzolható: a licit gémforsz. Szlemérdeklődés nélkül a válaszoló 4♠-et mond."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "17 figurapont. A 3♠ Smolen öt kőrt és négy pikket mutat. Három kőrrel 4♥-et mondunk. A partner már gémerőt ígért, nem kell maximumnak lennünk."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "17 figurapont. A 3♥ Smolen öt lapot mutat a(z) pikk és négyet a(z) kőr színben. Csak két pikk lappal 3NT-t mondunk. Három kőr lap nem ad nyolclapos találkozást. Szlemérdeklődés nélkül a válaszoló passzol."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "15 figurapont. A 3♠ Smolen öt lapot mutat a(z) kőr és négyet a(z) pikk színben. Csak két kőr lappal 3NT-t mondunk. Három pikk lap nem ad nyolclapos találkozást. Szlemérdeklődés nélkül a válaszoló passzol."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "16 figurapont. A partner 3♥ Smolenje öt pikket és négy kőrt mutat. Három pikkel 3♠-et mondunk, jelezve az 5–3-as találkozást, és helyet hagyva a szlemnek. A 3♠ nem passzolható: a licit gémforsz. Szlemérdeklődés nélkül a válaszoló 4♠-et mond."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "15 figurapont. A 3♠ Smolen öt kőrt és négy pikket mutat. Három kőrrel 4♥-et mondunk. A partner már gémerőt ígért, nem kell maximumnak lennünk."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "15 figurapont. A 3♥ Smolen öt lapot mutat a(z) pikk és négyet a(z) kőr színben. Csak két pikk lappal 3NT-t mondunk. Három kőr lap nem ad nyolclapos találkozást. Szlemérdeklődés nélkül a válaszoló passzol."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "17 figurapont. A 3♠ Smolen öt lapot mutat a(z) kőr és négyet a(z) pikk színben. Csak két kőr lappal 3NT-t mondunk. Három pikk lap nem ad nyolclapos találkozást. Szlemérdeklődés nélkül a válaszoló passzol."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "17 figurapont. A partner 3♥ Smolenje öt pikket és négy kőrt mutat. Három pikkel 3♠-et mondunk, jelezve az 5–3-as találkozást, és helyet hagyva a szlemnek. A 3♠ nem passzolható: a licit gémforsz. Szlemérdeklődés nélkül a válaszoló 4♠-et mond."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Mit licitálsz?",
+      "explanation": "16 figurapont. A 3♠ Smolen öt kőrt és négy pikket mutat. Három kőrrel 4♥-et mondunk. A partner már gémerőt ígért, nem kell maximumnak lennünk."
+    }
+  ],
+  "legacyRoutes": [
+    "hu/smolen/practice/"
+  ]
+}

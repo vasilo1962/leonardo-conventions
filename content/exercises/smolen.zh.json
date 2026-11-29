@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "zh",
+  "route": "zh/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "作为应叫方进行叫牌",
+    "response": "作为开叫方进行后续叫牌",
+    "overcallQuestion": "你该如何叫牌？",
+    "responseQuestion": "你该如何叫牌？",
+    "description": "开叫 1NT 后的 Smolen 约定：一手牌包含五张和四张高花（5–4 分布），旨在寻找 5–3 配合；同时介绍开叫方的后续叫牌。包含理论讲解、示例及互动练习。",
+    "agreements": "1NT: 15–17 HCP. 在 1NT – 2♣ – 2♦ 之后，跳叫到三阶的四张高花，暗示另一门高花有五张，并具备成局实力。 Smolen是约定叫，逼叫成局。同伴不能不叫，也不能把它理解为所叫花色的自然邀局。",
+    "locale": {
+      "exercises": "练习",
+      "back": "返回课程",
+      "eyebrow": "练习",
+      "intro": "只显示你的手牌。请在叫牌盒中选择叫品。",
+      "type": "练习类型",
+      "previous": "上一题",
+      "exercise": "题目",
+      "correctCount": "答对",
+      "vulnerability": "双方无局",
+      "table": "练习牌桌",
+      "question": "你叫什么？",
+      "hand": "你的手牌，13张",
+      "you": "你",
+      "south": "南",
+      "turn": "轮到你",
+      "result": "结果",
+      "next": "下一题",
+      "completed": "本组完成",
+      "restart": "重做同一组手牌",
+      "return": "返回课程",
+      "noscript": "互动练习需要JavaScript。",
+      "footer": "约定叫练习",
+      "pass": "派司",
+      "double": "加倍",
+      "redouble": "再加倍",
+      "auction": "此前叫牌",
+      "partner": "同伴",
+      "opponent": "对手",
+      "noBid": "本轮尚无叫牌",
+      "answered": "已作答",
+      "correct": "正确！",
+      "rightBid": "正确叫品是",
+      "choice": "你的选择",
+      "seeResult": "查看结果",
+      "bidLevels": "1至7阶叫品",
+      "actions": "派司、加倍和再加倍",
+      "groupDone": "本组完成",
+      "points": "点",
+      "alreadyAnswered": "你已经作答。",
+      "overcall": "作为应叫方进行叫牌",
+      "response": "作为开叫方进行后续叫牌"
+    },
+    "suitNames": {
+      "S": "黑桃",
+      "H": "红心",
+      "D": "方块",
+      "C": "梅花",
+      "NT": "无将"
+    },
+    "rankNames": {
+      "A": "A",
+      "K": "K",
+      "Q": "Q",
+      "J": "J",
+      "T": "十"
+    },
+    "positions": {
+      "W": "西",
+      "N": "北",
+      "E": "东",
+      "S": "南"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "11大牌点，黑桃五张、红心四张，有成局实力。叫3♥，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "12大牌点，红心五张、黑桃四张，有成局实力。叫3♠，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "13大牌点，黑桃五张、红心四张，有成局实力。叫3♥，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "11大牌点，红心五张、黑桃四张，有成局实力。叫3♠，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "12大牌点，黑桃五张、红心四张，有成局实力。叫3♥，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "13大牌点，红心五张、黑桃四张，有成局实力。叫3♠，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "13大牌点，黑桃五张、红心四张，有成局实力。叫3♥，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "12大牌点，红心五张、黑桃四张，有成局实力。叫3♠，Smolen：四张高花暗示另一高花有五张。开叫人寻找5–3配合。此叫牌逼叫成局。"
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "5大牌点，五张黑桃、四张红心。叫2♥，Jacoby Transfer转移到黑桃，在2♠上不叫。牌力不足以使用逼叫成局的Smolen。"
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "12大牌点，五张红心，但只有两张黑桃。叫2♦，Jacoby Transfer转移到红心，2♥之后再叫3NT。开叫人选择3NT或4♥。Smolen还需要另一高花有四张。"
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "15大牌点。同伴的3♥ Smolen显示五张黑桃、四张红心。持三张黑桃，叫3♠显示5–3配合，同时保留满贯探索空间。3♠不能不叫：叫牌已逼叫成局。没有满贯兴趣时，应叫人叫4♠。"
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "17大牌点。3♠ Smolen显示五张红心、四张黑桃。持三张红心，叫4♥。同伴已显示成局实力，我们不需要高限。"
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "17大牌点。3♥ Smolen显示黑桃五张、红心四张。只有两张黑桃，所以叫3NT。三张红心不能形成八张将牌配合。没有满贯兴趣时，应叫人不叫。"
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "15大牌点。3♠ Smolen显示红心五张、黑桃四张。只有两张红心，所以叫3NT。三张黑桃不能形成八张将牌配合。没有满贯兴趣时，应叫人不叫。"
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "16大牌点。同伴的3♥ Smolen显示五张黑桃、四张红心。持三张黑桃，叫3♠显示5–3配合，同时保留满贯探索空间。3♠不能不叫：叫牌已逼叫成局。没有满贯兴趣时，应叫人叫4♠。"
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "15大牌点。3♠ Smolen显示五张红心、四张黑桃。持三张红心，叫4♥。同伴已显示成局实力，我们不需要高限。"
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "15大牌点。3♥ Smolen显示黑桃五张、红心四张。只有两张黑桃，所以叫3NT。三张红心不能形成八张将牌配合。没有满贯兴趣时，应叫人不叫。"
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "17大牌点。3♠ Smolen显示红心五张、黑桃四张。只有两张红心，所以叫3NT。三张黑桃不能形成八张将牌配合。没有满贯兴趣时，应叫人不叫。"
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "17大牌点。同伴的3♥ Smolen显示五张黑桃、四张红心。持三张黑桃，叫3♠显示5–3配合，同时保留满贯探索空间。3♠不能不叫：叫牌已逼叫成局。没有满贯兴趣时，应叫人叫4♠。"
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "你叫什么？",
+      "explanation": "16大牌点。3♠ Smolen显示五张红心、四张黑桃。持三张红心，叫4♥。同伴已显示成局实力，我们不需要高限。"
+    }
+  ],
+  "legacyRoutes": [
+    "zh/smolen/practice/"
+  ]
+}

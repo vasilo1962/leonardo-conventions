@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "he",
+  "route": "he/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "הכרזה מצד המשיב",
+    "response": "המשך הכרזה מצד הפותח",
+    "overcallQuestion": "מה תכריז?",
+    "responseQuestion": "מה תכריז?",
+    "description": "Smolen לאחר פתיחת 1NT: התפלגות 5-4 בסדרות המייג'ור (Major), מציאת התאמה של 5-3, והמשך ההכרזות מצד הפותח. תיאוריה, דוגמאות ותרגילים אינטראקטיביים.",
+    "agreements": "1NT: 15–17 HCP. אחרי 1NT – 2♣ – 2♦ מכריזים בקפיצה בגובה שלוש במייג'ור שבו ארבעה קלפים, וכך מרמזים על חמישה קלפים במייג'ור השני ועל כוח למשחק מלא. Smolen היא הכרזה מוסכמת המחייבת למשחק מלא. השותף אינו רשאי לפסוח או לפרש אותה כהזמנה טבעית בסדרה שהוכרזה.",
+    "locale": {
+      "exercises": "תרגילים",
+      "back": "חזרה לשיעור",
+      "eyebrow": "תרגילים",
+      "intro": "רואים רק את היד שלך. בחרו הכרזה מתיבת ההכרזות.",
+      "type": "סוג תרגיל",
+      "previous": "התרגיל הקודם",
+      "exercise": "תרגיל",
+      "correctCount": "נכונות",
+      "vulnerability": "אף צד אינו פגיע",
+      "table": "שולחן תרגול",
+      "question": "מה תכריזו?",
+      "hand": "היד שלך, 13 קלפים",
+      "you": "אתם",
+      "south": "דרום",
+      "turn": "תורכם",
+      "result": "תוצאה",
+      "next": "התרגיל הבא",
+      "completed": "הקבוצה הושלמה",
+      "restart": "אותן ידיים שוב",
+      "return": "חזרה לשיעור",
+      "noscript": "תרגילים אינטראקטיביים דורשים JavaScript.",
+      "footer": "תרגילי קונבנציות",
+      "pass": "Pass",
+      "double": "כפל",
+      "redouble": "כפל חוזר",
+      "auction": "ההכרזה עד כה",
+      "partner": "שותף",
+      "opponent": "יריב",
+      "noBid": "אין הכרזה בסיבוב זה",
+      "answered": "עניתם",
+      "correct": "נכון!",
+      "rightBid": "ההכרזה הנכונה היא",
+      "choice": "הבחירה שלכם",
+      "seeResult": "הצגת התוצאה",
+      "bidLevels": "הכרזות מ־1 עד 7",
+      "actions": "Pass, כפל וכפל חוזר",
+      "groupDone": "הקבוצה הושלמה",
+      "points": "נקודות",
+      "alreadyAnswered": "כבר עניתם.",
+      "overcall": "הכרזה מצד המשיב",
+      "response": "המשך הכרזה מצד הפותח"
+    },
+    "suitNames": {
+      "S": "ספייד",
+      "H": "הארט",
+      "D": "דיאמונד",
+      "C": "קלאב",
+      "NT": "ללא שליט"
+    },
+    "rankNames": {
+      "A": "אס",
+      "K": "מלך",
+      "Q": "מלכה",
+      "J": "נסיך",
+      "T": "עשר"
+    },
+    "positions": {
+      "W": "מערב",
+      "N": "צפון",
+      "E": "מזרח",
+      "S": "דרום"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "11 נקודות HCP. חמישה קלפים ב־ספייד, ארבעה ב־הארט וכוח למשחק מלא. מכריזים 3♥, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "12 נקודות HCP. חמישה קלפים ב־הארט, ארבעה ב־ספייד וכוח למשחק מלא. מכריזים 3♠, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "13 נקודות HCP. חמישה קלפים ב־ספייד, ארבעה ב־הארט וכוח למשחק מלא. מכריזים 3♥, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "11 נקודות HCP. חמישה קלפים ב־הארט, ארבעה ב־ספייד וכוח למשחק מלא. מכריזים 3♠, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "12 נקודות HCP. חמישה קלפים ב־ספייד, ארבעה ב־הארט וכוח למשחק מלא. מכריזים 3♥, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "13 נקודות HCP. חמישה קלפים ב־הארט, ארבעה ב־ספייד וכוח למשחק מלא. מכריזים 3♠, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "13 נקודות HCP. חמישה קלפים ב־ספייד, ארבעה ב־הארט וכוח למשחק מלא. מכריזים 3♥, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "12 נקודות HCP. חמישה קלפים ב־הארט, ארבעה ב־ספייד וכוח למשחק מלא. מכריזים 3♠, Smolen: הרביעייה מרמזת על חמישה קלפים במייג'ור השני. הפותח מחפש התאמה 5–3. ההכרזה מחייבת למשחק מלא."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "5 נקודות HCP, חמישה ספייד וארבעה הארט. מכריזים 2♥, Jacoby Transfer לספייד, ופוסחים על 2♠. אין כוח למשחק מלא ולכן לא משתמשים ב־Smolen."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "12 נקודות HCP וחמישה הארט, אבל רק שני ספייד. מכריזים 2♦, Jacoby Transfer להארט, ואחרי 2♥ ממשיכים ב־3NT. הפותח בוחר בין 3NT ל־4♥. Smolen דורשת גם ארבעה קלפים במייג'ור השני."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "15 נקודות HCP. 3♥ Smolen של השותף מראה חמישה ספייד וארבעה הארט. עם שלושה ספייד מכריזים 3♠ כדי להראות התאמה 5–3 ולהשאיר מקום לסלם. אסור לפסוח על 3♠: המכרז כבר מחייב למשחק מלא. ללא עניין בסלם, המשיב מכריז 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "17 נקודות HCP. 3♠ Smolen מראה חמישה הארט וארבעה ספייד. עם שלושה הארט מכריזים 4♥. השותף כבר הראה כוח למשחק מלא, ולכן אין צורך במקסימום."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "17 נקודות HCP. 3♥ Smolen מראה חמישה קלפים ב־ספייד וארבעה ב־הארט. עם שני קלפים בלבד ב־ספייד מכריזים 3NT. שלושה ב־הארט אינם יוצרים התאמה של שמונה קלפים. ללא עניין בסלם, המשיב פוסח."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "15 נקודות HCP. 3♠ Smolen מראה חמישה קלפים ב־הארט וארבעה ב־ספייד. עם שני קלפים בלבד ב־הארט מכריזים 3NT. שלושה ב־ספייד אינם יוצרים התאמה של שמונה קלפים. ללא עניין בסלם, המשיב פוסח."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "16 נקודות HCP. 3♥ Smolen של השותף מראה חמישה ספייד וארבעה הארט. עם שלושה ספייד מכריזים 3♠ כדי להראות התאמה 5–3 ולהשאיר מקום לסלם. אסור לפסוח על 3♠: המכרז כבר מחייב למשחק מלא. ללא עניין בסלם, המשיב מכריז 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "15 נקודות HCP. 3♠ Smolen מראה חמישה הארט וארבעה ספייד. עם שלושה הארט מכריזים 4♥. השותף כבר הראה כוח למשחק מלא, ולכן אין צורך במקסימום."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "15 נקודות HCP. 3♥ Smolen מראה חמישה קלפים ב־ספייד וארבעה ב־הארט. עם שני קלפים בלבד ב־ספייד מכריזים 3NT. שלושה ב־הארט אינם יוצרים התאמה של שמונה קלפים. ללא עניין בסלם, המשיב פוסח."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "17 נקודות HCP. 3♠ Smolen מראה חמישה קלפים ב־הארט וארבעה ב־ספייד. עם שני קלפים בלבד ב־הארט מכריזים 3NT. שלושה ב־ספייד אינם יוצרים התאמה של שמונה קלפים. ללא עניין בסלם, המשיב פוסח."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "17 נקודות HCP. 3♥ Smolen של השותף מראה חמישה ספייד וארבעה הארט. עם שלושה ספייד מכריזים 3♠ כדי להראות התאמה 5–3 ולהשאיר מקום לסלם. אסור לפסוח על 3♠: המכרז כבר מחייב למשחק מלא. ללא עניין בסלם, המשיב מכריז 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "מה תכריזו?",
+      "explanation": "16 נקודות HCP. 3♠ Smolen מראה חמישה הארט וארבעה ספייד. עם שלושה הארט מכריזים 4♥. השותף כבר הראה כוח למשחק מלא, ולכן אין צורך במקסימום."
+    }
+  ],
+  "legacyRoutes": [
+    "he/smolen/practice/"
+  ]
+}

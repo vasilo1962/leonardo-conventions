@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "de",
+  "route": "de/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "Als Antwortender bieten",
+    "response": "Als Eröffner fortsetzen",
+    "overcallQuestion": "Was reizen Sie?",
+    "responseQuestion": "Was reizen Sie?",
+    "description": "Smolen nach einer 1SA-Eröffnung: 5–4 in den Oberfarben, Suche nach einem 5–3-Fit und Fortsetzungen des Eröffners. Theorie, Beispiele und interaktive Übungen.",
+    "agreements": "1SA: 15–17 HCP. Nach 1SA – 2♣ – 2♦ springen wir mit unserer Vierer-Oberfarbe auf die Dreierstufe. Damit deuten wir fünf Karten in der anderen Oberfarbe und Vollspielstärke an. Smolen ist konventionell und vollspielforcierend. Der Partner darf weder passen noch das Gebot als natürliche Einladung in der genannten Farbe verstehen.",
+    "locale": {
+      "exercises": "Übungen",
+      "back": "Zurück zur Lektion",
+      "eyebrow": "ÜBUNGEN",
+      "intro": "Du siehst nur deine Hand. Wähle dein Gebot aus der Bidding Box.",
+      "type": "Übungsart",
+      "previous": "Vorherige Übung",
+      "exercise": "Übung",
+      "correctCount": "Richtig",
+      "vulnerability": "Niemand in Gefahr",
+      "table": "Übungstisch",
+      "question": "Was bietest du?",
+      "hand": "Deine Hand, 13 Karten",
+      "you": "Du",
+      "south": "Süd",
+      "turn": "Du bist dran",
+      "result": "Ergebnis",
+      "next": "Nächste Übung",
+      "completed": "Gruppe abgeschlossen",
+      "restart": "Dieselben Hände erneut",
+      "return": "Zurück zur Lektion",
+      "noscript": "Interaktive Übungen benötigen JavaScript.",
+      "footer": "Konventionsübungen",
+      "pass": "Pass",
+      "double": "Kontra",
+      "redouble": "Rekontra",
+      "auction": "Bisherige Reizung",
+      "partner": "Partner",
+      "opponent": "Gegner",
+      "noBid": "kein Gebot in dieser Runde",
+      "answered": "Geantwortet",
+      "correct": "Richtig!",
+      "rightBid": "Das richtige Gebot ist",
+      "choice": "Deine Wahl",
+      "seeResult": "Ergebnis ansehen",
+      "bidLevels": "Gebote von 1 bis 7",
+      "actions": "Pass, Kontra und Rekontra",
+      "groupDone": "Gruppe abgeschlossen",
+      "points": "Punkte",
+      "alreadyAnswered": "Du hast bereits geantwortet.",
+      "overcall": "Als Antwortender bieten",
+      "response": "Als Eröffner fortsetzen"
+    },
+    "suitNames": {
+      "S": "Pik",
+      "H": "Coeur",
+      "D": "Karo",
+      "C": "Treff",
+      "NT": "Sans Atout"
+    },
+    "rankNames": {
+      "A": "Ass",
+      "K": "König",
+      "Q": "Dame",
+      "J": "Bube",
+      "T": "Zehn"
+    },
+    "positions": {
+      "W": "West",
+      "N": "Nord",
+      "E": "Ost",
+      "S": "Süd"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "11 Figurenpunkte. Mit fünf Karten in Pik, vier in Coeur und Vollspielstärke bieten wir 3♥, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "12 Figurenpunkte. Mit fünf Karten in Coeur, vier in Pik und Vollspielstärke bieten wir 3♠, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "13 Figurenpunkte. Mit fünf Karten in Pik, vier in Coeur und Vollspielstärke bieten wir 3♥, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "11 Figurenpunkte. Mit fünf Karten in Coeur, vier in Pik und Vollspielstärke bieten wir 3♠, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "12 Figurenpunkte. Mit fünf Karten in Pik, vier in Coeur und Vollspielstärke bieten wir 3♥, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "13 Figurenpunkte. Mit fünf Karten in Coeur, vier in Pik und Vollspielstärke bieten wir 3♠, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "13 Figurenpunkte. Mit fünf Karten in Pik, vier in Coeur und Vollspielstärke bieten wir 3♥, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "12 Figurenpunkte. Mit fünf Karten in Coeur, vier in Pik und Vollspielstärke bieten wir 3♠, Smolen. Wir nennen die Vierer-Oberfarbe und deuten fünf Karten in der anderen Oberfarbe an. Der Eröffner sucht den 5–3-Fit. Das Gebot ist vollspielforcierend."
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "5 Figurenpunkte, fünf Pik und vier Coeur. Wir bieten 2♥, Jacoby Transfer auf Pik, und passen auf 2♠. Für Smolen fehlt die Vollspielstärke."
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "12 Figurenpunkte und fünf Coeur, aber nur zwei Pik. Wir bieten 2♦, Jacoby Transfer auf Coeur, und nach 2♥ dann 3SA. Der Eröffner wählt zwischen 3SA und 4♥. Smolen erfordert auch eine Vierer-Oberfarbe in der anderen Farbe."
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "15 Figurenpunkte. Partners 3♥ Smolen zeigt fünf Pik und vier Coeur. Mit drei Pik bieten wir 3♠, zeigen den 5–3-Fit und lassen Raum für Schlemm. 3♠ darf nicht gepasst werden: Das Vollspiel ist bereits erzwungen. Mit reiner Vollspielstärke bietet der Antwortende 4♠."
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "17 Figurenpunkte. Partners 3♠ Smolen zeigt fünf Coeur und vier Pik. Mit drei Coeur bieten wir 4♥. Der Partner hat Vollspielstärke gezeigt; wir benötigen deshalb kein Maximum."
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "17 Figurenpunkte. 3♥ Smolen zeigt fünf Karten in Pik und vier in Coeur. Mit nur zwei Karten in Pik bieten wir 3SA. Drei Karten in Coeur ergeben keinen Achtkartenfit. Mit reiner Vollspielstärke passt der Antwortende."
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "15 Figurenpunkte. 3♠ Smolen zeigt fünf Karten in Coeur und vier in Pik. Mit nur zwei Karten in Coeur bieten wir 3SA. Drei Karten in Pik ergeben keinen Achtkartenfit. Mit reiner Vollspielstärke passt der Antwortende."
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "16 Figurenpunkte. Partners 3♥ Smolen zeigt fünf Pik und vier Coeur. Mit drei Pik bieten wir 3♠, zeigen den 5–3-Fit und lassen Raum für Schlemm. 3♠ darf nicht gepasst werden: Das Vollspiel ist bereits erzwungen. Mit reiner Vollspielstärke bietet der Antwortende 4♠."
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "15 Figurenpunkte. Partners 3♠ Smolen zeigt fünf Coeur und vier Pik. Mit drei Coeur bieten wir 4♥. Der Partner hat Vollspielstärke gezeigt; wir benötigen deshalb kein Maximum."
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "15 Figurenpunkte. 3♥ Smolen zeigt fünf Karten in Pik und vier in Coeur. Mit nur zwei Karten in Pik bieten wir 3SA. Drei Karten in Coeur ergeben keinen Achtkartenfit. Mit reiner Vollspielstärke passt der Antwortende."
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "17 Figurenpunkte. 3♠ Smolen zeigt fünf Karten in Coeur und vier in Pik. Mit nur zwei Karten in Coeur bieten wir 3SA. Drei Karten in Pik ergeben keinen Achtkartenfit. Mit reiner Vollspielstärke passt der Antwortende."
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "17 Figurenpunkte. Partners 3♥ Smolen zeigt fünf Pik und vier Coeur. Mit drei Pik bieten wir 3♠, zeigen den 5–3-Fit und lassen Raum für Schlemm. 3♠ darf nicht gepasst werden: Das Vollspiel ist bereits erzwungen. Mit reiner Vollspielstärke bietet der Antwortende 4♠."
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "Was bietest du?",
+      "explanation": "16 Figurenpunkte. Partners 3♠ Smolen zeigt fünf Coeur und vier Pik. Mit drei Coeur bieten wir 4♥. Der Partner hat Vollspielstärke gezeigt; wir benötigen deshalb kein Maximum."
+    }
+  ],
+  "legacyRoutes": [
+    "de/smolen/practice/"
+  ]
+}

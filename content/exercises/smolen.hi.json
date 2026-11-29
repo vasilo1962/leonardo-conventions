@@ -1,0 +1,990 @@
+{
+  "title": "Smolen",
+  "language": "hi",
+  "route": "hi/smolen-practice/",
+  "lessonHref": "../smolen/",
+  "ui": {
+    "overcall": "रिस्पॉन्डर (responder) के रूप में बोली लगाएँ",
+    "response": "ओपनर (opener) के रूप में आगे बढ़ें",
+    "overcallQuestion": "आप क्या बोली लगाएंगे?",
+    "responseQuestion": "आप क्या बोली लगाएंगे?",
+    "description": "1NT ओपनिंग के बाद Smolen: मेजर सूट में 5–4 का वितरण, 5–3 का फिट खोजना और ओपनर की आगे की बोलियाँ। सिद्धांत, उदाहरण और इंटरैक्टिव अभ्यास।",
+    "agreements": "1NT: 15–17 HCP. 1NT – 2♣ – 2♦ के बाद अपने चार कार्ड वाले major को jump करके तीन के स्तर पर बोलते हैं। इससे दूसरे major में पाँच कार्ड और game तक जाने की ताकत का संकेत मिलता है। Smolen conventional और game-forcing है। पार्टनर पास नहीं कर सकता और इसे बोले गए सूट में natural invitation नहीं मान सकता।",
+    "locale": {
+      "exercises": "अभ्यास",
+      "back": "पाठ पर लौटें",
+      "eyebrow": "अभ्यास",
+      "intro": "आप केवल अपना हाथ देखते हैं। बिडिंग बॉक्स से बोली चुनें।",
+      "type": "अभ्यास का प्रकार",
+      "previous": "पिछला अभ्यास",
+      "exercise": "अभ्यास",
+      "correctCount": "सही",
+      "vulnerability": "कोई पक्ष वल्नरेबल नहीं",
+      "table": "अभ्यास की मेज",
+      "question": "क्या बोलेंगे?",
+      "hand": "आपका हाथ, 13 पत्ते",
+      "you": "आप",
+      "south": "दक्षिण",
+      "turn": "आपकी बारी",
+      "result": "परिणाम",
+      "next": "अगला अभ्यास",
+      "completed": "समूह पूरा हुआ",
+      "restart": "वही हाथ फिर से",
+      "return": "पाठ पर लौटें",
+      "noscript": "इंटरैक्टिव अभ्यास के लिए JavaScript चाहिए।",
+      "footer": "कन्वेंशन अभ्यास",
+      "pass": "पास",
+      "double": "डबल",
+      "redouble": "रीडबल",
+      "auction": "अब तक की बोलियाँ",
+      "partner": "साथी",
+      "opponent": "विरोधी",
+      "noBid": "इस दौर में कोई बोली नहीं",
+      "answered": "जवाब दिया",
+      "correct": "सही!",
+      "rightBid": "सही बोली है",
+      "choice": "आपका चुनाव",
+      "seeResult": "परिणाम देखें",
+      "bidLevels": "1 से 7 तक की बोलियाँ",
+      "actions": "पास, डबल और रीडबल",
+      "groupDone": "समूह पूरा हुआ",
+      "points": "पॉइंट",
+      "alreadyAnswered": "आप पहले ही जवाब दे चुके हैं।",
+      "overcall": "रिस्पॉन्डर (responder) के रूप में बोली लगाएँ",
+      "response": "ओपनर (opener) के रूप में आगे बढ़ें"
+    },
+    "suitNames": {
+      "S": "हुकुम",
+      "H": "पान",
+      "D": "ईंट",
+      "C": "चिड़ी",
+      "NT": "नो ट्रम्प"
+    },
+    "rankNames": {
+      "A": "इक्का",
+      "K": "बादशाह",
+      "Q": "रानी",
+      "J": "गुलाम",
+      "T": "दस"
+    },
+    "positions": {
+      "W": "पश्चिम",
+      "N": "उत्तर",
+      "E": "पूर्व",
+      "S": "दक्षिण"
+    }
+  },
+  "questions": [
+    {
+      "id": "smolen-responder-1",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AJT95",
+        "H": "KQ83",
+        "D": "42",
+        "C": "J5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "11 HCP। spades के पाँच और hearts के चार कार्ड, साथ में game की ताकत है। 3♥, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-2",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "AK72",
+        "H": "AJ974",
+        "D": "97",
+        "C": "82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "12 HCP। hearts के पाँच और spades के चार कार्ड, साथ में game की ताकत है। 3♠, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-3",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "AKT92",
+        "H": "AQ53",
+        "D": "532",
+        "C": "5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "13 HCP। spades के पाँच और hearts के चार कार्ड, साथ में game की ताकत है। 3♥, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-4",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KJ82",
+        "H": "AKT65",
+        "D": "T",
+        "C": "843"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "11 HCP। hearts के पाँच और spades के चार कार्ड, साथ में game की ताकत है। 3♠, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-5",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "QJT82",
+        "H": "AQ63",
+        "D": "T",
+        "C": "KT9"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "12 HCP। spades के पाँच और hearts के चार कार्ड, साथ में game की ताकत है। 3♥, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-6",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ53",
+        "H": "AJT97",
+        "D": "643",
+        "C": "K"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "13 HCP। hearts के पाँच और spades के चार कार्ड, साथ में game की ताकत है। 3♠, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-7",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-spades",
+      "hand": {
+        "S": "KJ753",
+        "H": "AJT5",
+        "D": "KJ",
+        "C": "64"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "13 HCP। spades के पाँच और hearts के चार कार्ड, साथ में game की ताकत है। 3♥, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-8",
+      "role": "overcall",
+      "kind": "convention",
+      "objective": "five-hearts",
+      "hand": {
+        "S": "KQ76",
+        "H": "AK764",
+        "D": "74",
+        "C": "63"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "12 HCP। hearts के पाँच और spades के चार कार्ड, साथ में game की ताकत है। 3♠, Smolen बोलते हैं: चार कार्ड वाला major बोलकर दूसरे major में पाँच कार्ड का संकेत देते हैं। Opener 5–3 fit खोजता है। यह game-forcing है।"
+    },
+    {
+      "id": "smolen-responder-9",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "weak-five-four",
+      "hand": {
+        "S": "T9764",
+        "H": "KJ42",
+        "D": "T3",
+        "C": "J2"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "5 HCP, पाँच spades और चार hearts। 2♥, Jacoby Transfer से spades दिखाते हैं और 2♠ पर पास करते हैं। Smolen के लिए game की ताकत नहीं है।"
+    },
+    {
+      "id": "smolen-responder-10",
+      "role": "overcall",
+      "kind": "contrast",
+      "objective": "single-five-card-major",
+      "hand": {
+        "S": "K6",
+        "H": "Q8542",
+        "D": "AT7",
+        "C": "K53"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "2D",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "12 HCP और पाँच hearts, लेकिन केवल दो spades। 2♦, Jacoby Transfer से hearts दिखाते हैं और 2♥ के बाद 3NT बोलते हैं। Opener 3NT या 4♥ चुनता है। Smolen के लिए दूसरे major में चार कार्ड भी चाहिए।"
+    },
+    {
+      "id": "smolen-opener-1",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "982",
+        "H": "93",
+        "D": "AK86",
+        "C": "AKJ6"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "15 HCP। पार्टनर का 3♥ Smolen पाँच spades और चार hearts दिखाता है। तीन spades के साथ 3♠ बोलकर 5–3 fit दिखाते हैं और slam की जाँच के लिए जगह रखते हैं। 3♠ पर पास नहीं किया जा सकता: बोली game-forcing है। Slam में रुचि न हो तो responder 4♠ बोलता है।"
+    },
+    {
+      "id": "smolen-opener-2",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "AJ",
+        "H": "AT4",
+        "D": "AQ82",
+        "C": "Q632"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "17 HCP। 3♠ Smolen पाँच hearts और चार spades दिखाता है। तीन hearts के साथ 4♥ बोलते हैं। पार्टनर game की ताकत दिखा चुका है, इसलिए maximum होना जरूरी नहीं।"
+    },
+    {
+      "id": "smolen-opener-3",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "KJ",
+        "H": "A94",
+        "D": "KQJ8",
+        "C": "K965"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "17 HCP। 3♥ Smolen spades के पाँच और hearts के चार कार्ड दिखाता है। केवल दो spades होने पर 3NT बोलते हैं। तीन hearts से आठ कार्ड का fit नहीं बनता। Slam में रुचि न हो तो responder पास करता है।"
+    },
+    {
+      "id": "smolen-opener-4",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "K73",
+        "H": "AT",
+        "D": "AQ83",
+        "C": "QT54"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "15 HCP। 3♠ Smolen hearts के पाँच और spades के चार कार्ड दिखाता है। केवल दो hearts होने पर 3NT बोलते हैं। तीन spades से आठ कार्ड का fit नहीं बनता। Slam में रुचि न हो तो responder पास करता है।"
+    },
+    {
+      "id": "smolen-opener-5",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "KJ2",
+        "H": "K76",
+        "D": "K864",
+        "C": "AQ4"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "16 HCP। पार्टनर का 3♥ Smolen पाँच spades और चार hearts दिखाता है। तीन spades के साथ 3♠ बोलकर 5–3 fit दिखाते हैं और slam की जाँच के लिए जगह रखते हैं। 3♠ पर पास नहीं किया जा सकता: बोली game-forcing है। Slam में रुचि न हो तो responder 4♠ बोलता है।"
+    },
+    {
+      "id": "smolen-opener-6",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "QJ2",
+        "H": "AK5",
+        "D": "862",
+        "C": "KQ84"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "15 HCP। 3♠ Smolen पाँच hearts और चार spades दिखाता है। तीन hearts के साथ 4♥ बोलते हैं। पार्टनर game की ताकत दिखा चुका है, इसलिए maximum होना जरूरी नहीं।"
+    },
+    {
+      "id": "smolen-opener-7",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "JT",
+        "H": "KQ5",
+        "D": "QT2",
+        "C": "AK943"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "15 HCP। 3♥ Smolen spades के पाँच और hearts के चार कार्ड दिखाता है। केवल दो spades होने पर 3NT बोलते हैं। तीन hearts से आठ कार्ड का fit नहीं बनता। Slam में रुचि न हो तो responder पास करता है।"
+    },
+    {
+      "id": "smolen-opener-8",
+      "role": "response",
+      "kind": "convention",
+      "objective": "no-fit",
+      "hand": {
+        "S": "AQ2",
+        "H": "K4",
+        "D": "AKJ42",
+        "C": "862"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3NT",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "17 HCP। 3♠ Smolen hearts के पाँच और spades के चार कार्ड दिखाता है। केवल दो hearts होने पर 3NT बोलते हैं। तीन spades से आठ कार्ड का fit नहीं बनता। Slam में रुचि न हो तो responder पास करता है।"
+    },
+    {
+      "id": "smolen-opener-9",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-spades",
+      "hand": {
+        "S": "Q43",
+        "H": "53",
+        "D": "AKJ84",
+        "C": "AK9"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "3S",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "17 HCP। पार्टनर का 3♥ Smolen पाँच spades और चार hearts दिखाता है। तीन spades के साथ 3♠ बोलकर 5–3 fit दिखाते हैं और slam की जाँच के लिए जगह रखते हैं। 3♠ पर पास नहीं किया जा सकता: बोली game-forcing है। Slam में रुचि न हो तो responder 4♠ बोलता है।"
+    },
+    {
+      "id": "smolen-opener-10",
+      "role": "response",
+      "kind": "convention",
+      "objective": "fit-hearts",
+      "hand": {
+        "S": "JT",
+        "H": "K53",
+        "D": "AJ6",
+        "C": "AKT63"
+      },
+      "auction": [
+        {
+          "seat": "S",
+          "call": "1NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "ntRange": "15–17",
+      "situation": "क्या बोलेंगे?",
+      "explanation": "16 HCP। 3♠ Smolen पाँच hearts और चार spades दिखाता है। तीन hearts के साथ 4♥ बोलते हैं। पार्टनर game की ताकत दिखा चुका है, इसलिए maximum होना जरूरी नहीं।"
+    }
+  ],
+  "legacyRoutes": [
+    "hi/smolen/practice/"
+  ]
+}
