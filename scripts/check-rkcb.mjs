@@ -30,7 +30,7 @@ for (const version of ['0314', '1430']) {
   });
   assert.ok(source.includes('Τα πέντε φύλλα κλειδιά δεν εγγυώνται'));
   assert.ok(source.includes('το **6♥ πρέπει να παραμένει η αρνητική απάντηση**'));
-  assert.ok(source.includes('Το 6♥ θα αρνούνταν τη ♥Q.'));
+  assert.ok(source.includes('Το 6♥ θα αρνούνταν τη ντάμα κούπα.'));
   assert.ok(source.includes('Το 5ΝΤ εδώ είναι **απάντηση στην ερώτηση ντάμας**'));
   assert.ok(source.includes('κάτω από το μικρό σλεμ στο ατού'));
   assert.equal((source.match(/^## /gm) || []).length, 6);
