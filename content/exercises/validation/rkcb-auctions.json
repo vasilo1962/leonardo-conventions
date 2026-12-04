@@ -1,0 +1,165 @@
+{
+  "description": "North hands used only to validate the full auctions. Not included in the exercise pages.",
+  "hands": {
+    "rkcb-initial-1": {
+      "north": {
+        "S": "AQJT85",
+        "H": "A",
+        "D": "A",
+        "C": "AT854"
+      }
+    },
+    "rkcb-initial-2": {
+      "north": {
+        "S": "AKJT85",
+        "H": "A",
+        "D": "A",
+        "C": "K8542"
+      }
+    },
+    "rkcb-initial-3": {
+      "north": {
+        "S": "AQJT85",
+        "H": "K",
+        "D": "AK",
+        "C": "A852"
+      }
+    },
+    "rkcb-initial-4": {
+      "north": {
+        "S": "KJT85",
+        "H": "KQ3",
+        "D": "AK",
+        "C": "A85"
+      }
+    },
+    "rkcb-initial-5": {
+      "north": {
+        "S": "A82",
+        "H": "AQ985",
+        "D": "K",
+        "C": "AKJ8"
+      }
+    },
+    "rkcb-initial-6": {
+      "north": {
+        "S": "KQ2",
+        "H": "AKT85",
+        "D": "Q",
+        "C": "AK87"
+      }
+    },
+    "rkcb-initial-7": {
+      "north": {
+        "S": "QJT85",
+        "H": "KQ3",
+        "D": "KQ3",
+        "C": "AK"
+      }
+    },
+    "rkcb-initial-8": {
+      "north": {
+        "S": "KQJT85",
+        "H": "KQ3",
+        "D": "K",
+        "C": "AK8"
+      }
+    },
+    "rkcb-initial-9": {
+      "north": {
+        "S": "A82",
+        "H": "KQJT85",
+        "D": "AK",
+        "C": "A8"
+      }
+    },
+    "rkcb-initial-10": {
+      "north": {
+        "S": "A82",
+        "H": "AKJT85",
+        "D": "KQ",
+        "C": "A8"
+      }
+    },
+    "rkcb-continuation-1": {
+      "north": {
+        "S": "KT853",
+        "H": "AK3",
+        "D": "AQ",
+        "C": "A85"
+      }
+    },
+    "rkcb-continuation-2": {
+      "north": {
+        "S": "AKT85",
+        "H": "K3",
+        "D": "A84",
+        "C": "AK8"
+      }
+    },
+    "rkcb-continuation-3": {
+      "north": {
+        "S": "AKT85",
+        "H": "A43",
+        "D": "K84",
+        "C": "AK"
+      }
+    },
+    "rkcb-continuation-4": {
+      "north": {
+        "S": "AKT85",
+        "H": "AQ3",
+        "D": "A84",
+        "C": "K8"
+      }
+    },
+    "rkcb-continuation-5": {
+      "north": {
+        "S": "A",
+        "H": "KJT8",
+        "D": "KQ4",
+        "C": "KQJ97"
+      }
+    },
+    "rkcb-continuation-6": {
+      "north": {
+        "S": "A",
+        "H": "KT85",
+        "D": "KQ4",
+        "C": "KQJ97"
+      }
+    },
+    "rkcb-continuation-7": {
+      "north": {
+        "S": "Q874",
+        "H": "KQ3",
+        "D": "AJ3",
+        "C": "K92"
+      }
+    },
+    "rkcb-continuation-8": {
+      "north": {
+        "S": "KQ3",
+        "H": "Q874",
+        "D": "AJ3",
+        "C": "K92"
+      }
+    },
+    "rkcb-continuation-9": {
+      "north": {
+        "S": "QT84",
+        "H": "QJ3",
+        "D": "J84",
+        "C": "AKJ"
+      }
+    },
+    "rkcb-continuation-10": {
+      "north": {
+        "S": "QJ3",
+        "H": "QT84",
+        "D": "J84",
+        "C": "AKJ"
+      }
+    }
+  }
+}
