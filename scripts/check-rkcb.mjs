@@ -1,44 +1,77 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { runInNewContext } from 'node:vm';
 import { articles } from './articles.mjs';
 
-// Check the authored examples against their teaching goals and actual cards.
-const pattern = /♠ ([AKQJT2-9]+)  \n♥ ([AKQJT2-9]+)  \n♦ ([AKQJT2-9]+)  \n♣ ([AKQJT2-9]+)/g;
-let checked = 0;
-for (const version of ['0314', '1430']) {
-  const slug = 'roman-key-card-blackwood-' + version;
-  const source = await readFile(`content/el/${slug}.md`, 'utf8');
-  const html = await readFile(`site/el/${slug}/index.html`, 'utf8');
-  const hands = [...source.matchAll(pattern)];
-  assert.equal(hands.length, 8);
-  const expectedKeys = [1, 0, 2, 2, 1, 1, 1, version === '0314' ? 1 : 3];
-  const expectedQueens = [false, true, false, true, false, true, true, true];
-  const initialReplies = version === '0314' ? ['5♦', '5♣', '5♥', '5♠'] : ['5♣', '5♦', '5♥', '5♠'];
-  const queenReplies = ['5♠', '6♠', version === '0314' ? '6♥' : '5♥', '5ΝΤ'];
-  hands.forEach((match, index) => {
-    const suits = match.slice(1);
-    assert.equal(suits.join('').length, 13, `13 cards: ${version}/${index + 1}`);
-    for (const suit of suits) assert.equal(new Set(suit).size, suit.length);
-    const trump = index === 7 ? 1 : 0;
-    const keycards = suits.filter(suit => suit.includes('A')).length + Number(suits[trump].includes('K'));
-    assert.equal(keycards, expectedKeys[index], `keycards: ${version}/${index + 1}`);
-    assert.equal(suits[trump].includes('Q'), expectedQueens[index]);
-    const end = hands[index + 1]?.index ?? source.length;
-    const explanation = source.slice(match.index + match[0].length, end).split('\n### ')[0];
-    assert.ok(explanation.includes(`Απαντάμε **${index < 4 ? initialReplies[index] : queenReplies[index - 4]}**`), `reply: ${version}/${index + 1}`);
-    checked++;
-  });
-  assert.ok(source.includes('Τα πέντε φύλλα κλειδιά δεν εγγυώνται'));
-  assert.ok(source.includes('το **6♥ πρέπει να παραμένει η αρνητική απάντηση**'));
-  assert.ok(source.includes('Το 6♥ θα αρνούνταν τη ντάμα κούπα.'));
-  assert.ok(source.includes('Το 5ΝΤ εδώ είναι **απάντηση στην ερώτηση ντάμας**'));
-  assert.ok(source.includes('κάτω από το μικρό σλεμ στο ατού'));
-  assert.equal((source.match(/^## /gm) || []).length, 6);
-  assert.ok(source.includes(version === '0314' ? 'π = 3,14' : 'σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς'));
-  const other = version === '0314' ? '1430' : '0314';
-  assert.ok(html.includes(`href="../roman-key-card-blackwood-${other}/"`));
-  assert.ok(!html.includes('href="practice/"'));
-  assert.equal((html.match(/class="example-row"/g) || []).length, 8);
-  assert.equal(articles.find(a => a.slug === slug).exercises, false);
+const slug = 'roman-key-card-blackwood';
+const source = await readFile(`content/el/${slug}.md`, 'utf8');
+const html = await readFile(`site/el/${slug}/index.html`, 'utf8');
+const runtime = await readFile('site/assets/rkcb.js', 'utf8');
+const hands = [...source.matchAll(/♠ ([AKQJT2-9]+)  \n♥ ([AKQJT2-9]+)  \n♦ ([AKQJT2-9]+)  \n♣ ([AKQJT2-9]+)/g)];
+assert.equal(hands.length, 8);
+const expectedKeys = [1, 0, 2, 2, 1, 1, 1, 3];
+const expectedQueens = [false, true, false, true, false, true, true, true];
+for (const [index, match] of hands.entries()) {
+  const suits = match.slice(1);
+  assert.equal(suits.join('').length, 13);
+  for (const suit of suits) assert.equal(new Set(suit).size, suit.length);
+  const trump = index === 7 ? 1 : 0;
+  assert.equal(suits.filter(suit => suit.includes('A')).length + Number(suits[trump].includes('K')), expectedKeys[index]);
+  assert.equal(suits[trump].includes('Q'), expectedQueens[index]);
 }
-console.log(`Verified ${checked} RKCB example hands: card counts, keycards, trump queens, variant replies, queen follow-ups and higher-king exception.`);
+assert.equal((html.match(/class="hand"/g) || []).length, 8);
+assert.equal((html.match(/class="example-row"/g) || []).length, 8);
+assert.equal((source.match(/^## /gm) || []).length, 6);
+assert.equal((html.match(/<h1 /g) || []).length, 1);
+assert.ok(!html.includes('{{'));
+assert.ok(!html.includes('href="practice/"'));
+assert.ok(!html.includes('roman-key-card-blackwood-0314/'));
+assert.ok(!html.includes('roman-key-card-blackwood-1430/'));
+assert.equal((html.match(/<h3>Πώς ξεχωρίζουμε τις δύο πιθανές ποσότητες;<\/h3>/g) || []).length, 1);
+assert.ok(html.includes('π = 3,14'));
+assert.ok(html.includes('σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς'));
+assert.ok(html.includes('id="rkcb-details" hidden'));
+assert.ok(!/type="radio"[^>]*\bchecked\b/.test(html));
+assert.equal(articles.filter(a => a.slug.startsWith('roman-key-card-blackwood')).length, 1);
+assert.equal(articles.find(a => a.slug === slug).exercises, false);
+
+// Verify generated response tables, including the first two swapped meanings.
+const tables = [...html.matchAll(/<div data-rkcb-variant="(0314|1430)" hidden><div class="table-wrap"[^>]*>([\s\S]*?)<\/table>/g)];
+assert.equal(tables.length, 2);
+for (const [,version,table] of tables) {
+  const rows = [...table.matchAll(/<tr class="spoken-table-row" tabindex="0" aria-label="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(rows.length, 4);
+  const first = version === '0314' ? ['0 ή 3', '1 ή 4'] : ['1 ή 4', '0 ή 3'];
+  assert.ok(rows[0].includes('πέντε σπαθιά') && rows[0].includes(first[0]));
+  assert.ok(rows[1].includes('πέντε καρά') && rows[1].includes(first[1]));
+  assert.ok(rows[2].includes('χωρίς τη ντάμα ατού'));
+  assert.ok(rows[3].includes('με τη ντάμα ατού'));
+}
+
+// Execute the real browser module using nodes represented by the generated HTML.
+const element = () => ({ hidden:true, dataset:{}, attrs:{}, events:{}, setAttribute(k,v){this.attrs[k]=v;}, removeAttribute(k){delete this.attrs[k];}, addEventListener(k,v){this.events[k]=v;} });
+const controls = ['0314','1430'].map(value => ({...element(),value,checked:false}));
+const variantNodes = [...html.matchAll(/data-rkcb-variant="(0314|1430)"/g)].map(m => ({...element(),dataset:{rkcbVariant:m[1]}}));
+const details = element();
+const announcement = {textContent:''};
+const links = ['#examples','#responses','#attention'].map(href => ({...element(),getAttribute(){return href;}}));
+const windows = {};
+const document = {
+  querySelectorAll(selector){return selector === 'input[name="rkcb-variant"]' ? controls : selector === '[data-rkcb-variant]' ? variantNodes : links;},
+  getElementById(id){return id === 'rkcb-details' ? details : announcement;}
+};
+runInNewContext(runtime,{document,window:{addEventListener(k,v){windows[k]=v;}}});
+assert.ok(details.hidden && variantNodes.every(node=>node.hidden));
+assert.ok(links.every(link=>link.attrs['aria-disabled']==='true'));
+for (const version of ['0314','1430','0314']) {
+  for(const control of controls) control.checked=control.value===version;
+  controls.find(control=>control.checked).events.change();
+  assert.equal(details.hidden,false);
+  assert.equal(details.dataset.rkcbSelected,version);
+  assert.ok(variantNodes.every(node=>node.hidden===(node.dataset.rkcbVariant!==version)));
+  assert.ok(announcement.textContent.includes(version));
+  assert.ok(links.every(link=>!('aria-disabled' in link.attrs)));
+}
+windows.pageshow();
+assert.equal(details.dataset.rkcbSelected,'0314');
+console.log('Verified unified RKCB: 8 single hands, two accurate response systems, common content once, no initial selection, switching and history restoration, accessible active variants.');
