@@ -451,3 +451,40 @@
 ## Roman Key Card Blackwood — 3/12/2026
 
 Ελληνική συγγραφή δύο χωριστών κεφαλαίων 0314 και 1430. Φύλλα κλειδιά: οι τέσσερις άσοι και ο ρήγας ατού· η ντάμα ατού δεν είναι έκτο φύλλο κλειδί. Μνημονικά που συμφώνησε η Βασιλική: π = 3,14 με αρχικό 0 για το 0314· «το σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς» για το 1430. Οι ειδικές συνέχειες της ερώτησης ντάμας ορίζονται ως συμφωνία του μαθήματος, όχι ως μοναδική καθολική εκδοχή. Πηγές: ACBL Bidding Toolkit — Roman Key Card Blackwood, Larry Cohen — LC Standard Slam Conventions, Robert S. Todd — Gerber and 1430 Keycard (2016, ειδική ερώτηση 5♠ με κούπες), Swanmore Bridge Club — RKCB. Η ειδική συνέχεια 5ΝΤ μετά από ερώτηση 5♠ παραδίδεται για έλεγχο στην προεπισκόπηση. Δεν έχουν ετοιμαστεί μεταφράσεις.
+
+
+## RKCB — νεότερη ορολογία και σειρά παρουσίασης, 4/12/2026
+
+Η Βασιλική όρισε ότι στα ελληνικά γράφουμε **«άσοι»**, με σαφή εξήγηση ότι **ο ρήγας ατού λογαριάζεται σαν πέμπτος άσος**. Η ντάμα ατού δεν μετρά ως άσος. Ο κανόνας καλύπτει το ελληνικό μάθημα, τους πίνακες, τις εξηγήσεις παραδειγμάτων, τη μεταπεριγραφή και τις μελλοντικές ασκήσεις. Αντικαθιστά τη διατύπωση «φύλλα κλειδιά» της ιστορικής καταγραφής 3/12/2026. Δεν αλλάζει ο διεθνής τίτλος Roman Key Card Blackwood.
+
+Πρώτα εξηγούνται τα βήματα και παρουσιάζεται ο πίνακας 1430, μετά ονομάζεται η εκδοχή και δίνεται το μνημονικό. Έπειτα παρουσιάζεται η αντίστροφη 0314 και το π = 3,14, και μόνο τότε γίνεται επιλογή για τα παραδείγματα/τις μελλοντικές ασκήσεις. Δεν δηλώνεται παγκόσμια στατιστική υπεροχή: το 0314 είναι η αρχική μορφή και παρουσιάζεται στην ΕΟΜ, ενώ ο Larry Cohen περιγράφει το 1430 ως δημοφιλέστερο και το προτείνει.
+
+Έλεγχος πραγματικής χρήσης σε μπριτζιστικές πηγές των άλλων γλωσσών. Δεν μεταφέρουμε μηχανικά την ελληνική απόδοση σε όλες τις γλώσσες. Ο πίνακας τεκμηριώνει ορολογία, όχι έγκριση των διαφορετικών αγοραστικών συμφωνιών των πηγών ή ολοκλήρωση μεταφράσεων.
+
+| Γλώσσα | Κωδικός | Καταγεγραμμένη χρήση | Πηγή / όριο ελέγχου |
+| --- | --- | --- | --- |
+| Ελληνικά | el | άσοι· ο ρήγας ατού λογαριάζεται σαν πέμπτος άσος | [Πηγή](https://hellasbridge.org/storage/pages/files/%CE%95%CF%80%CE%B5%CF%84%CE%B7%CF%81%CE%AF%CE%B4%CE%B5%CF%82/epetirida%202019.pdf) — Ρητή επιλογή της Βασιλικής· χρήση και στο ανακτημένο κείμενο ΕΟΜ 2019. |
+| Αγγλικά | en | keycards / key cards | [Πηγή](https://www.larryco.com/bridge-articles/slam-bidding-rkc) — Παρουσιάζει τον ρήγα ατού ως πέμπτο άσο και προκρίνει 1430. |
+| Γαλλικά | fr | clés | [Πηγή](https://alenconbridge.club.ffbridge.fr/en-savoir-plus/le-blackwood-4130-112154) — Blackwood 5 clés. |
+| Ολλανδικά | nl | sleutelkaarten | [Πηγή](https://www.bridgebond.nl/nieuws/bridgetv-7-2-2022/) — Ομοσπονδία: πέμπτος άσος / sleutelkaarten. |
+| Κινεζικά | zh | 关键张 | [Πηγή](https://newprec.mybridge.club/?id=21) — Απλοποιημένη γραφή· 4 άσοι και ρήγας ατού. |
+| Ιταλικά | it | assi / carte chiave | [Πηγή](https://www.federbridge.it/BDIonline/Articoli/1513.pdf) — FIGB, Enzo Riolo: συνυπάρχουν οι όροι. |
+| Γερμανικά | de | Asse / Schlüsselkarten / Keycards | [Πηγή](https://www.bridgeaustria.at/wp-content/uploads/2026/01/WKO-2026.pdf) — Αυστριακή ομοσπονδία, A3.3.12. |
+| Σουηδικά | sv | nyckelkort / ess | [Πηγή](https://www.svenskbridge.se/bk-hudik/nyheter/essfr%C3%A5ga) — Σουηδική ομοσπονδία: συνύπαρξη των όρων. |
+| Δανικά | da | nøglekort / esser | [Πηγή](https://bridge.kromann.info/Convention/1000437) — Τοπική εκπαιδευτική πηγή· διαφορετικές συνέχειες δεν μεταφέρονται. |
+| Νορβηγικά | no | nøkkelkort / ess | [Πηγή](https://www.bridge.no/2608/systemer) — NBF: 5 ess και 5 nøkkelkort. |
+| Πολωνικά | pl | wartości | [Πηγή](https://januus.cba.pl/index.php?Itemid=99&catid=101%3Alicytuj&id=111%3Ablackwood&option=com_content&view=article) — Πέντε αξίες: άσοι και ρήγας ατού. |
+| Ιαπωνικά | ja | キーカード | [Πηγή](https://appuri.la.coocan.jp/html/bridge/dictionary/list.html) — Πρωτότυπο ιαπωνικό γλωσσάρι. |
+| Εβραϊκά | he | קלפי מפתח | [Πηγή](https://avirosenthalbr.blogspot.com/2015/02/rkcb-0314-rkcb1403.html) — Avi Rosenthal, εκπαιδευτικό άρθρο. |
+| Ισπανικά | es | ases / cartas-clave | [Πηγή](https://www.aebridge.com/sites/default/files/2024-12/EL%20REGLAMENTO%20DE%20LAS%20PRUEBAS%20Y%20COMPETICIONES.pdf) — AEB: Blackwood de cinco ases, επίσης cartas-clave. |
+| Πορτογαλικά | pt | cartas chave / cartas-chave | [Πηγή](https://fpbridge.pt/_wp/wp-content/uploads/2021/02/RTP-2021.pdf) — FPB: Blackwood Romano de 5 chaves. |
+| Τουρκικά | tr | key-card / anahtar-kart | [Πηγή](https://cdn.tbricfed.org.tr/wp-content/uploads/2023/08/bric_baslangic_seviyesi_ders_notlari.pdf) — TBF, ενότητα 13. |
+| Ρωσικά | ru | ключевые ценности / 5 тузов | [Πηγή](https://bridgeonline.ru/glossarij/) — Τοπικό γλωσσάρι: συνυπάρχουν οι δύο περιγραφές. |
+| Φινλανδικά | fi | ässät | [Πηγή](https://www.tuomomakela.com/bridge/aakkosellinen_sanasto.htm) — Tuomo Mäkelä: απαντήσεις RKCB με άσους· δεν αποκλείονται άλλες τοπικές χρήσεις. |
+| Τσεχικά | cs | klíčové figury / klíčové karty | [Πηγή](https://www.bridgecz.cz/Frabsa/S_2014.pdf) — Σημειώσεις 5 klíčových figur· επίσης Acol_kn2.pdf στον ίδιο φορέα. |
+| Ισλανδικά | is | lykilspil / ásar | [Πηγή](https://bridge.is/media/3uwjcpxb/stig2_net_pdf.pdf) — Εγχειρίδιο ομοσπονδίας: πέμπτος άσος ο ρήγας ατού, ντάμα χωριστά. |
+| Ουγγρικά | hu | kulcslap | [Πηγή](https://bridzs.hu/hu/bridzselet/interjuk/hosszu_kihagyas_utan_egyenest_a_nemzetkozi_porondra_interju_tichy_eszterrel) — Ομοσπονδία: ορίζει 4 άσους και ρήγα ατού. |
+| Ινδονησιακά | id | key card· καταγράφηκε επίσης kartu kunci σε εκπαιδευτικό άρθρο | [Πηγή](https://www.arenapost.id/2023/04/06/kreatif-menggunakan-sistim-dan-konvensi-itu-penting/) — Χρήση στο ανακτημένο κείμενο άρθρου RKCB· το άμεσο άνοιγμα δεν ήταν διαθέσιμο. Απαιτείται επανέλεγχος πριν την τελική μετάφραση. |
+| Κορεατικά | ko | 키카드 | [Πηγή](https://brunch.co.kr/%4071752462fdec4c1/60) — HWP, μάθημα 슬램비딩: 4 άσοι και ρήγας ατού. |
+
+Για **χίντι, αραβικά και ταϊλανδικά** δεν βρέθηκε ακόμη επαρκής τοπική μπριτζιστική τεκμηρίωση ειδικού όρου. Δεν υιοθετούνται αυτόματες μεταφράσεις ή γενικά λεξικά ως επιβεβαιωμένη ορολογία RKCB. Η επιλογή τοπικής απόδοσης παραμένει εκκρεμής.
