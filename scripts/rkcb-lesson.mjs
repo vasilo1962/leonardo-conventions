@@ -13,7 +13,7 @@ const variants = {
 
 const selector = `<fieldset class="rkcb-choice" aria-describedby="rkcb-choice-help">
 <legend>Διάλεξε εκδοχή</legend>
-<p id="rkcb-choice-help">Τα παραδείγματα και οι συνέχειες θα ακολουθούν την επιλογή σου.</p>
+<p id="rkcb-choice-help">Τα παραδείγματα, οι συνέχειες και οι ασκήσεις θα ακολουθούν την επιλογή σου.</p>
 <div class="rkcb-options">
 <label class="rkcb-option"><input type="radio" name="rkcb-variant" value="1430" aria-labelledby="rkcb-1430-label" aria-controls="rkcb-details" aria-describedby="rkcb-1430-hint"><strong id="rkcb-1430-label">1430</strong><span id="rkcb-1430-hint">Πρώτο βήμα: 1 ή 4 άσοι. Δεύτερο βήμα: 0 ή 3.</span></label>
 <label class="rkcb-option"><input type="radio" name="rkcb-variant" value="0314" aria-labelledby="rkcb-0314-label" aria-controls="rkcb-details" aria-describedby="rkcb-0314-hint"><strong id="rkcb-0314-label">0314</strong><span id="rkcb-0314-hint">Πρώτο βήμα: 0 ή 3 άσοι. Δεύτερο βήμα: 1 ή 4.</span></label>

@@ -33,7 +33,7 @@ assert.ok(html.includes('σκορ ενός σλεμ σε μαζέρ στη δε�
 assert.ok(html.includes('id="rkcb-details" hidden'));
 assert.ok(!/type="radio"[^>]*\bchecked\b/.test(html));
 assert.equal(articles.filter(a => a.slug.startsWith('roman-key-card-blackwood')).length, 1);
-assert.equal(articles.find(a => a.slug === slug).exercises, false);
+assert.equal(articles.find(a => a.slug === slug).exerciseSets.length, 2);
 
 // A first-time reader sees the step explanation and both response systems
 // before being asked to choose. Their names appear only after the first table.
@@ -70,7 +70,7 @@ const document = {
   querySelectorAll(selector){return selector === 'input[name="rkcb-variant"]' ? controls : selector === '[data-rkcb-variant]' ? variantNodes : links;},
   getElementById(id){return id === 'rkcb-details' ? details : announcement;}
 };
-runInNewContext(runtime,{document,window:{addEventListener(k,v){windows[k]=v;}}});
+runInNewContext(runtime,{document,URLSearchParams,window:{location:{search:''},addEventListener(k,v){windows[k]=v;}}});
 assert.ok(details.hidden && variantNodes.every(node=>node.hidden));
 assert.ok(links.every(link=>link.attrs['aria-disabled']==='true'));
 for (const version of ['0314','1430','0314']) {

@@ -33,5 +33,9 @@ for (const link of laterLinks) link.addEventListener('click', event => {
   }
 });
 // Respect native radio state when the browser restores the page from history.
+const requestedVariant = new URLSearchParams(window.location.search).get('variant');
+if (requestedVariant === '0314' || requestedVariant === '1430') {
+  for (const control of controls) control.checked = control.value === requestedVariant;
+}
 applySelection(controls.find(control => control.checked)?.value);
 window.addEventListener('pageshow', () => applySelection(controls.find(control => control.checked)?.value));
