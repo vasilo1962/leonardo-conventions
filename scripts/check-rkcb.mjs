@@ -27,7 +27,7 @@ assert.ok(!html.includes('{{'));
 assert.ok(!html.includes('href="practice/"'));
 assert.ok(!html.includes('roman-key-card-blackwood-0314/'));
 assert.ok(!html.includes('roman-key-card-blackwood-1430/'));
-assert.equal((html.match(/<h3>Πώς ξεχωρίζουμε τις δύο πιθανές ποσότητες;<\/h3>/g) || []).length, 1);
+assert.equal((html.match(/<h3>Πώς ξεχωρίζουμε τους δύο πιθανούς αριθμούς;<\/h3>/g) || []).length, 1);
 assert.ok(html.includes('π = 3,14'));
 assert.ok(html.includes('σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς'));
 assert.ok(html.includes('id="rkcb-details" hidden'));
@@ -35,22 +35,32 @@ assert.ok(!/type="radio"[^>]*\bchecked\b/.test(html));
 assert.equal(articles.filter(a => a.slug.startsWith('roman-key-card-blackwood')).length, 1);
 assert.equal(articles.find(a => a.slug === slug).exercises, false);
 
-// Verify generated response tables, including the first two swapped meanings.
-const tables = [...html.matchAll(/<div data-rkcb-variant="(0314|1430)" hidden><div class="table-wrap"[^>]*>([\s\S]*?)<\/table>/g)];
-assert.equal(tables.length, 2);
-for (const [,version,table] of tables) {
-  const rows = [...table.matchAll(/<tr class="spoken-table-row" tabindex="0" aria-label="([^"]+)"/g)].map(m => m[1]);
-  assert.equal(rows.length, 4);
-  const first = version === '0314' ? ['0 ή 3', '1 ή 4'] : ['1 ή 4', '0 ή 3'];
-  assert.ok(rows[0].includes('πέντε σπαθιά') && rows[0].includes(first[0]));
-  assert.ok(rows[1].includes('πέντε καρά') && rows[1].includes(first[1]));
-  assert.ok(rows[2].includes('χωρίς τη ντάμα ατού'));
-  assert.ok(rows[3].includes('με τη ντάμα ατού'));
+// A first-time reader sees the step explanation and both response systems
+// before being asked to choose. Their names appear only after the first table.
+const choicePosition = html.indexOf('<fieldset class="rkcb-choice"');
+const preselection = html.slice(0,choicePosition);
+assert.ok(choicePosition>0);
+assert.ok(!/0314|1430/.test(source.slice(0,source.indexOf('| Βήμα και απάντηση'))));
+assert.ok(source.indexOf('Αυτός ο τρόπος απαντήσεων λέγεται **1430**')>source.indexOf('| **4ο βήμα: 5♠**'));
+assert.ok(!/κλειδ/.test(source+html));
+assert.ok(source.includes('ρήγας ατού λογαριάζεται σαν πέμπτος άσος'));
+const tables = [...preselection.matchAll(/<table>([\s\S]*?)<\/table>/g)];
+assert.equal(tables.length,2);
+for (const [index,[,table]] of tables.entries()) {
+  const rows = [...table.matchAll(/<tr class="spoken-table-row" tabindex="0" aria-label="([^"]+)"/g)].map(m=>m[1]);
+  assert.equal(rows.length,index===0?4:2);
+  const first=index===0?['1 ή 4','0 ή 3']:['0 ή 3','1 ή 4'];
+  assert.ok(rows[0].includes('πέντε σπαθιά')&&rows[0].includes(first[0])&&rows[0].includes('άσους'));
+  assert.ok(rows[1].includes('πέντε καρά')&&rows[1].includes(first[1])&&rows[1].includes('άσους'));
+  if(index===0){assert.ok(rows[2].includes('χωρίς τη ντάμα ατού'));assert.ok(rows[3].includes('με τη ντάμα ατού'));}
 }
+assert.ok(preselection.includes('Υπάρχει και άλλος τρόπος απαντήσεων'));
+assert.ok(preselection.includes('π = 3,14'));
+assert.ok(preselection.includes('σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς'));
 
 // Execute the real browser module using nodes represented by the generated HTML.
 const element = () => ({ hidden:true, dataset:{}, attrs:{}, events:{}, setAttribute(k,v){this.attrs[k]=v;}, removeAttribute(k){delete this.attrs[k];}, addEventListener(k,v){this.events[k]=v;} });
-const controls = ['0314','1430'].map(value => ({...element(),value,checked:false}));
+const controls = ['1430','0314'].map(value => ({...element(),value,checked:false}));
 const variantNodes = [...html.matchAll(/data-rkcb-variant="(0314|1430)"/g)].map(m => ({...element(),dataset:{rkcbVariant:m[1]}}));
 const details = element();
 const announcement = {textContent:''};
@@ -74,4 +84,4 @@ for (const version of ['0314','1430','0314']) {
 }
 windows.pageshow();
 assert.equal(details.dataset.rkcbSelected,'0314');
-console.log('Verified unified RKCB: 8 single hands, two accurate response systems, common content once, no initial selection, switching and history restoration, accessible active variants.');
+console.log('Verified later-selection RKCB: visible steps and 1430 before naming, alternative 0314 before selection, Greek aces terminology; 8 single hands, two accurate response systems, common content once, no initial selection, switching and history restoration, accessible active variants.');

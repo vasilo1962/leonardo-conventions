@@ -13,25 +13,18 @@ const variants = {
 
 const selector = `<fieldset class="rkcb-choice" aria-describedby="rkcb-choice-help">
 <legend>Διάλεξε εκδοχή</legend>
-<p id="rkcb-choice-help">Ο πίνακας απαντήσεων και τα παραδείγματα θα ακολουθούν την επιλογή σου.</p>
+<p id="rkcb-choice-help">Τα παραδείγματα και οι συνέχειες θα ακολουθούν την επιλογή σου.</p>
 <div class="rkcb-options">
-<label class="rkcb-option"><input type="radio" name="rkcb-variant" value="0314" aria-labelledby="rkcb-0314-label" aria-controls="rkcb-details" aria-describedby="rkcb-0314-hint"><strong id="rkcb-0314-label">0314</strong><span id="rkcb-0314-hint">Θυμόμαστε το π = 3,14, με ένα μηδενικό μπροστά: 0–3 / 1–4.</span></label>
-<label class="rkcb-option"><input type="radio" name="rkcb-variant" value="1430" aria-labelledby="rkcb-1430-label" aria-controls="rkcb-details" aria-describedby="rkcb-1430-hint"><strong id="rkcb-1430-label">1430</strong><span id="rkcb-1430-hint">Θυμόμαστε το σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς.</span></label>
+<label class="rkcb-option"><input type="radio" name="rkcb-variant" value="1430" aria-labelledby="rkcb-1430-label" aria-controls="rkcb-details" aria-describedby="rkcb-1430-hint"><strong id="rkcb-1430-label">1430</strong><span id="rkcb-1430-hint">Πρώτο βήμα: 1 ή 4 άσοι. Δεύτερο βήμα: 0 ή 3.</span></label>
+<label class="rkcb-option"><input type="radio" name="rkcb-variant" value="0314" aria-labelledby="rkcb-0314-label" aria-controls="rkcb-details" aria-describedby="rkcb-0314-hint"><strong id="rkcb-0314-label">0314</strong><span id="rkcb-0314-hint">Πρώτο βήμα: 0 ή 3 άσοι. Δεύτερο βήμα: 1 ή 4.</span></label>
 </div></fieldset>
 <p id="rkcb-selection-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p><!--rkcb-choice-end-->`;
 
-function responseTable(version, parse) {
-  const first = version === '0314' ? ['0 ή 3', '1 ή 4'] : ['1 ή 4', '0 ή 3'];
-  const markdown = `| Απάντηση στα 4ΝΤ | Σημασία |\n| --- | --- |\n| **5♣** | ${first[0]} φύλλα κλειδιά |\n| **5♦** | ${first[1]} φύλλα κλειδιά |\n| **5♥** | 2 ή 5 φύλλα κλειδιά, χωρίς τη ντάμα ατού |\n| **5♠** | 2 ή 5 φύλλα κλειδιά, με τη ντάμα ατού |\n`;
-  return '<div class="table-wrap" role="region" aria-label="Πίνακας αγορών">' + parse(markdown).replace('<table>', `<table><caption>Απαντήσεις RKCB ${version}</caption>`) .replace(/<th>/g, '<th scope="col">') + '</div>';
-}
-
 // Duplicate only variant-dependent prose runs, so each accessible run is read
 // consistently. Shared explanations and the eight hands remain single nodes.
-export function renderRkcbLesson(html, parse) {
+export function renderRkcbLesson(html) {
   html = html.replace(/<p>([\s\S]*?)<\/p>/g, (original, body) => {
     if (body === '{{RKCB_SELECTOR}}') return selector;
-    if (body === '{{RKCB_RESPONSE_TABLE}}') return Object.keys(variants).map(version => `<div data-rkcb-variant="${version}" hidden>${responseTable(version, parse)}</div>`).join('');
     if (!/\{\{\w+\}\}/.test(body)) return original;
     return Object.entries(variants).map(([version, values]) => {
       const resolved = body.replace(/\{\{(\w+)\}\}/g, (_, key) => {

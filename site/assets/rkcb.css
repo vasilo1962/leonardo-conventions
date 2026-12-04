@@ -8,6 +8,5 @@
 .rkcb-option>span{grid-column:2;font-size:.9em;line-height:1.55}
 .rkcb-option:has(input:checked){border-color:var(--navy);background:#eaf1f5}
 .rkcb-option:focus-within{outline:3px solid var(--gold);outline-offset:3px}
-#rkcb-details caption{padding:10px 15px;text-align:start;font-weight:650;color:var(--navy)}
 nav a[aria-disabled="true"]{opacity:.55}
 @media(max-width:600px){.rkcb-choice{padding:16px}.rkcb-options{grid-template-columns:minmax(0,1fr)}.rkcb-option{padding:14px}}

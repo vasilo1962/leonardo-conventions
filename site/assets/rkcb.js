@@ -19,7 +19,7 @@ function applySelection(value) {
   }
   if (selected) {
     details.dataset.rkcbSelected = value;
-    announcement.textContent = `Επιλέχθηκε η εκδοχή ${value}. Ο πίνακας και τα παραδείγματα ενημερώθηκαν.`;
+    announcement.textContent = `Επιλέχθηκε η εκδοχή ${value}. Τα παραδείγματα και οι συνέχειες ακολουθούν την επιλογή σου.`;
   }
 }
 
