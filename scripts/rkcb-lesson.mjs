@@ -23,14 +23,23 @@ const selector = `<fieldset class="rkcb-choice" aria-describedby="rkcb-choice-he
 // Duplicate only variant-dependent prose runs, so each accessible run is read
 // consistently. Shared explanations and the eight hands remain single nodes.
 export function renderRkcbLesson(html) {
+  const resolve = (body, values) => body.replace(/\{\{(\w+)\}\}/g, (_, key) => {
+    if (!(key in values)) throw new Error('Unknown RKCB field: ' + key);
+    return values[key];
+  });
+  // Full example auctions change with the selected reply system. Keep each
+  // table's native structure intact; only the active version is accessible.
+  html = html.replace(/<div class="table-wrap"[^>]*><table>[\s\S]*?<\/table><\/div>/g, original => {
+    if (!/\{\{\w+\}\}/.test(original)) return original;
+    return Object.entries(variants).map(([version, values]) =>
+      `<div data-rkcb-variant="${version}" hidden>${resolve(original, values)}</div>`
+    ).join('');
+  });
   html = html.replace(/<p>([\s\S]*?)<\/p>/g, (original, body) => {
     if (body === '{{RKCB_SELECTOR}}') return selector;
     if (!/\{\{\w+\}\}/.test(body)) return original;
     return Object.entries(variants).map(([version, values]) => {
-      const resolved = body.replace(/\{\{(\w+)\}\}/g, (_, key) => {
-        if (!(key in values)) throw new Error('Unknown RKCB field: ' + key);
-        return values[key];
-      });
+      const resolved = resolve(body, values);
       return `<div data-rkcb-variant="${version}" hidden><p>${resolved}</p></div>`;
     }).join('');
   });
