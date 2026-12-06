@@ -113,13 +113,15 @@ function initializeExercises() {
     $('#exercise-announcement').textContent = '';
     announceTimer = setTimeout(() => { $('#exercise-announcement').textContent = text; }, 40);
   };
+  const cardMeasure = document.createElement('canvas').getContext('2d');
   function geometry() {
     const frameStyle = getComputedStyle(table);
     const width = table.clientWidth - parseFloat(frameStyle.paddingLeft) - parseFloat(frameStyle.paddingRight);
     const mobile = window.innerWidth < 768;
     // Same ratios as card-constants.ts, game-area-layout.ts and use-bridge-auction.tsx.
     const cardWidth = mobile ? width * .99 / 13 : width * .70 / 13;
-    const cardHeight = cardWidth * 1.5;
+    const typeUnit = mobile ? window.innerWidth * 2 : window.innerHeight;
+    const cardHeight = Math.max(cardWidth * 1.5, typeUnit * .050 / .52);
     const boxWidth = mobile ? width * .80 : Math.min(320 * 1.10, width * .60);
     const boxHeight = mobile ? boxWidth * .70 : boxWidth / 1.10;
     const optionHeight = boxHeight / 8;
@@ -133,6 +135,14 @@ function initializeExercises() {
     set('--grid-border', window.innerHeight * .002); set('--separator', window.innerHeight * .001);
     bidding.style.width = boxWidth + 'px';
     $('.exercise-bidding-area').style.minHeight = boxHeight + 'px';
+    // Keep all 13 cards visible when large viewport-based glyphs meet narrow cards.
+    // Only the glyph width is condensed; the agreed font size stays unchanged.
+    if (cardMeasure) for (const glyph of table.querySelectorAll('.exercise-card .rank,.exercise-card .suit')) {
+      const style = getComputedStyle(glyph);
+      cardMeasure.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+      const textWidth = cardMeasure.measureText(glyph.textContent).width;
+      glyph.style.transform = `scaleX(${Math.min(1, cardWidth * .94 / Math.max(1, textWidth))})`;
+    }
   }
   function drawHand(question) {
     const list = $('#exercise-hand');
@@ -360,6 +370,7 @@ function initializeExercises() {
   bidding.addEventListener('pointercancel', () => { touchPointer = null; touchCall = null; preview.hidden = true; });
   new ResizeObserver(geometry).observe(table);
   window.addEventListener('resize', geometry);
+  document.fonts?.ready.then(geometry);
   render();
 }
 if (typeof document !== 'undefined') initializeExercises();
