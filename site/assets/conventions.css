@@ -29,17 +29,17 @@
 /* Preview typography: laptop height × k; mobile width × 2k. */
 @media screen{
   :root{--convention-screen-size:100vh}
-  body{font-size:calc(var(--convention-screen-size)*.022)}
-  .layout>main .eyebrow{font-size:calc(var(--convention-screen-size)*.018)}
-  .catalog-return,.intro-label{font-size:calc(var(--convention-screen-size)*.020)}
+  body{font-size:calc(var(--convention-screen-size)*.024)}
+  .layout>main .eyebrow{font-size:calc(var(--convention-screen-size)*.020)}
+  .catalog-return,.intro-label{font-size:calc(var(--convention-screen-size)*.022)}
   .layout h1{font-size:calc(var(--convention-screen-size)*.065)}
-  .layout h2{font-size:calc(var(--convention-screen-size)*.032)}
-  .layout h3{font-size:calc(var(--convention-screen-size)*.026)}
+  .layout h2{font-size:calc(var(--convention-screen-size)*.030)}
+  .layout h3{font-size:calc(var(--convention-screen-size)*.024)}
   .layout table{font-size:calc(var(--convention-screen-size)*.020)}
   .layout .hand{font-size:calc(var(--convention-screen-size)*.032)}
   .convention-notes{font-size:calc(var(--convention-screen-size)*.018)}
-  .layout>nav{font-size:calc(var(--convention-screen-size)*.018)}
-  .layout>nav .nav-title{font-size:calc(var(--convention-screen-size)*.020)}
+  .layout>nav{font-size:calc(var(--convention-screen-size)*.020)}
+  .layout>nav .nav-title{font-size:calc(var(--convention-screen-size)*.022)}
   .play-online,.play-button{font-size:calc(var(--convention-screen-size)*.022)}
   footer{font-size:calc(var(--convention-screen-size)*.018)}
 }

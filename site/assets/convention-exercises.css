@@ -79,7 +79,7 @@
 
 /* Match the approved lesson typography, including answer feedback. */
 @media screen{
-  .exercise-main{--exercise-copy-size:calc(var(--convention-screen-size)*.022)}
+  .exercise-main{--exercise-copy-size:calc(var(--convention-screen-size)*.024)}
   .exercise-heading h1{font-size:calc(var(--convention-screen-size)*.065)}
   .exercise-heading .eyebrow{font-size:calc(var(--convention-screen-size)*.018)}
   .lesson-return,.exercise-modes button{font-size:calc(var(--convention-screen-size)*.020)}
@@ -94,6 +94,6 @@
   .exercise-page .feedback-row #feedback-title{font-size:calc(var(--convention-screen-size)*.026)}
   .exercise-page .feedback-row button,.exercise-feedback button,.exercise-summary button{font-size:calc(var(--convention-screen-size)*.020)}
   .exercise-summary h2{font-size:calc(var(--convention-screen-size)*.030)}
-  .exercise-summary p,.exercise-summary a{font-size:calc(var(--convention-screen-size)*.022)}
+  .exercise-summary p,.exercise-summary a{font-size:calc(var(--convention-screen-size)*.024)}
   .exercise-previous{font-size:calc(var(--convention-screen-size)*.028)}
 }

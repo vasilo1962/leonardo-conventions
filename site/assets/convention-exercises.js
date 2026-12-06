@@ -123,13 +123,14 @@ function initializeExercises() {
     const typeUnit = mobile ? window.innerWidth * 2 : window.innerHeight;
     const cardHeight = Math.max(cardWidth * 1.5, typeUnit * .050 / .52);
     const boxWidth = mobile ? width * .80 : Math.min(320 * 1.10, width * .60);
-    const boxHeight = typeUnit * .040 / .80 * 8;
+    const boxHeight = mobile ? boxWidth * .70 : boxWidth / 1.10;
     const optionHeight = boxHeight / 8;
+    const optionWidth = boxWidth / 5;
     const set = (key, value) => table.style.setProperty(key, value + 'px');
     set('--card-w', cardWidth); set('--card-h', cardHeight);
     set('--bid-h', optionHeight);
-    set('--bid-font', typeUnit * .040);
-    set('--nt-font', typeUnit * .030);
+    set('--bid-font', mobile ? Math.min(optionHeight * .80, optionWidth * .60) : optionHeight * .80);
+    set('--nt-font', mobile ? Math.min(optionHeight * .60, optionWidth * .45) : optionHeight * .60);
     set('--bid-radius', Math.min(optionHeight * .24, window.innerHeight * .01));
     set('--grid-border', window.innerHeight * .002); set('--separator', window.innerHeight * .001);
     bidding.style.width = boxWidth + 'px';
