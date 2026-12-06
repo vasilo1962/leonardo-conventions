@@ -27,7 +27,7 @@ assert.ok(!html.includes('{{'));
 assert.ok(!html.includes('href="practice/"'));
 assert.ok(!html.includes('roman-key-card-blackwood-0314/'));
 assert.ok(!html.includes('roman-key-card-blackwood-1430/'));
-assert.equal((html.match(/<h3>Πώς ξεχωρίζουμε τους δύο πιθανούς αριθμούς;<\/h3>/g) || []).length, 1);
+assert.equal((html.match(/<h3>Πόσους άσους έχει τελικά ο σύντροφος;<\/h3>/g) || []).length, 1);
 assert.ok(html.includes('π = 3,14'));
 assert.ok(html.includes('σκορ ενός σλεμ σε μαζέρ στη δεύτερη μανς'));
 assert.ok(html.includes('id="rkcb-details" hidden'));
