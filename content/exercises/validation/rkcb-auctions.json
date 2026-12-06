@@ -83,18 +83,18 @@
     },
     "rkcb-continuation-1": {
       "north": {
-        "S": "KT853",
-        "H": "AK3",
-        "D": "AQ",
-        "C": "A85"
+        "S": "KT854",
+        "H": "A93",
+        "D": "AK8",
+        "C": "A8"
       }
     },
     "rkcb-continuation-2": {
       "north": {
         "S": "AKT85",
-        "H": "K3",
-        "D": "A84",
-        "C": "AK8"
+        "H": "K93",
+        "D": "AK8",
+        "C": "A8"
       }
     },
     "rkcb-continuation-3": {
@@ -159,6 +159,22 @@
         "H": "QT84",
         "D": "J84",
         "C": "AKJ"
+      }
+    },
+    "rkcb-stop-1": {
+      "north": {
+        "S": "AJ986",
+        "H": "KQ2",
+        "D": "Q",
+        "C": "K974"
+      }
+    },
+    "rkcb-stop-2": {
+      "north": {
+        "S": "AT986",
+        "H": "A94",
+        "D": "Q",
+        "C": "QJ74"
       }
     }
   }

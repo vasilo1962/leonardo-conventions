@@ -8,10 +8,10 @@ const source = await readFile(`content/el/${slug}.md`, 'utf8');
 const html = await readFile(`site/el/${slug}/index.html`, 'utf8');
 const runtime = await readFile('site/assets/rkcb.js', 'utf8');
 const hands = [...source.matchAll(/♠ ([AKQJT2-9]+)  \n♥ ([AKQJT2-9]+)  \n♦ ([AKQJT2-9]+)  \n♣ ([AKQJT2-9]+)/g)];
-assert.equal(hands.length, 8);
+assert.equal(hands.length, 10);
 const expectedKeys = [1, 0, 2, 2, 1, 1, 1, 3];
 const expectedQueens = [false, true, false, true, false, true, true, true];
-for (const [index, match] of hands.entries()) {
+for (const [index, match] of hands.slice(0,8).entries()) {
   const suits = match.slice(1);
   assert.equal(suits.join('').length, 13);
   for (const suit of suits) assert.equal(new Set(suit).size, suit.length);
@@ -19,8 +19,8 @@ for (const [index, match] of hands.entries()) {
   assert.equal(suits.filter(suit => suit.includes('A')).length + Number(suits[trump].includes('K')), expectedKeys[index]);
   assert.equal(suits[trump].includes('Q'), expectedQueens[index]);
 }
-assert.equal((html.match(/class="hand"/g) || []).length, 8);
-assert.equal((html.match(/class="example-row"/g) || []).length, 8);
+assert.equal((html.match(/class="hand"/g) || []).length, 10);
+assert.equal((html.match(/class="example-row"/g) || []).length, 10);
 assert.equal((source.match(/^## /gm) || []).length, 6);
 assert.equal((html.match(/<h1 /g) || []).length, 1);
 assert.ok(!html.includes('{{'));
@@ -43,7 +43,7 @@ assert.ok(choicePosition>0);
 assert.ok(!/0314|1430/.test(source.slice(0,source.indexOf('| Βήμα και απάντηση'))));
 assert.ok(source.indexOf('Αυτός ο τρόπος απαντήσεων λέγεται **1430**')>source.indexOf('| **4ο βήμα: 5♠**'));
 assert.ok(!/κλειδ/.test(source+html));
-assert.ok(source.includes('ρήγας ατού λογαριάζεται σαν πέμπτος άσος'));
+assert.ok(source.includes('ρήγας ατού λογαριάζεται σαν πέμπτος «άσος»'));
 const tables = [...preselection.matchAll(/<table>([\s\S]*?)<\/table>/g)];
 assert.equal(tables.length,2);
 for (const [index,[,table]] of tables.entries()) {
@@ -84,4 +84,4 @@ for (const version of ['0314','1430','0314']) {
 }
 windows.pageshow();
 assert.equal(details.dataset.rkcbSelected,'0314');
-console.log('Verified later-selection RKCB: visible steps and 1430 before naming, alternative 0314 before selection, Greek aces terminology; 8 single hands, two accurate response systems, common content once, no initial selection, switching and history restoration, accessible active variants.');
+console.log('Verified later-selection RKCB: visible steps and 1430 before naming, alternative 0314 before selection, Greek aces terminology; 10 hands across 9 examples, two accurate response systems, common content once, no initial selection, switching and history restoration, accessible active variants.');

@@ -19,9 +19,9 @@ const witnesses=JSON.parse(await readFile('content/exercises/validation/rkcb-auc
 const points=h=>handCards(h).reduce((sum,c)=>sum+({A:4,K:3,Q:2,J:1}[c.rank]||0),0);
 for(const v of ['1430','0314']){
  const data=JSON.parse(await readFile(`content/exercises/roman-key-card-blackwood-${v}.el.json`,'utf8'));sets.push(data);
- assert.equal(data.questions.length,20);assert.equal(new Set(data.questions.map(q=>q.id)).size,20);
- assert.equal(new Set(data.questions.map(q=>JSON.stringify(q.hand))).size,20);
- for(const role of ['overcall','response'])assert.equal(data.questions.filter(q=>q.role===role).length,10);
+ assert.equal(data.questions.length,22);assert.equal(new Set(data.questions.map(q=>q.id)).size,22);
+ assert.equal(new Set(data.questions.map(q=>JSON.stringify(q.hand))).size,22);
+ for(const role of ['overcall','response'])assert.equal(data.questions.filter(q=>q.role===role).length,role==='overcall'?10:12);
  for(const q of data.questions){
   const cards=handCards(q.hand);assert.equal(cards.length,13,q.id);assert.equal(new Set(cards.map(c=>c.suit+c.rank)).size,13,q.id);
   assert.ok(!otherHands.has('SHDC'.split('').map(s=>q.hand[s]).join('/')),q.id+': original hand');
@@ -56,14 +56,19 @@ for(const v of ['1430','0314']){
     if(names[1]==='2NT'){
       assert.ok(points(responder)>=13,q.id+': game-forcing Jacoby values');
       if(names.length>2){
-        assert.deepEqual(names.slice(2),['3'+inferredTrump,'4C']);
-        assert.ok(points(opener)>=18&&Object.values(opener).every(s=>s.length>=2));
+        if(q.stage==='after-stop'){
+          assert.deepEqual(names.slice(2),['3D','4C']);assert.ok(opener.D.length<=1);
+        }else{
+          assert.deepEqual(names.slice(2),['3'+inferredTrump,'4C']);
+          assert.ok(points(opener)>=18&&Object.values(opener).every(s=>s.length>=2));
+        }
         assert.ok(/[AK]/.test(responder.C));
       }
     }else if(names[1]==='4C'){
       assert.ok(responder.C.length<=1&&points(responder)>=13,q.id+': responder Splinter');
-    }else if(names[1]==='2'+inferredTrump){assert.ok(points(responder)>=6&&points(responder)<=9);}
-    else {assert.equal(names[1],'3'+inferredTrump);assert.ok(points(responder)>=10&&points(responder)<=12);}
+    }else if(names[1]==='3C'){assert.ok(points(responder)>=7&&points(responder)<=9);}
+    else {assert.equal(names[1],'3D');assert.ok(points(responder)>=10&&points(responder)<=12);}
+    assert.notEqual(names[1],'3'+inferredTrump,'No natural jump raise conflicting with Bergen');
   }
   assert.equal(q.trump,inferredTrump,q.id+': trump inferred from bidding');
   assert.ok(!/φιτ|πίκες|κούπες/.test(q.situation),q.id+': neutral prompt');
@@ -74,7 +79,11 @@ for(const v of ['1430','0314']){
   if(q.stage==='initial')assert.equal(q.answer,initial(v,q.keys,q.queen),q.id);
   else if(q.stage==='queen-ask'){assert.equal(bids[1],initial(v,1,false));assert.equal(q.keys,4);assert.equal(q.answer,enquiry(bids[1],q.trump),q.id);}
   else if(q.stage==='signoff'){assert.equal(q.keys,2);assert.equal(bids[1],initial(v,1,false));assert.equal(q.answer,'5'+q.trump);}
-  else{
+  else if(q.stage==='after-stop'){
+   assert.deepEqual(bids,['4NT',initial(v,q.keys,q.queen),'5S']);
+   assert.equal(q.answer,q.keys===4&&q.queen?'6S':'PASS');
+   assert.ok(q.explanation.includes('όχι ερώτηση ντάμας'));
+  }else{
    assert.ok(!north[q.trump].includes('Q'),q.id+': questioner does not own queen');
    assert.ok(keyCount(north,q.trump)+q.keys>=4,q.id+': sensible queen enquiry');
    assert.equal(bids[1],initial(v,q.keys,q.queen));assert.equal(bids[2],enquiry(bids[1],q.trump));
@@ -103,4 +112,4 @@ for(const requested of ['','1430','0314','invalid']){
  const valid=['1430','0314'].includes(requested);assert.equal(details.hidden,!valid);assert.equal(controls.filter(c=>c.checked).length,Number(valid));
  if(valid){assert.equal(details.dataset.rkcbSelected,requested);assert.equal(variants.find(e=>!e.hidden).dataset.rkcbVariant,requested);}
 }
-console.log('Verified RKCB exercises: 20 original hands per version, exact key/queen counts, independent reply/queen-ask/side-king/signoff rules, legal auctions, identical hands across variants, rendered data, same-version lesson return and valid/invalid initial selection.');
+console.log('Verified RKCB exercises: 22 original hands per version, Bergen-compatible prior bids, four-keycard continuation versus one-keycard pass, exact key/queen counts, independent reply/queen-ask/side-king/signoff rules, legal auctions, identical hands across variants, rendered data, same-version lesson return and valid/invalid initial selection.');
