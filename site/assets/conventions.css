@@ -25,3 +25,24 @@
 
 /* Anchor the complete paragraph’s clipped speech copy without changing its layout. */
 .spoken-paragraph{position:relative}
+
+/* Preview typography: laptop height × k; mobile width × 2k. */
+@media screen{
+  :root{--convention-screen-size:100vh}
+  body{font-size:calc(var(--convention-screen-size)*.022)}
+  .layout>main .eyebrow{font-size:calc(var(--convention-screen-size)*.018)}
+  .catalog-return,.intro-label{font-size:calc(var(--convention-screen-size)*.020)}
+  .layout h1{font-size:calc(var(--convention-screen-size)*.065)}
+  .layout h2{font-size:calc(var(--convention-screen-size)*.032)}
+  .layout h3{font-size:calc(var(--convention-screen-size)*.026)}
+  .layout table{font-size:calc(var(--convention-screen-size)*.020)}
+  .layout .hand{font-size:calc(var(--convention-screen-size)*.032)}
+  .convention-notes{font-size:calc(var(--convention-screen-size)*.018)}
+  .layout>nav{font-size:calc(var(--convention-screen-size)*.018)}
+  .layout>nav .nav-title{font-size:calc(var(--convention-screen-size)*.020)}
+  .play-online,.play-button{font-size:calc(var(--convention-screen-size)*.022)}
+  footer{font-size:calc(var(--convention-screen-size)*.018)}
+}
+@media screen and (max-width:767px){
+  :root{--convention-screen-size:200vw}
+}
