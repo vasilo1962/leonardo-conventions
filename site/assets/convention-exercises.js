@@ -1,6 +1,7 @@
 // Faithful web adaptation of the existing table card and bidding-box presentation.
 // The exercise data and feedback are local to this static conventions preview.
 import { exerciseProgress, createAnswerSounds } from './convention-feedback.js';
+import { rkcbAuctionNotes } from './rkcb-auction-notes.js';
 const DENOMINATIONS = ['C', 'D', 'H', 'S', 'NT'];
 const SYMBOLS = { S: '♠', H: '♥', D: '♦', C: '♣', NT: 'NT' };
 const COLORS = { S: '#111111', H: '#c62828', D: '#ff8139', C: '#4f5b62', NT: '#0a3c6a' };
@@ -157,6 +158,8 @@ function initializeExercises() {
     }
   }
   function drawAuction(question) {
+    const notes = ui.auctionNotes === 'rkcb' ? rkcbAuctionNotes(question.auction) : [];
+    const marked = new Set(notes.map(note => question.auction[note.index]));
     const auction = node('table', { 'aria-label': t('auction', 'Η αγορά μέχρι τώρα') });
     const head = node('thead'); const headings = node('tr');
     for (const seat of SEATS) {
@@ -174,12 +177,28 @@ function initializeExercises() {
         else if (call && contractRank(call) >= 0) td.style.color = COLORS[call.slice(1)];
         else if (call === 'X') td.style.color = '#c62828';
         else if (call === '?') td.className = 'auction-current';
+        if (marked.has(entry)) td.append(node('sup', {class:'auction-note-marker', 'aria-hidden':'true'}, '*'));
         row.append(td);
       }
       body.append(row);
     }
     auction.append(body);
-    $('#exercise-auction').replaceChildren(auction);
+    const elements = [auction];
+    if (notes.length) {
+      const explanation = node('aside', {class:'convention-notes auction-notes', 'aria-label':'Επεξηγήσεις συμβατικών αγορών'});
+      const list = node('ul', {});
+      for (const note of notes) {
+        const item = node('li', {});
+        item.append(node('span', {'aria-hidden':'true'}, '* ' + callLabel(note.call) + ': '));
+        item.append(node('span', {class:'auction-note-speech sr-only'}, callSpeech(note.call) + ': '));
+        item.append(node('a', {href:note.href}, note.title));
+        item.append(document.createTextNode(' — ' + note.text));
+        list.append(item);
+      }
+      explanation.append(list);
+      elements.push(explanation);
+    }
+    $('#exercise-auction').replaceChildren(...elements);
   }
   function select(call) {
     const session = sessions[mode]; const question = current();

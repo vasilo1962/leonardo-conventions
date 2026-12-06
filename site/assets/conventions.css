@@ -46,3 +46,10 @@
 @media screen and (max-width:767px){
   :root{--convention-screen-size:200vw}
 }
+
+/* Conventional calls are explained directly below their complete auction. */
+.auction-notes{margin:.4em 0 1.3em;font-size:.75em}
+.auction-notes ul{list-style:none;padding:0;margin:0}
+.auction-notes li{margin:.35em 0}
+.table-wrap:has(+.auction-notes){margin-bottom:.4em}
+.auction-note-marker{font-size:.75em;margin-inline-start:.04em}

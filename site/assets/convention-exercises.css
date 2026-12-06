@@ -97,3 +97,5 @@
   .exercise-summary p,.exercise-summary a{font-size:calc(var(--convention-screen-size)*.024)}
   .exercise-previous{font-size:calc(var(--convention-screen-size)*.028)}
 }
+
+.exercise-auction .auction-notes{padding:.25em .6em .5em;margin:0;text-align:start}

@@ -46,7 +46,7 @@ for(const [i,s] of sections.slice(0,8).entries()){
   if(i>=4){assert.ok(!north[trump].includes('Q'));assert.ok(keys(north,trump)+keys(south,trump)>=4);}
   const expected=[config.one,config.zero,'5H','5S','5S','6S',config.sideKing,config.heartReply][i];
   assert.equal(bids.at(-1),expected);
-  if([3,7].includes(i)){assert.equal(bids[1],'2NT');assert.ok(!bids.slice(0,ace).some(b=>b==='2'+trump||b==='3'+trump||b==='4'+trump));assert.ok(s.includes('Jacoby')&&s.includes('φιτ'));}
+  if([3,7].includes(i)){assert.equal(bids[1],'2NT');assert.ok(!bids.slice(0,ace).some(b=>b==='2'+trump||b==='3'+trump||b==='4'+trump));assert.ok(s.includes('φιτ')); /* Jacoby is now explained in the linked auction note. */}
   if(i<2)assert.equal(bids[1],'3C');
   if([2,4,5].includes(i))assert.equal(bids[1],'3D');
   assert.notEqual(bids[1],'3'+trump);

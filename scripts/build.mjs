@@ -1,4 +1,5 @@
 import {renderRkcbLesson} from './rkcb-lesson.mjs';
+import {annotateRkcbAuctions} from './rkcb-auction-notes.mjs';
 import {accessibleProseParagraphs} from './prose-speech.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createRequire } from 'node:module';
@@ -63,6 +64,7 @@ function renderArticle(source, article, language) {
     for (const heading of headings) heading.title = isolateRtl(heading.title);
   }
   html = accessibleTables(html, language.code);
+  if (article.slug === 'roman-key-card-blackwood') html = annotateRkcbAuctions(html);
   html = accessibleProseParagraphs(html, language.code);
   return { html, headings };
 }
