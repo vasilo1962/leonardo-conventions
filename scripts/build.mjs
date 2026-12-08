@@ -1,3 +1,4 @@
+import {renderMinorwoodLesson, annotateMinorwoodAuctions} from './minorwood-lesson.mjs';
 import {renderRkcbLesson} from './rkcb-lesson.mjs';
 import {annotateRkcbAuctions} from './rkcb-auction-notes.mjs';
 import {accessibleProseParagraphs} from './prose-speech.mjs';
@@ -54,17 +55,19 @@ function renderArticle(source, article, language) {
     html = html.replace(/(<div class="hand">(?:<div class="hand-row">[\s\S]*?<\/div>){4}<\/div>)\s*(<p>[\s\S]*?<\/p>)/g,
       '<div class="example-row">$1<div class="example-explanation">$2</div></div>');
   }
-  if (['jacoby-2nt', 'drury', 'two-way-drury', 'splinter-responder', 'splinter-opener', 'jacoby-transfer', 'jacoby-transfer-superaccept', 'texas-transfer', 'stayman', 'minor-suit-transfers', 'smolen', 'roman-key-card-blackwood'].includes(article.slug)) {
+  if (['jacoby-2nt', 'drury', 'two-way-drury', 'splinter-responder', 'splinter-opener', 'jacoby-transfer', 'jacoby-transfer-superaccept', 'texas-transfer', 'stayman', 'minor-suit-transfers', 'smolen', 'roman-key-card-blackwood', 'minorwood'].includes(article.slug)) {
     html = html.replace(/(<div class="hand">(?:<div class="hand-row">[\s\S]*?<\/div>){4}<\/div>)\s*((?:<p>[\s\S]*?<\/p>\s*)+)/g,
       '<div class="example-row">$1<div class="example-explanation">$2</div></div>');
   }
   if (article.slug === 'roman-key-card-blackwood') html = renderRkcbLesson(html);
+  if (article.slug === 'minorwood') html = renderMinorwoodLesson(html);
   if (language.dir === 'rtl') {
     html = isolateRtl(html);
     for (const heading of headings) heading.title = isolateRtl(heading.title);
   }
   html = accessibleTables(html, language.code);
   if (article.slug === 'roman-key-card-blackwood') html = annotateRkcbAuctions(html);
+  if (article.slug === 'minorwood') html = annotateMinorwoodAuctions(html);
   html = accessibleProseParagraphs(html, language.code);
   return { html, headings };
 }
@@ -88,7 +91,7 @@ for (const language of languages) {
       : '<aside class="play-online"><p><strong>Ασκήσεις ' + escapeHtml(article.title) + '</strong></p><p>' + escapeHtml(article.exercisesText || 'Δοκίμασε παρεμβολές και απαντήσεις με το δικό σου χέρι και το bidding box.') + '</p><a class="play-button" href="practice/">Δοκίμασε τις ασκήσεις</a></aside>';
     await mkdir('site/' + route, { recursive: true });
     await writeFile('site/' + route + 'index.html', page({ language, title, description: articleDescriptions[article.slug]?.[language.code] || article.description || language.cards[index], route, slug: article.slug,
-      extraHead: article.slug === 'roman-key-card-blackwood' ? stylesheet('rkcb.css') + moduleScript('rkcb.js') : '',
+      extraHead: ['roman-key-card-blackwood', 'minorwood'].includes(article.slug) ? stylesheet('rkcb.css') + moduleScript('rkcb.js') : '',
       body: '<div class="layout"><nav aria-label="' + escapeHtml(language.ui.lesson) + '"><p class="nav-title">' + escapeHtml(language.ui.lesson) + '</p><ol>' + headings.map(({id,title}) => '<li><a href="#' + id + '">' + title + '</a></li>').join('') + '</ol></nav><main id="main"><article><p class="eyebrow">' + escapeHtml(language.ui.learn) + '</p><p class="catalog-return"><a href="../conventions/"><span aria-hidden="true">' + (language.dir === 'rtl' ? '→' : '←') + '</span> ' + escapeHtml(language.ui.allConventions) + '</a></p><h1 dir="' + (article.titles && language.dir === 'rtl' ? 'rtl' : 'ltr') + '">' + escapeHtml(articleTitle) + '</h1><p class="intro-label">' + escapeHtml(language.ui.intro) + '</p>' + html + '</article>' + exercises + play + '</main></div>'
     }));
     pageCount++;

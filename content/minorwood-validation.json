@@ -1,0 +1,156 @@
+{
+  "examples": [
+    {
+      "id": 1,
+      "south": [
+        "KQ4",
+        "KQ8",
+        "K6",
+        "KQ953"
+      ],
+      "north": [
+        "A85",
+        "A72",
+        "A4",
+        "A8762"
+      ],
+      "trump": "C",
+      "hcp": 18,
+      "keys": 1,
+      "queen": true
+    },
+    {
+      "id": 2,
+      "south": [
+        "KQ2",
+        "A97",
+        "KQJ84",
+        "K6"
+      ],
+      "north": [
+        "A83",
+        "K6",
+        "A9753",
+        "AQ9"
+      ],
+      "trump": "D",
+      "hcp": 18,
+      "keys": 2,
+      "queen": true
+    },
+    {
+      "id": 3,
+      "south": [
+        "AQ4",
+        "KQ8",
+        "K6",
+        "KJ953"
+      ],
+      "north": [
+        "K82",
+        "A72",
+        "A4",
+        "AQ842"
+      ],
+      "trump": "C",
+      "hcp": 18,
+      "keys": 2,
+      "queen": false
+    },
+    {
+      "id": 4,
+      "south": [
+        "AQ4",
+        "AQ8",
+        "KJ953",
+        "K6"
+      ],
+      "north": [
+        "K82",
+        "K72",
+        "AQ842",
+        "A9"
+      ],
+      "trump": "D",
+      "hcp": 19,
+      "keys": 3,
+      "queen": false
+    },
+    {
+      "id": 5,
+      "south": [
+        "A83",
+        "A72",
+        "A6",
+        "KJ842"
+      ],
+      "north": [
+        "KQ4",
+        "KJ8",
+        "QJ5",
+        "AQ93"
+      ],
+      "trump": "C",
+      "hcp": 16,
+      "keys": 4,
+      "queen": false
+    },
+    {
+      "id": 6,
+      "south": [
+        "AK2",
+        "A97",
+        "KJ864",
+        "K6"
+      ],
+      "north": [
+        "Q83",
+        "KQ2",
+        "A9753",
+        "AQ"
+      ],
+      "trump": "D",
+      "hcp": 18,
+      "keys": 3,
+      "queen": false
+    },
+    {
+      "id": 7,
+      "south": [
+        "KQJ",
+        "KQ8",
+        "K6",
+        "KQ953"
+      ],
+      "north": [
+        "A84",
+        "A72",
+        "A4",
+        "A8762"
+      ],
+      "trump": "C",
+      "hcp": 19,
+      "keys": 1,
+      "queen": true
+    },
+    {
+      "id": 8,
+      "south": [
+        "K82",
+        "A7",
+        "QJ864",
+        "K93"
+      ],
+      "north": [
+        "QJ6",
+        "KQJ",
+        "K753",
+        "AQJ"
+      ],
+      "trump": "D",
+      "hcp": 13,
+      "keys": 1,
+      "queen": true
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 // A lesson is linked only in languages whose translation is ready.
 export const articles = [
+  {slug: 'minorwood', title: 'Minorwood', hands: 8, languages: ['el'], exercises: false, description: 'Minorwood: ερώτηση άσων με 4 στο μινέρ, απαντήσεις 1430 ή 0314 και ερώτηση ντάμας.'},
   {"slug": "roman-key-card-blackwood", "title": "Roman Key Card Blackwood", "hands": 10, "languages": ["el"], "exerciseSets": [
     {"variant":"1430","title":"RKCB 1430","text":"22 ασκήσεις: απαντήσεις στα 4ΝΤ, ερώτηση ντάμας και συνέχεια μετά από σταμάτημα στα 5.","href":"../roman-key-card-blackwood-1430-practice/"},
     {"variant":"0314","title":"RKCB 0314","text":"22 ασκήσεις: απαντήσεις στα 4ΝΤ, ερώτηση ντάμας και συνέχεια μετά από σταμάτημα στα 5.","href":"../roman-key-card-blackwood-0314-practice/"}

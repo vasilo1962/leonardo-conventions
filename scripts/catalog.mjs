@@ -2,6 +2,7 @@ import { availableIn } from './articles.mjs';
 
 // Topic membership is shared across languages; titles and labels are localized.
 export const articleTopics = {
+  'minorwood': ['minor-fit', 'slam'],
   'roman-key-card-blackwood': ['major-fit', 'slam'],
   'smolen': ['opening-responses', 'responses-1nt', 'major-fit'],
   'minor-suit-transfers': ['opening-responses', 'responses-1nt', 'minor-fit', 'slam'],
