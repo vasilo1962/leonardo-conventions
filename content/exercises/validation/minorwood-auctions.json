@@ -1,0 +1,164 @@
+{
+  "hands": {
+    "minorwood-initial-1": {
+      "north": {
+        "S": "AJ54",
+        "H": "J975",
+        "D": "A5",
+        "C": "A86"
+      }
+    },
+    "minorwood-initial-2": {
+      "north": {
+        "S": "A32",
+        "H": "AQJ74",
+        "D": "KT3",
+        "C": "63"
+      }
+    },
+    "minorwood-initial-3": {
+      "north": {
+        "S": "QT92",
+        "H": "AT2",
+        "D": "A85",
+        "C": "A95"
+      }
+    },
+    "minorwood-initial-4": {
+      "north": {
+        "S": "AT7",
+        "H": "QT3",
+        "D": "A765",
+        "C": "A64"
+      }
+    },
+    "minorwood-initial-5": {
+      "north": {
+        "S": "Q83",
+        "H": "QJT6",
+        "D": "KQ9",
+        "C": "A95"
+      }
+    },
+    "minorwood-initial-6": {
+      "north": {
+        "S": "A743",
+        "H": "KJ",
+        "D": "K987",
+        "C": "K54"
+      }
+    },
+    "minorwood-initial-7": {
+      "north": {
+        "S": "QT8",
+        "H": "KQ53",
+        "D": "A43",
+        "C": "K76"
+      }
+    },
+    "minorwood-initial-8": {
+      "north": {
+        "S": "AK4",
+        "H": "Q83",
+        "D": "KT93",
+        "C": "QT6"
+      }
+    },
+    "minorwood-initial-9": {
+      "north": {
+        "S": "K64",
+        "H": "AK5",
+        "D": "K74",
+        "C": "JT93"
+      }
+    },
+    "minorwood-initial-10": {
+      "north": {
+        "S": "AQJ2",
+        "H": "KJ98",
+        "D": "QJ2",
+        "C": "73"
+      }
+    },
+    "minorwood-continuation-1": {
+      "north": {
+        "S": "KQJ2",
+        "H": "Q73",
+        "D": "KQ9",
+        "C": "AQ7"
+      }
+    },
+    "minorwood-continuation-2": {
+      "north": {
+        "S": "KQ5",
+        "H": "KQ6",
+        "D": "J743",
+        "C": "AK9"
+      }
+    },
+    "minorwood-continuation-3": {
+      "north": {
+        "S": "AQJ7",
+        "H": "KT63",
+        "D": "76",
+        "C": "A72"
+      }
+    },
+    "minorwood-continuation-4": {
+      "north": {
+        "S": "KQ2",
+        "H": "KQT6",
+        "D": "8753",
+        "C": "AT"
+      }
+    },
+    "minorwood-continuation-5": {
+      "north": {
+        "S": "AKJ54",
+        "H": "Q76",
+        "D": "95",
+        "C": "A85"
+      }
+    },
+    "minorwood-continuation-6": {
+      "north": {
+        "S": "K52",
+        "H": "QJ642",
+        "D": "A92",
+        "C": "A8"
+      }
+    },
+    "minorwood-continuation-7": {
+      "north": {
+        "S": "A962",
+        "H": "AQ2",
+        "D": "A82",
+        "C": "832"
+      }
+    },
+    "minorwood-continuation-8": {
+      "north": {
+        "S": "A96",
+        "H": "Q43",
+        "D": "AKJ3",
+        "C": "864"
+      }
+    },
+    "minorwood-continuation-9": {
+      "north": {
+        "S": "Q854",
+        "H": "KQJ",
+        "D": "AK",
+        "C": "K986"
+      }
+    },
+    "minorwood-continuation-10": {
+      "north": {
+        "S": "AQJT4",
+        "H": "QJ4",
+        "D": "AJT",
+        "C": "K4"
+      }
+    }
+  }
+}

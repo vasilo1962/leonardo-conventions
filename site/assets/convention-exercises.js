@@ -158,7 +158,7 @@ function initializeExercises() {
     }
   }
   function drawAuction(question) {
-    const notes = ui.auctionNotes === 'rkcb' ? rkcbAuctionNotes(question.auction) : [];
+    const notes = ui.auctionNotes === 'rkcb' ? rkcbAuctionNotes(question.auction) : question.auctionNotes || [];
     const marked = new Set(notes.map(note => question.auction[note.index]));
     const auction = node('table', { 'aria-label': t('auction', 'Η αγορά μέχρι τώρα') });
     const head = node('thead'); const headings = node('tr');

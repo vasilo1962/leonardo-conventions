@@ -1,0 +1,1533 @@
+{
+  "title": "Minorwood · 0314",
+  "language": "el",
+  "route": "el/minorwood-0314-practice/",
+  "lessonHref": "../minorwood/?variant=0314#rkcb-details",
+  "variant": "0314",
+  "ui": {
+    "overcall": "Απαντώ στην ερώτηση άσων",
+    "response": "Συνεχίζω την αγορά",
+    "overcallQuestion": "Τι απαντάς;",
+    "responseQuestion": "Πώς συνεχίζεις;",
+    "description": "20 ασκήσεις Minorwood 0314: απαντήσεις στην ερώτηση άσων, ερώτηση ντάμας, πλευρικοί ρηγάδες και σταμάτημα στη μανς.",
+    "agreements": "Παίζουμε Minorwood 0314, χωρίς παρεμβολή των αντιπάλων."
+  },
+  "questions": [
+    {
+      "id": "minorwood-initial-1",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "C",
+      "keys": 0,
+      "queen": true,
+      "hcp": 14,
+      "hand": {
+        "S": "KQT",
+        "H": "K83",
+        "D": "QJ",
+        "C": "QJ972"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4D",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Δεν έχουμε κανέναν από τους πέντε άσους. Στην εκδοχή 0314 απαντάμε 4♦, δείχνοντας 0 ή 3 άσους. Η απάντηση δεν δίνει πληροφορία για τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-2",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "D",
+      "keys": 0,
+      "queen": false,
+      "hcp": 14,
+      "hand": {
+        "S": "KQ7",
+        "H": "K85",
+        "D": "J9765",
+        "C": "KQ"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Δεν έχουμε κανέναν από τους πέντε άσους. Στην εκδοχή 0314 απαντάμε 4♥, δείχνοντας 0 ή 3 άσους. Η απάντηση δεν δίνει πληροφορία για τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-3",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "C",
+      "keys": 1,
+      "queen": false,
+      "hcp": 15,
+      "hand": {
+        "S": "K54",
+        "H": "KQ3",
+        "D": "K4",
+        "C": "KJ632"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Μετράμε 1 «άσους»: τον ρήγα σπαθί. Στην εκδοχή 0314 απαντάμε 4♥, δείχνοντας 1 ή 4 άσους. Η απάντηση δεν δίνει πληροφορία για τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-4",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "D",
+      "keys": 1,
+      "queen": true,
+      "hcp": 14,
+      "hand": {
+        "S": "KQ8",
+        "H": "A54",
+        "D": "QT832",
+        "C": "KT"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4S",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Μετράμε 1 «άσους»: τον άσο κούπα. Στην εκδοχή 0314 απαντάμε 4♠, δείχνοντας 1 ή 4 άσους. Η απάντηση δεν δίνει πληροφορία για τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-5",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "C",
+      "keys": 2,
+      "queen": false,
+      "hcp": 14,
+      "hand": {
+        "S": "KT2",
+        "H": "AK7",
+        "D": "73",
+        "C": "KJ842"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4S",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Μετράμε 2 «άσους»: τον άσο κούπα, τον ρήγα σπαθί. Απαντάμε 4♠, δείχνοντας δύο άσους χωρίς τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-6",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "D",
+      "keys": 2,
+      "queen": true,
+      "hcp": 14,
+      "hand": {
+        "S": "JT6",
+        "H": "AQ3",
+        "D": "AQJ64",
+        "C": "96"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5C",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Μετράμε 2 «άσους»: τον άσο κούπα, τον άσο καρό. Απαντάμε 5♣, δείχνοντας δύο άσους με τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-7",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "C",
+      "keys": 2,
+      "queen": true,
+      "hcp": 13,
+      "hand": {
+        "S": "AJ5",
+        "H": "JT9",
+        "D": "82",
+        "C": "AQJ82"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4NT",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Μετράμε 2 «άσους»: τον άσο πίκα, τον άσο σπαθί. Απαντάμε 4ΝΤ, δείχνοντας δύο άσους με τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-8",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "D",
+      "keys": 2,
+      "queen": false,
+      "hcp": 13,
+      "hand": {
+        "S": "J83",
+        "H": "AK7",
+        "D": "AJ764",
+        "C": "93"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4NT",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Μετράμε 2 «άσους»: τον άσο κούπα, τον άσο καρό. Απαντάμε 4ΝΤ, δείχνοντας δύο άσους χωρίς τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-9",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "C",
+      "keys": 4,
+      "queen": true,
+      "hcp": 17,
+      "hand": {
+        "S": "A83",
+        "H": "432",
+        "D": "A9",
+        "C": "AKQ75"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Μετράμε 4 «άσους»: τον άσο πίκα, τον άσο καρό, τον άσο σπαθί, τον ρήγα σπαθί. Στην εκδοχή 0314 απαντάμε 4♥, δείχνοντας 1 ή 4 άσους. Η απάντηση δεν δίνει πληροφορία για τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-initial-10",
+      "role": "overcall",
+      "kind": "convention",
+      "stage": "initial",
+      "trump": "D",
+      "keys": 3,
+      "queen": false,
+      "hcp": 14,
+      "hand": {
+        "S": "K97",
+        "H": "T63",
+        "D": "AKT85",
+        "C": "A5"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4H",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Μετράμε 3 «άσους»: τον άσο καρό, τον άσο σπαθί, τον ρήγα καρό. Στην εκδοχή 0314 απαντάμε 4♥, δείχνοντας 0 ή 3 άσους. Η απάντηση δεν δίνει πληροφορία για τη ντάμα ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-1",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-ask",
+      "trump": "C",
+      "keys": 4,
+      "queen": false,
+      "hcp": 17,
+      "hand": {
+        "S": "AT4",
+        "H": "AJ9",
+        "D": "A6",
+        "C": "KJ643"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "4S",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Ο Βορράς έδειξε 18–19 πόντους από ονέρ με τα 3ΝΤ. Κρατάμε τέσσερις από τους πέντε άσους, επομένως η απάντηση 4♥ δείχνει έναν άσο και έχουμε συνολικά και τους πέντε. Δεν έχουμε τη ντάμα ατού. Ρωτάμε με 4♠.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-2",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-ask",
+      "trump": "D",
+      "keys": 4,
+      "queen": false,
+      "hcp": 17,
+      "hand": {
+        "S": "AT4",
+        "H": "AJ5",
+        "D": "AK985",
+        "C": "J4"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5C",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Ο Βορράς έδειξε 18–19 πόντους από ονέρ με τα 3ΝΤ. Κρατάμε τέσσερις από τους πέντε άσους, επομένως η απάντηση 4♠ δείχνει έναν άσο και έχουμε συνολικά και τους πέντε. Δεν έχουμε τη ντάμα ατού. Ρωτάμε με 5♣. Τα 4ΝΤ παραμένουν διαθέσιμα ως τελικό συμβόλαιο.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-3",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-reply",
+      "trump": "C",
+      "keys": 3,
+      "queen": false,
+      "hcp": 13,
+      "hand": {
+        "S": "843",
+        "H": "A92",
+        "D": "AQ",
+        "C": "K6543"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5C",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Απαντήσαμε 4♦ στην ερώτηση άσων. Τα 4♥ του συντρόφου ρωτούν τη ντάμα ατού. Δεν την έχουμε και αγοράζουμε 5♣, αρνούμενοι τη ντάμα.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-4",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-reply",
+      "trump": "D",
+      "keys": 3,
+      "queen": false,
+      "hcp": 15,
+      "hand": {
+        "S": "T84",
+        "H": "A52",
+        "D": "AKJT4",
+        "C": "QJ"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4H"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5D",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Απαντήσαμε 4♥ στην ερώτηση άσων. Τα 4♠ του συντρόφου ρωτούν τη ντάμα ατού. Δεν την έχουμε και αγοράζουμε 5♦, αρνούμενοι τη ντάμα.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-5",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-reply",
+      "trump": "C",
+      "keys": 3,
+      "queen": true,
+      "hcp": 18,
+      "hand": {
+        "S": "976",
+        "H": "AJT",
+        "D": "AK",
+        "C": "KQJ73"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4H"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5D",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Τα 4♥ ρωτούν τη ντάμα ατού. Έχουμε τη ντάμα σπαθί και αγοράζουμε 5♦, δείχνοντας ταυτόχρονα τον ρήγα καρό. Είναι η οικονομικότερη διαθέσιμη αγορά που δείχνει πλευρικό ρήγα μετά την ερώτηση· παραλείπουμε τα 4ΝΤ και το ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-6",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-reply",
+      "trump": "D",
+      "keys": 3,
+      "queen": true,
+      "hcp": 16,
+      "hand": {
+        "S": "A94",
+        "H": "AK7",
+        "D": "KQ743",
+        "C": "T6"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4H"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5H",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Τα 4♠ ρωτούν τη ντάμα ατού. Έχουμε τη ντάμα καρό και αγοράζουμε 5♥, δείχνοντας ταυτόχρονα τον ρήγα κούπα. Είναι η οικονομικότερη διαθέσιμη αγορά που δείχνει πλευρικό ρήγα μετά την ερώτηση· παραλείπουμε τα 4ΝΤ και το ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-7",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-reply",
+      "trump": "C",
+      "keys": 1,
+      "queen": true,
+      "hcp": 13,
+      "hand": {
+        "S": "K85",
+        "H": "JT5",
+        "D": "K7",
+        "C": "AQT75"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4H"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5D",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Τα 4♠ ρωτούν τη ντάμα ατού. Έχουμε τη ντάμα σπαθί και αγοράζουμε 5♦, δείχνοντας ταυτόχρονα τον ρήγα καρό. Είναι η οικονομικότερη διαθέσιμη αγορά που δείχνει πλευρικό ρήγα μετά την ερώτηση· παραλείπουμε τα 4ΝΤ και το ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-8",
+      "role": "response",
+      "kind": "convention",
+      "stage": "queen-reply",
+      "trump": "D",
+      "keys": 1,
+      "queen": true,
+      "hcp": 13,
+      "hand": {
+        "S": "KT7",
+        "H": "A97",
+        "D": "QT985",
+        "C": "KJ"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "2NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "3NT"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4S"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "5C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5S",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Τα 5♣ ρωτούν τη ντάμα ατού. Έχουμε τη ντάμα καρό και αγοράζουμε 5♠, δείχνοντας ταυτόχρονα τον ρήγα πίκα. Είναι η οικονομικότερη διαθέσιμη αγορά που δείχνει πλευρικό ρήγα μετά την ερώτηση· παραλείπουμε τα 4ΝΤ και το ατού.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-9",
+      "role": "response",
+      "kind": "convention",
+      "stage": "signoff",
+      "trump": "C",
+      "keys": 1,
+      "queen": true,
+      "hcp": 13,
+      "hand": {
+        "S": "KJT",
+        "H": "A83",
+        "D": "Q5",
+        "C": "QJ543"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1C"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4C"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4S"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5C",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♣ Inverted Minors έδειξαν φιτ στα σπαθιά. Ο ρήγας σπαθί λογαριάζεται σαν πέμπτος «άσος». Με την απάντηση 4♠, ο Βορράς δείχνει δύο άσους χωρίς τη ντάμα ατού. Κρατάμε έναν άσο, επομένως λείπουν δύο από τους πέντε. Αγοράζουμε 5♣, για πάσο.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2C",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα σπαθιά."
+        }
+      ]
+    },
+    {
+      "id": "minorwood-continuation-10",
+      "role": "response",
+      "kind": "convention",
+      "stage": "signoff",
+      "trump": "D",
+      "keys": 1,
+      "queen": true,
+      "hcp": 14,
+      "hand": {
+        "S": "K97",
+        "H": "AK3",
+        "D": "Q7654",
+        "C": "Q8"
+      },
+      "auction": [
+        {
+          "seat": "N",
+          "call": "1D"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "2D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "3NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        },
+        {
+          "seat": "S",
+          "call": "4D"
+        },
+        {
+          "seat": "W",
+          "call": "PASS"
+        },
+        {
+          "seat": "N",
+          "call": "4NT"
+        },
+        {
+          "seat": "E",
+          "call": "PASS"
+        }
+      ],
+      "answer": "5D",
+      "vulnerability": "None",
+      "situation": "Τι αγοράζεις;",
+      "explanation": "Τα 2♦ Inverted Minors έδειξαν φιτ στα καρά. Ο ρήγας καρό λογαριάζεται σαν πέμπτος «άσος». Με την απάντηση 4ΝΤ, ο Βορράς δείχνει δύο άσους χωρίς τη ντάμα ατού. Κρατάμε έναν άσο, επομένως λείπουν δύο από τους πέντε. Αγοράζουμε 5♦, για πάσο.",
+      "auctionNotes": [
+        {
+          "index": 2,
+          "call": "2D",
+          "title": "Inverted Minors",
+          "href": "../inverted-minors/",
+          "text": "Τουλάχιστον 10 πόντοι από ονέρ και φιτ στα καρά."
+        }
+      ]
+    }
+  ]
+}
