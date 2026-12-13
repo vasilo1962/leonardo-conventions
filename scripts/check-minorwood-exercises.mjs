@@ -6,7 +6,11 @@ const keys=(h,t)=>Object.values(h).filter(s=>s.includes('A')).length+Number(h[t]
 const call=n=>`${Math.floor(n/5)+1}${['C','D','H','S','NT'][n%5]}`;
 const reply=(v,t,n,q)=>call(contractRank('4'+t)+(n===2||n===5?q?4:3:(n===1||n===4)===(v==='1430')?1:2));
 const queenAsk=r=>{let n=contractRank(r)+1;if(n%5===4)n++;return call(n);};
-const kingReply=(h,t,ask)=>Array.from({length:35},(_,i)=>call(i)).find(c=>contractRank(c)>contractRank(ask)&&contractRank(c)<contractRank('6'+t)&&c.slice(1)!==t&&c.slice(1)!=='NT'&&h[c.slice(1)].includes('K'))||'6'+t;
+const kingReply=(h,t,ask)=>{
+ const kings='SHDC'.split('').filter(s=>s!==t&&h[s].includes('K'));
+ const specific=Array.from({length:35},(_,i)=>call(i)).find(c=>contractRank(c)>contractRank(ask)&&contractRank(c)<contractRank('6'+t)&&kings.includes(c.slice(1)));
+ return specific||(!kings.length&&contractRank(ask)<contractRank('4NT')?'4NT':'6'+t);
+};
 const stopper=s=>'A'===s[0]||(s.includes('K')&&s.length>=2)||(s.includes('Q')&&s.length>=3)||(s.includes('J')&&s.length>=4);
 const sorted=h=>Object.values(h).map(s=>s.length).sort().join('');
 const witness=JSON.parse(await readFile('content/exercises/validation/minorwood-auctions.json','utf8')).hands;
@@ -21,11 +25,11 @@ for(const m of lessonSource.matchAll(/♠ ([AKQJT2-9]+)  \n♥ ([AKQJT2-9]+)  \n
 const sets=[];
 for(const v of ['1430','0314']){
  const d=JSON.parse(await readFile(`content/exercises/minorwood-${v}.el.json`,'utf8'));sets.push(d);
- assert.equal(d.questions.length,20);
- assert.equal(new Set(d.questions.map(q=>q.id)).size,20);
- assert.equal(new Set(d.questions.map(q=>handKey(q.hand))).size,20);
+ assert.equal(d.questions.length,26);
+ assert.equal(new Set(d.questions.map(q=>q.id)).size,26);
+ assert.equal(new Set(d.questions.map(q=>handKey(q.hand))).size,26);
  assert.equal(d.questions.filter(q=>q.role==='overcall').length,10);
- assert.equal(d.questions.filter(q=>q.role==='response').length,10);
+ assert.equal(d.questions.filter(q=>q.role==='response').length,16);
  for(const q of d.questions){
   const h=q.hand,n=witness[q.id].north,t=q.trump;
   for(const hand of [h,n]){
@@ -36,7 +40,7 @@ for(const v of ['1430','0314']){
   assert.ok(!existing.has(handKey(h)),q.id+': original');
   for(const s of 'SHDC')assert.equal(new Set(h[s]+n[s]).size,h[s].length+n[s].length,q.id+': no overlap');
   assert.equal(points(h),q.hcp);assert.equal(keys(h,t),q.keys);assert.equal(h[t].includes('Q'),q.queen);
-  assert.equal(h[t].length,5);assert.ok(h.S.length<4&&h.H.length<4);assert.ok(points(h)>=13);
+  assert.ok(h[t].length>=5);assert.ok(h.S.length<4&&h.H.length<4);assert.ok(points(h)>=13);
   assert.ok(['2335','2344','3334'].includes(sorted(n)));assert.ok(n[t].length>=3);
   assert.ok(t==='C'?n.C.length>=n.D.length:n.D.length>n.C.length);
   const bidHistory=[];let next='N';
@@ -61,12 +65,27 @@ for(const v of ['1430','0314']){
     assert.ok(!n[t].includes('Q'));assert.ok(keys(h,t)+keys(n,t)>=4);
     assert.equal(q.answer,q.queen?kingReply(h,t,bids[ask+2].call):'5'+t);
    }
+  }else if(q.stage==='high-count'){
+   assert.deepEqual(bids.slice(0,4).map(b=>b.call),['1'+t,'2'+t,'2NT','3NT']);
+   assert.equal(points(n),14);assert.ok(stopper(n.S)&&stopper(n.H));
+   assert.equal(bids[ask+1].call,reply(v,t,q.keys,q.queen));
+   assert.equal(bids.at(-1).call,'5'+t);assert.equal(bids.at(-1).seat,'N');
+   assert.ok([3,4].includes(q.keys)&&q.queen&&h[t].length===6&&points(h)>=19);
+   assert.equal(q.keys+keys(n,t),5);assert.equal(q.answer,'6'+t);
+   // The lower meaning is possible from North's information; South has not shown 18–19.
+   const low=q.keys===4?1:0;const unseenKeys=5-keys(n,t)-low;
+   assert.ok(40-points(n)-(unseenKeys*4-1)>=13,'lower meaning not excluded by strength');
   }else{
    assert.deepEqual(bids.slice(0,3).map(b=>b.call),['1'+t,'2'+t,'3NT']);
    assert.ok(points(n)>=18&&points(n)<=19);
    assert.ok('SHDC'.split('').filter(s=>s!==t).every(s=>stopper(n[s])),q.id+': NT stoppers');
    assert.equal(bids[ask+1].call,reply(v,t,keys(n,t),n[t].includes('Q')));
-   if(q.stage==='queen-ask'){
+   if(q.stage==='grand'){
+    assert.equal(points(h),22);assert.equal(points(n),18);assert.equal(points(h)+points(n),40);
+    assert.equal(q.keys+keys(n,t),5);assert.equal(q.queen,true);assert.equal(h[t],'AKQJT');
+    const winners='SHDC'.split('').map(s=>{const held=h[s]+n[s];let top=0;for(const r of 'AKQJT98765432'){if(!held.includes(r))break;top++;}return top;});
+    assert.ok(winners.reduce((a,b)=>a+b)>=13);assert.equal(q.answer,'7'+t);
+   }else if(q.stage==='queen-ask'){
     assert.equal(q.keys,4);assert.equal(keys(n,t),1);assert.equal(q.queen,false);
     assert.equal(q.answer,queenAsk(bids[ask+1].call));
    }else{
@@ -77,7 +96,7 @@ for(const v of ['1430','0314']){
   assert.ok(!/κλειδ/.test(q.explanation));assert.ok(!/φιτ|σπαθ|καρ/.test(q.situation));
  }
  assert.deepEqual([...new Set(d.questions.filter(q=>q.stage==='initial').map(q=>q.keys))].sort(),[0,1,2,3,4]);
- for(const t of ['C','D'])assert.equal(d.questions.filter(q=>q.trump===t).length,10);
+ for(const t of ['C','D'])assert.equal(d.questions.filter(q=>q.trump===t).length,13);
  const html=await readFile(`site/${d.route}index.html`,'utf8');
  assert.deepEqual(JSON.parse(html.match(/id="exercise-data">([\s\S]*?)<\/script>/)[1]),d);
  assert.ok(html.includes('href="'+d.lessonHref+'"'));assert.ok(html.includes('content="noindex"'));
@@ -87,4 +106,4 @@ assert.ok(sets[0].questions.some((q,i)=>q.answer!==sets[1].questions[i].answer))
 const lesson=await readFile('site/el/minorwood/index.html','utf8');
 for(const v of ['1430','0314'])assert.ok(lesson.includes(`href="../minorwood-${v}-practice/"`));
 assert.ok(lesson.includes('Minorwood: ερώτηση άσων στα μινέρ με 4♣ ή 4♦, απαντήσεις 1430 και 0314 και ερώτηση ντάμας ατού. Θεωρία, παραδείγματα και διαδραστικές ασκήσεις.'));
-console.log('Verified 40 Minorwood exercises: 20 original shared hands, 20 compatible North hands, exact HCP/keys/queen, full legal auctions with prior fit and game force, independent 1430/0314 replies, queen enquiries/denials/side kings/signoffs, visible convention-note data, embedded JSON, exact approved metadata and return links.');
+console.log('Verified 52 Minorwood exercises: 26 unique shared South hands and compatible North witnesses, full legal auctions, 4NT/6m queen-only replies, two grands with 13 top tricks, 3/4 high-count continuations, metadata and embedded data.');

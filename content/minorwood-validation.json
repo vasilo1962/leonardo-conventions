@@ -151,6 +151,106 @@
       "hcp": 13,
       "keys": 1,
       "queen": true
+    },
+    {
+      "id": 9,
+      "stage": "queen-no-king",
+      "trump": "C",
+      "south": [
+        "A86",
+        "A73",
+        "84",
+        "AQJ95"
+      ],
+      "north": [
+        "K92",
+        "KJ2",
+        "A76",
+        "K432"
+      ],
+      "hcp": 15,
+      "keys": 3,
+      "queen": true
+    },
+    {
+      "id": 10,
+      "stage": "grand",
+      "trump": "C",
+      "south": [
+        "AK2",
+        "A83",
+        "J2",
+        "AKQJT"
+      ],
+      "north": [
+        "QJ3",
+        "KQJ",
+        "AKQ",
+        "9876"
+      ],
+      "hcp": 22,
+      "keys": 4,
+      "queen": true
+    },
+    {
+      "id": 11,
+      "stage": "grand",
+      "trump": "D",
+      "south": [
+        "AK3",
+        "A84",
+        "AKQJT",
+        "J2"
+      ],
+      "north": [
+        "QJ2",
+        "KQJ",
+        "9876",
+        "AKQ"
+      ],
+      "hcp": 22,
+      "keys": 4,
+      "queen": true
+    },
+    {
+      "id": 12,
+      "stage": "high-count",
+      "trump": "C",
+      "south": [
+        "AK2",
+        "A83",
+        "A",
+        "KQT987"
+      ],
+      "north": [
+        "QJ3",
+        "KQJ",
+        "J42",
+        "A432"
+      ],
+      "hcp": 20,
+      "keys": 4,
+      "queen": true
+    },
+    {
+      "id": 13,
+      "stage": "high-count",
+      "trump": "D",
+      "south": [
+        "AK2",
+        "AQ3",
+        "KQJT98",
+        "6"
+      ],
+      "north": [
+        "Q83",
+        "KJ2",
+        "A432",
+        "A42"
+      ],
+      "hcp": 19,
+      "keys": 3,
+      "queen": true
     }
   ]
 }

@@ -159,6 +159,54 @@
         "D": "AJT",
         "C": "K4"
       }
+    },
+    "minorwood-queen-no-king-clubs": {
+      "north": {
+        "S": "K74",
+        "H": "KJ2",
+        "D": "A42",
+        "C": "K432"
+      }
+    },
+    "minorwood-queen-no-king-diamonds": {
+      "north": {
+        "S": "K74",
+        "H": "KJ2",
+        "D": "K432",
+        "C": "A42"
+      }
+    },
+    "minorwood-grand-clubs": {
+      "north": {
+        "S": "QJ3",
+        "H": "KQJ",
+        "D": "AKQ",
+        "C": "9876"
+      }
+    },
+    "minorwood-grand-diamonds": {
+      "north": {
+        "S": "QJ3",
+        "H": "KQJ",
+        "D": "9876",
+        "C": "AKQ"
+      }
+    },
+    "minorwood-high-four-clubs": {
+      "north": {
+        "S": "QJ2",
+        "H": "KQJ",
+        "D": "J42",
+        "C": "A432"
+      }
+    },
+    "minorwood-high-three-diamonds": {
+      "north": {
+        "S": "Q82",
+        "H": "KJ2",
+        "D": "A432",
+        "C": "A42"
+      }
     }
   }
 }
