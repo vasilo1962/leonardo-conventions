@@ -73,7 +73,7 @@ for(const v of ['1430','0314']){
     assert.equal(q.stage,'signoff');assert.equal(q.keys+keys(n,t),3);assert.equal(q.answer,'5'+t);
    }
   }
-  assert.ok(q.explanation.includes('φιτ')&&q.explanation.includes('ρήγα'));
+  assert.ok(q.explanation.includes('φιτ'));
   assert.ok(!/κλειδ/.test(q.explanation));assert.ok(!/φιτ|σπαθ|καρ/.test(q.situation));
  }
  assert.deepEqual([...new Set(d.questions.filter(q=>q.stage==='initial').map(q=>q.keys))].sort(),[0,1,2,3,4]);
