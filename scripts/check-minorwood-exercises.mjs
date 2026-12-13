@@ -41,8 +41,8 @@ for(const v of ['1430','0314']){
   for(const s of 'SHDC')assert.equal(new Set(h[s]+n[s]).size,h[s].length+n[s].length,q.id+': no overlap');
   assert.equal(points(h),q.hcp);assert.equal(keys(h,t),q.keys);assert.equal(h[t].includes('Q'),q.queen);
   assert.ok(h[t].length>=5);assert.ok(h.S.length<4&&h.H.length<4);assert.ok(points(h)>=13);
-  assert.ok(['2335','2344','3334'].includes(sorted(n)));assert.ok(n[t].length>=3);
-  assert.ok(t==='C'?n.C.length>=n.D.length:n.D.length>n.C.length);
+  assert.ok(n[t].length>=3);
+  if(q.stage!=='high-count'){assert.ok(['2335','2344','3334'].includes(sorted(n)));assert.ok(t==='C'?n.C.length>=n.D.length:n.D.length>n.C.length);}
   const bidHistory=[];let next='N';
   for(const a of q.auction){assert.equal(a.seat,next,q.id+': turn');assert.ok(legalCalls(bidHistory,next).includes(a.call),q.id+': legal');bidHistory.push(a);next='NESW'[('NESW'.indexOf(next)+1)%4];}
   assert.equal(next,'S');assert.ok(legalCalls(bidHistory).includes(q.answer));
@@ -50,11 +50,18 @@ for(const v of ['1430','0314']){
   assert.deepEqual(auctionRows(q.auction).flat().filter(a=>a&&a.call!=='?'),q.auction);
   const bids=q.auction.filter(a=>a.call!=='PASS');
   const ask=bids.findIndex(a=>a.call==='4'+t);assert.ok(ask>=3,q.id+': fit and game force before ask');
-  assert.equal(bids[0].call,'1'+t);assert.equal(bids[1].call,'2'+t);
-  assert.equal(bids[ask-1].call,'3NT');
-  assert.equal(q.auctionNotes.length,1);
+  assert.equal(bids[1].call,'2'+t);
+  if(q.stage==='high-count'){
+   assert.equal(bids[0].call,t==='C'?'1D':'1H');
+   assert.equal(q.auctionNotes.length,2);
+   assert.equal(q.auctionNotes[0].title,'2/1 forcing για μανς');
+   assert.equal(q.auctionNotes[0].index,2);assert.equal(q.auctionNotes[1].index,6);
+  }else{
+   assert.equal(bids[0].call,'1'+t);assert.equal(bids[ask-1].call,'3NT');
+   assert.equal(q.auctionNotes.length,1);
+   assert.equal(q.auctionNotes[0].href,'../inverted-minors/');
+  }
   assert.equal(q.auction[q.auctionNotes[0].index].call,'2'+t);
-  assert.equal(q.auctionNotes[0].href,'../inverted-minors/');
   if(q.stage==='initial'||q.stage==='queen-reply'){
    assert.deepEqual(bids.slice(0,4).map(b=>b.call),['1'+t,'2'+t,'2NT','3NT']);
    assert.equal(points(n),14);assert.ok(stopper(n.S)&&stopper(n.H),q.id+': 2NT major stoppers');
@@ -66,8 +73,15 @@ for(const v of ['1430','0314']){
     assert.equal(q.answer,q.queen?kingReply(h,t,bids[ask+2].call):'5'+t);
    }
   }else if(q.stage==='high-count'){
-   assert.deepEqual(bids.slice(0,4).map(b=>b.call),['1'+t,'2'+t,'2NT','3NT']);
-   assert.equal(points(n),14);assert.ok(stopper(n.S)&&stopper(n.H));
+   const opener=t==='C'?'D':'H';
+   assert.deepEqual(bids.slice(0,4).map(b=>b.call),['1'+opener,'2'+t,'3'+t,'3'+opener]);
+   assert.equal(points(n),14);assert.ok(n[opener].length>=5);assert.ok(n[t].length>=3);
+   assert.ok(h[opener].includes('A'),'responder control is the ace');
+   assert.ok(!q.auction.some(a=>a.call==='2NT'||a.call==='3NT'),'slam hand must not rebid 3NT');
+   if(t==='D')assert.ok(h.H.length===2&&n.H.length===5,'no eight-card major fit bypassed');
+   assert.equal(q.auction[4].seat,'N');assert.equal(q.auction[4].call,'3'+t,'fit precedes cue and Minorwood');
+   assert.equal(q.auction[6].seat,'S');assert.equal(q.auction[6].call,'3'+opener);
+   assert.equal(q.auctionNotes[1].call,'3'+opener);
    assert.equal(bids[ask+1].call,reply(v,t,q.keys,q.queen));
    assert.equal(bids.at(-1).call,'5'+t);assert.equal(bids.at(-1).seat,'N');
    assert.ok([3,4].includes(q.keys)&&q.queen&&h[t].length===6&&points(h)>=19);

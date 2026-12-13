@@ -77,8 +77,8 @@ for(const [i,e] of examples.entries()){
  for(let j=0;j<4;j++){assert.equal(new Set(h[j]).size,h[j].length);assert.equal(new Set(n[j]).size,n[j].length);for(const r of h[j])assert.ok(!n[j].includes(r),`example ${e.id}: overlap`);}
  assert.equal(hcp(h),e.hcp);assert.equal(keys(h,e.trump),e.keys);assert.equal(h[t].includes('Q'),e.queen);
  assert.ok(h[0].length<4&&h[1].length<4&&h[t].length>=5);
- assert.ok(n[t].length>=3);assert.ok(e.trump==='C'?n[3].length>=n[2].length:n[2].length>n[3].length);
- assert.ok(['2335','2344','3334'].includes(n.map(s=>s.length).sort().join('')));
+ assert.ok(n[t].length>=3);
+ if(e.stage!=='high-count'){assert.ok(e.trump==='C'?n[3].length>=n[2].length:n[2].length>n[3].length);assert.ok(['2335','2344','3334'].includes(n.map(s=>s.length).sort().join('')));}
  assert.equal(hcp(n),e.stage==='grand'?18:14);
  for(const version of ['1430','0314']){
   const map={club_one:bidLabel(step('C',1,false,version)),club_zero:bidLabel(step('C',3,false,version)),diamond_one:bidLabel(step('D',1,false,version)),diamond_zero:bidLabel(step('D',3,false,version)),club_queen_after_zero:bidLabel(queenAsk(step('C',3,false,version)))};
@@ -86,8 +86,13 @@ for(const [i,e] of examples.entries()){
   const calls=table.replace(/\{\{(\w+)\}\}/g,(_,k)=>{assert.ok(k in map,k);return map[k];}).trim().split('\n').flatMap(row=>row.split('|').slice(1,-1).map(codes)).filter(c=>c!=='—');
   let highest=-1,passes=0;for(const c of calls){if(c==='Πάσο'){passes++;assert.ok(passes<=3);}else{assert.ok(passes<3);assert.ok(number(c)>highest,`${e.id}: illegal ${c}`);highest=number(c);passes=0;}}
   const bids=calls.filter(c=>c!=='Πάσο'),ask=bids.indexOf('4'+e.trump);
-  assert.deepEqual(bids.slice(0,2),['1'+e.trump,'2'+e.trump]);
-  assert.equal(bids[ask-1],'3NT');
+  if(e.stage==='high-count'){
+   const opening=e.trump==='C'?'D':'H',o='SHDC'.indexOf(opening);
+   assert.deepEqual(bids.slice(0,4),['1'+opening,'2'+e.trump,'3'+e.trump,'3'+opening]);
+   assert.ok(n[o].length>=5&&h[o].includes('A'));
+   assert.ok(!bids.includes('2NT')&&!bids.includes('3NT'));
+   if(e.trump==='D')assert.equal(h[1].length+n[1].length,7);
+  }else{assert.deepEqual(bids.slice(0,2),['1'+e.trump,'2'+e.trump]);assert.equal(bids[ask-1],'3NT');}
   const answering=e.stage==='grand'?n:h;
   assert.equal(bids[ask+1],step(e.trump,keys(answering,e.trump),answering[t].includes('Q'),version));
   if(e.stage==='grand'){
@@ -113,9 +118,9 @@ assert.ok(!html.includes('Οι υπόλοιποι ρηγάδες δεν μετρ
 assert.ok(!html.includes('href="practice/"'));
 assert.ok(!/type="radio"[^>]*checked/.test(html));
 assert.ok(!/<thead[^>]+>|<thead>\s*<span/.test(html),'native header must not receive th-only markup');
-assert.equal((html.match(/class="auction-note-marker"/g)||[]).length,23);
+assert.equal((html.match(/class="auction-note-marker"/g)||[]).length,27);
 assert.equal((html.match(/<aside class="convention-notes auction-notes"/g)||[]).length,13);
-assert.ok((html.match(/href="\.\.\/inverted-minors\/"/g)||[]).length>=13);
+assert.ok((html.match(/href="\.\.\/inverted-minors\/"/g)||[]).length>=11);
 // Exercise the real unchanged selector runtime with the new generated variants.
 const node=()=>({hidden:true,dataset:{},attrs:{},events:{},setAttribute(k,v){this.attrs[k]=v},removeAttribute(k){delete this.attrs[k]},addEventListener(k,v){this.events[k]=v}});
 const controls=['1430','0314'].map(value=>({...node(),value,checked:false}));

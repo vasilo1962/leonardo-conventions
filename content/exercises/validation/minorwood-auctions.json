@@ -194,18 +194,18 @@
     },
     "minorwood-high-four-clubs": {
       "north": {
-        "S": "QJ2",
+        "S": "98",
         "H": "KQJ",
-        "D": "J42",
-        "C": "A432"
+        "D": "QJ542",
+        "C": "AJ4"
       }
     },
     "minorwood-high-three-diamonds": {
       "north": {
-        "S": "Q82",
-        "H": "KJ2",
-        "D": "A432",
-        "C": "A42"
+        "S": "86",
+        "H": "KQJ98",
+        "D": "A42",
+        "C": "A43"
       }
     }
   }

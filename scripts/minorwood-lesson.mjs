@@ -66,8 +66,9 @@ export function renderMinorwoodLesson(html) {
 export function annotateMinorwoodAuctions(html) {
   return html.replace(/(<table>\s*)(<tr>[\s\S]*?<\/tr>)/g, '$1<thead>$2</thead>').replace(/<div class="table-wrap"[^>]*><table>[\s\S]*?<\/table><\/div>/g, original => {
     if (!original.includes('Νότος (εμείς)')) return original;
+    const control = /ένα καρό<\/span>/.test(original) && /τρία σπαθιά<\/span>/.test(original) ? 'τρία καρά' : /ένα κούπα<\/span>|μία κούπα<\/span>/.test(original) ? 'τρεις κούπες' : null;
     return original.replace(/<td>([\s\S]*?)<\/td>/g, (cell, body) => {
-      if (!/table-cell-speech sr-only">δύο (σπαθιά|καρά)<\/span>/.test(body)) return cell;
+      if (!/table-cell-speech sr-only">δύο (σπαθιά|καρά)<\/span>/.test(body) && !(control && body.includes('table-cell-speech sr-only">' + control + '</span>'))) return cell;
       return '<td>' + body.replace(/(<span aria-hidden="true">)([\s\S]*?)(<\/span>)/,
         '$1$2<sup class="auction-note-marker" aria-hidden="true">*</sup>$3') + '</td>';
     });
