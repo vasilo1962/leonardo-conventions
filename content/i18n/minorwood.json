@@ -1,0 +1,502 @@
+{
+  "en": {
+    "strings": [
+      "Key cards",
+      "Responses",
+      "Examples",
+      "Continuations",
+      "Trump queen",
+      "Without",
+      "With",
+      "In a game-forcing auction with an agreed minor and slam interest, we use four of that minor to ask for key cards. Both players must agree to play Minorwood. Here the opponents pass.",
+      "Asking with 4NT risks going past game. Count the four aces and the trump king. The replies are artificial steps, not suit bids. Resolve the first two replies using your own cards and the auction.",
+      "Ask for the trump queen at the cheapest step shown below. The asker reserves 4NT as a suggestion to play.",
+      "Show the cheapest side king below small slam. If none can be shown, bid six of the minor. With no side king, bid 4NT if available.",
+      "Two key cards are missing. Stop in game.",
+      "All five key cards and the trump queen are accounted for. Count thirteen tricks before bidding the grand slam.",
+      "Partner signed off assuming the lower count. By agreement, the higher count, six trumps, the queen and our controls justify a small slam here.",
+      "Control, not length"
+    ],
+    "attention": "With a major fit, 4♣ or 4♦ may show a control. After a minor transfer we treat four of the minor as a natural slam invitation unless agreed otherwise. Only the first two steps change places."
+  },
+  "fr": {
+    "strings": [
+      "Cartes clés",
+      "Réponses",
+      "Exemples",
+      "Suites",
+      "Dame d’atout",
+      "Sans",
+      "Avec",
+      "Après un fit en mineure dans une séquence forcing de manche, on explore le chelem en demandant les cartes clés au palier de quatre dans la mineure agréée. Minorwood exige un accord préalable. Ici les adversaires passent.",
+      "Sur 4SA, la réponse risque de dépasser la manche. On compte les quatre as et le roi d’atout. Les réponses se font par paliers conventionnels. Nos cartes et les enchères permettent de lever l’ambiguïté des deux premiers paliers.",
+      "On demande la dame d’atout au palier économique indiqué ci-dessous. Pour le demandeur, 4SA reste une proposition de contrat final.",
+      "On nomme le roi annexe le plus économique sous le petit chelem. Si aucun ne peut être montré, on dit six dans la mineure. Sans roi annexe, on répond 4SA si possible.",
+      "Il manque deux cartes clés. On s’arrête à la manche.",
+      "Les cinq cartes clés et la dame d’atout sont réunies. Comptons treize levées avant de demander le grand chelem.",
+      "Le partenaire s’est arrêté en supposant le nombre inférieur. Avec le nombre supérieur, six atouts, la dame et nos contrôles, notre accord justifie ici le petit chelem.",
+      "Contrôle, sans indication de longueur"
+    ],
+    "attention": "Avec un fit majeur, 4♣ ou 4♦ peut montrer un contrôle. Après un Texas mineur, quatre dans la mineure propose naturellement le chelem sauf accord contraire. Seuls les deux premiers paliers sont inversés."
+  },
+  "de": {
+    "strings": [
+      "Schlüsselkarten",
+      "Antworten",
+      "Beispiele",
+      "Weiterreizung",
+      "Trumpfdame",
+      "Ohne",
+      "Mit",
+      "Bei einem bestätigten Unterfarbfit in einer partieforcierenden Reizung und Schlemminteresse fragen wir mit vier in der Unterfarbe nach Schlüsselkarten. Minorwood muss vereinbart sein. Hier passen die Gegner.",
+      "Nach 4SA kann die Antwort über das Vollspiel hinausführen. Wir zählen die vier Asse und den Trumpfkönig. Die Antworten sind künstliche Stufen. Eigene Karten und Reizverlauf klären die ersten beiden Stufen.",
+      "Wir fragen mit der günstigsten unten angegebenen Stufe nach der Trumpfdame. 4SA des Fragenden schlägt den Endkontrakt vor.",
+      "Wir zeigen den günstigsten Seitenkönig unterhalb des Kleinschlemms. Ist keiner zeigbar, bieten wir sechs in der Unterfarbe. Ohne Seitenkönig bieten wir wenn möglich 4SA.",
+      "Zwei Schlüsselkarten fehlen. Wir stoppen im Vollspiel.",
+      "Alle fünf Schlüsselkarten und die Trumpfdame sind da. Vor dem Großschlemm zählen wir dreizehn Stiche.",
+      "Partner hat mit der kleineren Zahl gerechnet und abgebremst. Mit der größeren Zahl, sechs Trümpfen, der Dame und unseren Kontrollen reizen wir hier vereinbarungsgemäß den Kleinschlemm.",
+      "Kontrolle, keine Längenangabe"
+    ],
+    "attention": "Bei Oberfarbfit kann 4♣ oder 4♦ eine Kontrolle zeigen. Nach einem Unterfarbtransfer ist vier in der Unterfarbe ohne andere Vereinbarung eine natürliche Schlemmeinladung. Nur die ersten beiden Stufen tauschen die Plätze."
+  },
+  "it": {
+    "strings": [
+      "Carte chiave",
+      "Risposte",
+      "Esempi",
+      "Sviluppi",
+      "Donna di atout",
+      "Senza",
+      "Con",
+      "Con fit in un minore, in una sequenza forzante a manche e con interesse per lo slam, chiediamo le carte chiave dichiarando quattro nel minore concordato. Occorre un accordo su Minorwood. Qui gli avversari passano.",
+      "Su 4SA la risposta può superare la manche. Contiamo i quattro assi e il re di atout. Le risposte sono a gradini convenzionali. Le nostre carte e la licita chiariscono i primi due gradini.",
+      "Chiediamo la donna di atout con il gradino più economico indicato sotto. Il 4SA di chi interroga propone il contratto finale.",
+      "Mostriamo il re laterale più economico sotto il piccolo slam. Se nessuno è dichiarabile, diciamo sei nel minore. Senza re laterali rispondiamo 4SA se possibile.",
+      "Mancano due carte chiave. Ci fermiamo a manche.",
+      "Abbiamo tutte e cinque le carte chiave e la donna di atout. Contiamo tredici prese prima di chiamare il grande slam.",
+      "Il compagno si è fermato ipotizzando il numero inferiore. Con il numero superiore, sei atout, la donna e i nostri controlli, per accordo dichiariamo qui il piccolo slam.",
+      "Controllo, senza indicazione di lunghezza"
+    ],
+    "attention": "Con fit in un maggiore, 4♣ o 4♦ può mostrare un controllo. Dopo un transfer per un minore, quattro nel minore è un invito naturale a slam salvo diverso accordo. Si invertono solo i primi due gradini."
+  },
+  "es": {
+    "strings": [
+      "Cartas clave",
+      "Respuestas",
+      "Ejemplos",
+      "Continuaciones",
+      "Dama de triunfo",
+      "Sin",
+      "Con",
+      "Con ajuste en un menor, subasta forzosa a manga e interés en slam, preguntamos por las cartas clave declarando cuatro del menor acordado. La pareja debe haber acordado Minorwood. Aquí los rivales pasan.",
+      "Tras 4ST la respuesta puede sobrepasar la manga. Contamos los cuatro ases y el rey de triunfo. Las respuestas son escalones convencionales. Nuestra mano y la subasta aclaran los dos primeros.",
+      "Preguntamos por la dama de triunfo con el escalón más económico indicado abajo. Si quien pregunta declara 4ST, propone jugar ese contrato.",
+      "Mostramos el rey lateral más económico por debajo del pequeño slam. Si no podemos mostrar ninguno, declaramos seis del menor. Sin reyes laterales respondemos 4ST si está disponible.",
+      "Faltan dos cartas clave. Nos detenemos en manga.",
+      "Tenemos las cinco cartas clave y la dama de triunfo. Contamos trece bazas antes de declarar el gran slam.",
+      "El compañero se detuvo suponiendo la cifra menor. Con la cifra mayor, seis triunfos, la dama y nuestros controles, por acuerdo declaramos aquí el pequeño slam.",
+      "Control, sin indicar longitud"
+    ],
+    "attention": "Con ajuste en un mayor, 4♣ o 4♦ puede mostrar un control. Tras un transfer a un menor, cuatro del menor es una invitación natural a slam salvo otro acuerdo. Solo se invierten los dos primeros escalones."
+  },
+  "pt": {
+    "strings": [
+      "Cartas-chave",
+      "Respostas",
+      "Exemplos",
+      "Continuações",
+      "Dama de trunfo",
+      "Sem",
+      "Com",
+      "Com apoio confirmado num menor, leilão forcing de partida e interesse em cheleme, perguntamos pelas cartas-chave marcando quatro no menor acordado. É preciso combinar o Minorwood. Aqui os adversários passam.",
+      "Sobre 4ST a resposta pode ultrapassar a partida. Contamos os quatro ases e o rei de trunfo. As respostas seguem escalões convencionais. A nossa mão e o leilão esclarecem os dois primeiros.",
+      "Perguntamos pela dama de trunfo no escalão mais económico indicado abaixo. Quem pergunta reserva 4ST para propor o contrato final.",
+      "Mostramos o rei lateral mais económico abaixo do pequeno cheleme. Se nenhum puder ser mostrado, marcamos seis no menor. Sem reis laterais respondemos 4ST se possível.",
+      "Faltam duas cartas-chave. Ficamos na partida.",
+      "Temos as cinco cartas-chave e a dama de trunfo. Contamos treze vazas antes de marcar o grande cheleme.",
+      "O parceiro parou a contar com o número inferior. Com o número superior, seis trunfos, a dama e os nossos controlos, marcamos aqui o pequeno cheleme por acordo.",
+      "Controlo, sem indicar comprimento"
+    ],
+    "attention": "Com apoio num maior, 4♣ ou 4♦ pode mostrar um controlo. Após um transfer para um menor, quatro nesse menor é um convite natural a cheleme salvo acordo diferente. Só os dois primeiros escalões se invertem."
+  },
+  "nl": {
+    "strings": [
+      "Sleutelkaarten",
+      "Antwoorden",
+      "Voorbeelden",
+      "Vervolg",
+      "Troefvrouw",
+      "Zonder",
+      "Met",
+      "Met een vastgestelde lage kleur als troef, een mancheforcing biedverloop en sleminteresse vragen we met vier in die kleur naar sleutelkaarten. Spreek Minorwood vooraf af. Hier passen de tegenstanders.",
+      "Na 4SA kan het antwoord voorbij de manche gaan. We tellen de vier azen en troefheer. De antwoorden zijn conventionele stappen. De eigen hand en het biedverloop verduidelijken de eerste twee stappen.",
+      "Vraag naar troefvrouw met de goedkoopste stap uit de tabel. De vrager houdt 4SA vrij als voorstel voor het eindcontract.",
+      "Toon de goedkoopste zijkoning onder klein slem. Kan dat niet, bied dan zes in de lage kleur. Zonder zijkoning antwoord je zo mogelijk 4SA.",
+      "Er ontbreken twee sleutelkaarten. We stoppen in de manche.",
+      "Alle vijf sleutelkaarten en troefvrouw zijn binnen. Tel dertien slagen voordat je groot slem biedt.",
+      "Partner stopte op basis van het lagere aantal. Met het hogere aantal, zes troeven, de vrouw en onze controles bieden we hier volgens afspraak klein slem.",
+      "Controle, geen lengte"
+    ],
+    "attention": "Met een hoge kleur als troef kan 4♣ of 4♦ een controle tonen. Na een transfer naar een lage kleur is vier in die kleur zonder andere afspraak een natuurlijke slempoging. Alleen de eerste twee stappen wisselen."
+  },
+  "tr": {
+    "strings": [
+      "Anahtar kartlar",
+      "Yanıtlar",
+      "Örnekler",
+      "Devam konuşmaları",
+      "Koz damı",
+      "Yok",
+      "Var",
+      "Zona forsing bir sekansta minör fiti bulduk ve şlemle ilgileniyoruz. Anlaştığımız minörü dört seviyesinde söyleyerek anahtar kartları sorarız. Minorwood önceden kararlaştırılmalıdır. Burada rakipler pas geçer.",
+      "4NT sorusuna gelen yanıt zonu aşabilir. Dört ası ve koz ruasını sayarız. Yanıtlar konvansiyonel basamaklardır. İlk iki basamaktaki belirsizliği elimiz ve önceki konuşmalar giderir.",
+      "Koz damını aşağıdaki en ucuz basamakla sorarız. Soranın 4NT konuşması son kontrat önerisidir.",
+      "Küçük şlemi geçmeden en ucuz yan ruayı gösteririz. Gösteremiyorsak minörde altı deriz. Yan rua yoksa mümkünse 4NT deriz.",
+      "İki anahtar kart eksik. Zonda dururuz.",
+      "Beş anahtar kart ve koz damı bizde. Büyük şlem ilan etmeden önce on üç löve sayarız.",
+      "Ortak düşük sayıyı varsayarak durdu. Burada yüksek sayı, altı koz, koz damı ve kontrollerimizle anlaşmamız gereği küçük şlem ilan ederiz.",
+      "Kontrol gösterir, uzunluk göstermez"
+    ],
+    "attention": "Majör fitinde 4♣ veya 4♦ kontrol gösterebilir. Minöre transferden sonra aksi kararlaştırılmadıkça minörde dört doğal şlem davetidir. Yalnızca ilk iki basamak yer değiştirir."
+  },
+  "sv": {
+    "strings": [
+      "Nyckelkort",
+      "Svar",
+      "Exempel",
+      "Fortsättning",
+      "Trumfdamen",
+      "Utan",
+      "Med",
+      "Med överenskommen lågfärg, utgångskrav och slamintresse frågar vi efter nyckelkort med fyra i lågfärgen. Minorwood måste vara avtalat. Här passar motståndarna.",
+      "Efter 4NT kan svaret passera utgång. Vi räknar de fyra essen och trumfkungen. Svaren är konventionella steg. Egna kort och budgivningen klargör de två första stegen.",
+      "Fråga efter trumfdamen med billigaste steg enligt tabellen. Frågeställarens 4NT föreslår slutkontrakt.",
+      "Visa billigaste sidokung under lillslam. Om ingen kan visas bjuder vi sex i lågfärgen. Utan sidokung svarar vi 4NT om möjligt.",
+      "Två nyckelkort saknas. Vi stannar i utgång.",
+      "Vi har alla fem nyckelkort och trumfdamen. Räkna tretton stick innan du bjuder storslam.",
+      "Partnern stannade med det lägre antalet i åtanke. Med det högre antalet, sex trumf, damen och våra kontroller bjuder vi här lillslam enligt överenskommelse.",
+      "Kontroll, inte längd"
+    ],
+    "attention": "Med högfärg som trumf kan 4♣ eller 4♦ visa kontroll. Efter överföring till lågfärg är fyra i färgen en naturlig slaminvit om inget annat avtalats. Bara de två första stegen byter plats."
+  },
+  "da": {
+    "strings": [
+      "Nøglekort",
+      "Svar",
+      "Eksempler",
+      "Fortsættelse",
+      "Trumfdamen",
+      "Uden",
+      "Med",
+      "Med aftalt minorfarve, udgangskrav og sleminteresse spørger vi efter nøglekort med fire i minorfarven. Minorwood skal være aftalt. Her passer modstanderne.",
+      "Efter 4UT kan svaret passere udgang. Vi tæller de fire esser og trumfkongen. Svarene er konventionelle trin. Egne kort og meldeforløbet afklarer de første to trin.",
+      "Spørg efter trumfdamen med billigste trin i tabellen. Spørgerens 4UT er et forslag til slutkontrakt.",
+      "Vis den billigste sidekonge under lilleslem. Kan ingen vises, melder vi seks i minorfarven. Uden sidekonge svarer vi 4UT hvis muligt.",
+      "Vi mangler to nøglekort. Vi stopper i udgang.",
+      "Vi har alle fem nøglekort og trumfdamen. Tæl tretten stik før storeslem.",
+      "Makker stoppede ud fra det lave antal. Med det høje antal, seks trumfer, damen og vores kontroller melder vi her lilleslem efter aftale.",
+      "Kontrol, ikke længde"
+    ],
+    "attention": "Med majorfit kan 4♣ eller 4♦ vise kontrol. Efter overføring til minor er fire i farven en naturlig sleminvit medmindre andet er aftalt. Kun de to første trin bytter plads."
+  },
+  "no": {
+    "strings": [
+      "Nøkkelkort",
+      "Svar",
+      "Eksempler",
+      "Videre meldinger",
+      "Trumfdamen",
+      "Uten",
+      "Med",
+      "Med avtalt minorfarge, utgangskrav og sleminteresse spør vi etter nøkkelkort med fire i minorfargen. Minorwood må være avtalt. Her passer motparten.",
+      "Etter 4NT kan svaret passere utgang. Vi teller de fire essene og trumfkongen. Svarene er konvensjonelle trinn. Egne kort og meldingsforløpet avklarer de to første trinnene.",
+      "Spør etter trumfdamen med billigste trinn i tabellen. Spørrerens 4NT foreslår sluttkontrakt.",
+      "Vis den billigste sidekongen under lilleslem. Kan ingen vises, melder vi seks i minorfargen. Uten sidekonge svarer vi 4NT hvis mulig.",
+      "To nøkkelkort mangler. Vi stopper i utgang.",
+      "Vi har alle fem nøkkelkort og trumfdamen. Tell tretten stikk før storeslem.",
+      "Makker stoppet ut fra det laveste antallet. Med det høyeste antallet, seks trumf, damen og kontrollene våre melder vi her lilleslem etter avtale.",
+      "Kontroll, ikke lengde"
+    ],
+    "attention": "Med majortilpasning kan 4♣ eller 4♦ vise kontroll. Etter overføring til minor er fire i fargen en naturlig sleminvitt hvis ikke annet er avtalt. Bare de to første trinnene bytter plass."
+  },
+  "fi": {
+    "strings": [
+      "Avainkortit",
+      "Vastaukset",
+      "Esimerkit",
+      "Jatkotarjoukset",
+      "Valttirouva",
+      "Ei",
+      "Kyllä",
+      "Kun alavärivaltti on sovittu, tarjoussarja vaatii täyspeliin ja slammi kiinnostaa, kysymme avainkortteja tarjoamalla neljä sovittua alaväriä. Minorwoodista on sovittava etukäteen. Tässä vastustajat passaavat.",
+      "Vastaus 4NT-kyselyyn voi ylittää täyspelin. Laskemme neljä ässää ja valttikuninkaan. Vastaukset ovat keinotekoisia portaita. Omat kortit ja tarjoussarja selventävät kahden ensimmäisen merkityksen.",
+      "Kysymme valttirouvaa taulukon halvimmalla askeleella. Kysyjän 4NT ehdottaa loppusitoumusta.",
+      "Näytämme halvimman sivukuninkaan alle pikkuslammin. Ellei se onnistu, tarjoamme kuusi alaväriä. Ilman sivukuningasta vastaamme 4NT, jos mahdollista.",
+      "Kaksi avainkorttia puuttuu. Pysähdymme täyspeliin.",
+      "Meillä on kaikki viisi avainkorttia ja valttirouva. Laske kolmetoista tikkiä ennen isoslammin tarjoamista.",
+      "Partneri pysähtyi olettaen pienemmän määrän. Suurempi määrä, kuusi valttia, rouva ja kontrollimme oikeuttavat tässä sopimuksemme mukaan pikkuslammiin.",
+      "Kontrolli, ei pituutta"
+    ],
+    "attention": "Ylävärifitissä 4♣ tai 4♦ voi näyttää kontrollin. Alavärisiirron jälkeen neljä kyseistä väriä on luonnollinen slammivihje, ellei muuta sovita. Vain kaksi ensimmäistä porrasta vaihtavat paikkaa."
+  },
+  "pl": {
+    "strings": [
+      "Wartości",
+      "Odpowiedzi",
+      "Przykłady",
+      "Dalsza licytacja",
+      "Dama atu",
+      "Bez",
+      "Z",
+      "Po uzgodnieniu koloru młodszego w licytacji forsującej do końcówki, z aspiracjami szlemikowymi pytamy o wartości odzywką cztery w ten kolor. Minorwood wymaga uzgodnienia. Tutaj przeciwnicy pasują.",
+      "Po 4BA odpowiedź może przekroczyć końcówkę. Liczymy cztery asy i króla atu. Odpowiedzi są umownymi szczeblami. Własne karty i przebieg licytacji wyjaśniają dwa pierwsze szczeble.",
+      "O damę atu pytamy najniższą odzywką wskazaną w tabeli. 4BA pytającego proponuje kontrakt końcowy.",
+      "Pokazujemy najtańszego bocznego króla poniżej szlemika. Jeśli to niemożliwe, licytujemy sześć w kolor uzgodniony. Bez bocznego króla odpowiadamy 4BA, jeśli można.",
+      "Brakuje dwóch wartości. Zatrzymujemy się w końcówce.",
+      "Mamy pięć wartości i damę atu. Przed zgłoszeniem szlema liczymy trzynaście lew.",
+      "Partner zatrzymał się, zakładając mniejszą liczbę wartości. Przy większej liczbie, sześciu atutach, damie i naszych kontrolach zgodnie z ustaleniami licytujemy tu szlemika.",
+      "Kontrola, a nie długość"
+    ],
+    "attention": "Po uzgodnieniu koloru starszego 4♣ lub 4♦ może pokazywać kontrolę. Po transferze na kolor młodszy cztery w ten kolor to naturalna próba szlemikowa, o ile nie uzgodniono inaczej. Zamieniają się tylko dwa pierwsze szczeble."
+  },
+  "cs": {
+    "strings": [
+      "Klíčové karty",
+      "Odpovědi",
+      "Příklady",
+      "Pokračování",
+      "Trumfová dáma",
+      "Bez",
+      "S",
+      "S dohodnutou levnou barvou v dražbě forsující do hry a se zájmem o slem se čtyřmi v této barvě ptáme na klíčové karty. Minorwood vyžaduje dohodu. Zde soupeři pasují.",
+      "Odpověď na 4NT může překročit celoherní závazek. Počítáme čtyři esa a trumfového krále. Odpovídáme konvenčně po stupních. První dva stupně upřesní vlastní karty a průběh dražby.",
+      "Na trumfovou dámu se ptáme nejlevnější hláškou podle tabulky. 4NT tazatele navrhují konečný závazek.",
+      "Ukážeme nejlevnějšího bočního krále pod malým slemem. Nelze-li jej ukázat, dražíme šest v levné barvě. Bez bočního krále odpovíme pokud možno 4NT.",
+      "Chybějí dvě klíčové karty. Končíme na celé hře.",
+      "Máme všech pět klíčových karet a trumfovou dámu. Před velkým slemem napočítáme třináct zdvihů.",
+      "Partner skončil s předpokladem nižšího počtu. S vyšším počtem, šesti trumfy, dámou a našimi kontrolami zde podle dohody dražíme malý slem.",
+      "Kontrola, nikoli délka"
+    ],
+    "attention": "Po shodě v drahé barvě může 4♣ nebo 4♦ ukázat kontrolu. Po transferu do levné barvy jsou čtyři v této barvě přirozenou výzvou ke slemu, není-li dohodnuto jinak. Mění se jen první dva stupně."
+  },
+  "hu": {
+    "strings": [
+      "Kulcslapok",
+      "Válaszok",
+      "Példák",
+      "Folytatás",
+      "Adudáma",
+      "Nincs",
+      "Van",
+      "Egyeztetett minor színnel, gémerős licitmenetben, szlemérdekeltséggel a minor négyes szintű bemondásával kérdezünk a kulcslapokra. A Minorwood előzetes megállapodást igényel. Itt az ellenfelek passzolnak.",
+      "A 4NT-re adott válasz túllépheti a gémet. A négy ászt és az adukirályt számoljuk. A válaszok mesterséges lépcsők. Az első kettőt a saját lapunk és a licitmenet pontosítja.",
+      "Az adudámát a táblázat szerinti legolcsóbb licittel kérdezzük. A kérdező 4NT licitje végső felvételt javasol.",
+      "A kisszlem alatt bemondható legolcsóbb külső királyt mutatjuk. Ha ez nem lehetséges, hatot mondunk a minorban. Külső király nélkül lehetőleg 4NT-t válaszolunk.",
+      "Két kulcslap hiányzik. Megállunk gémben.",
+      "Mind az öt kulcslap és az adudáma megvan. Nagyszlem előtt számoljunk össze tizenhárom ütést.",
+      "Partnerünk a kisebb számot feltételezve leállt. A nagyobb szám, hat adu, a dáma és kontrolljaink alapján itt megállapodás szerint kisszlemet mondunk.",
+      "Kontroll, nem hosszúság"
+    ],
+    "attention": "Major fit esetén a 4♣ vagy 4♦ kontrollt mutathat. Minor transzfer után a négy minor külön megállapodás nélkül természetes szleminvit. Csak az első két lépcső cserél helyet."
+  },
+  "is": {
+    "strings": [
+      "Lykilspil",
+      "Svör",
+      "Dæmi",
+      "Framhald",
+      "Trompdrottning",
+      "Án",
+      "Með",
+      "Þegar láglitur er samþykktur sem tromp, krafa er í geim og áhugi á slemmu spyrjum við um lykilspil með fjórum í litnum. Semja þarf um Minorwood fyrirfram. Hér passa andstæðingarnir.",
+      "Svar við 4G getur farið upp fyrir geim. Við teljum ásana fjóra og trompkónginn. Svörin eru kerfisbundin þrep. Eigin spil og sagnferill skýra fyrstu tvö þrepin.",
+      "Við spyrjum um trompdrottninguna með lægstu sögn samkvæmt töflunni. 4G frá spyrjanda er tillaga að lokasamningi.",
+      "Sýnum ódýrasta hliðarkónginn undir lítilli slemmu. Ef það er ómögulegt segjum við sex í láglitnum. Án hliðarkóngs svörum við 4G ef hægt er.",
+      "Tvö lykilspil vantar. Við stoppum í geimi.",
+      "Við höfum öll fimm lykilspilin og trompdrottninguna. Teljum þrettán slagi áður en við segjum alslemmu.",
+      "Félagi stoppaði miðað við lægri töluna. Með hærri töluna, sex tromp, drottninguna og fyrirstöður okkar segjum við hér litla slemmu samkvæmt samkomulagi.",
+      "Fyrirstaða, ekki lengd"
+    ],
+    "attention": "Með hálit sem tromp geta 4♣ eða 4♦ sýnt fyrirstöðu. Eftir yfirfærslu í láglit eru fjórir í litnum eðlileg slemmuáskorun nema annað sé ákveðið. Aðeins fyrstu tvö þrepin víxlast."
+  },
+  "zh": {
+    "strings": [
+      "关键张",
+      "答叫",
+      "例题",
+      "后续叫牌",
+      "将牌Q",
+      "无",
+      "有",
+      "已确定低花配合并逼叫到局，且有满贯意向时，叫四阶约定低花询问关键张。双方须事先约定使用 Minorwood。本课中对手均不叫。",
+      "用4NT问叫，答叫可能超过成局定约。四张A和将牌K共五张关键张。答叫按级数约定，不表示所叫花色。结合自己的牌和叫牌过程判断前两级的实际张数。",
+      "按下表用最经济的叫品询问将牌Q。问叫方再叫4NT是建议以此为最终定约。",
+      "有将牌Q时，在小满贯以下叫出最经济的边花K。无法显示时叫六阶约定低花。没有边花K时，若还能叫4NT，就答4NT。",
+      "缺两张关键张，止叫于局。",
+      "五张关键张和将牌Q都齐了。叫大满贯前还要数出十三墩赢墩。",
+      "同伴按较少的张数止叫。我们实际持较多关键张，还有六张将牌、将牌Q和足够的控制，按约定在此叫小满贯。",
+      "显示控制，不表示长度"
+    ],
+    "attention": "高花有配合时，4♣或4♦可能显示控制。低花转移叫后，除非另有约定，四阶低花是自然的满贯邀叫。两种版本只有前两级互换。"
+  },
+  "ja": {
+    "strings": [
+      "キーカード",
+      "応答",
+      "例題",
+      "その後のビッド",
+      "切り札のQ",
+      "なし",
+      "あり",
+      "マイナーのフィットが決まり、ゲームフォーシングでスラムを探るとき、合意したマイナーを4の代でビッドしてキーカードを尋ねます。Minorwood は事前の合意が必要です。ここでは相手はすべてパスします。",
+      "4NTで尋ねると応答がゲームを越えることがあります。4枚のAと切り札のKを数えます。応答は人工的なステップで、最初の2段階の枚数は自分の手とビッドの経過から判断します。",
+      "下表の最も低いビッドで切り札のQを尋ねます。質問者の4NTは最終コントラクトの提案です。",
+      "スモールスラムより低く示せる最も安いサイドのKを示します。示せなければ合意したマイナーの6をビッドします。サイドにKがなければ可能な限り4NTで答えます。",
+      "キーカードが2枚足りないのでゲームで止めます。",
+      "キーカード5枚と切り札のQがそろっています。グランドスラムをビッドする前に13トリックを確認します。",
+      "パートナーは少ない方の枚数を想定して止めました。実際は多い方で、切り札6枚とQがあり、コントロールも十分なので、ここでは合意に従いスモールスラムをビッドします。",
+      "長さではなくコントロール"
+    ],
+    "attention": "メジャーフィットでは4♣や4♦がコントロールを示すことがあります。マイナーへのトランスファー後の4の代のマイナーは別の合意がなければ自然なスラムへの誘いです。入れ替わるのは最初の2段階だけです。"
+  },
+  "he": {
+    "strings": [
+      "קלפי מפתח",
+      "תשובות",
+      "דוגמאות",
+      "המשך ההכרזה",
+      "מלכת השליט",
+      "בלי",
+      "עם",
+      "אחרי שמצאנו התאמה במיינור בהכרזה מחייבת למשחק מלא ויש עניין בסלם, מכריזים ארבע במיינור המוסכם כדי לשאול על קלפי מפתח. יש להסכים מראש על Minorwood. כאן היריבים מכריזים פס.",
+      "התשובה לשאלה באמצעות 4NT עלולה לעבור את המשחק המלא. סופרים ארבעה אסים ואת מלך השליט. התשובות ניתנות במדרגות מלאכותיות. היד שלנו ומהלך ההכרזה מבהירים את שתי המדרגות הראשונות.",
+      "שואלים על מלכת השליט בהכרזה הזולה ביותר לפי הטבלה. הכרזת 4NT של השואל מציעה חוזה סופי.",
+      "מראים את המלך הצדדי הזול ביותר מתחת לסלם קטן. אם אי אפשר להראות אותו מכריזים שש במיינור. בלי מלך צדדי עונים 4NT אם אפשר.",
+      "חסרים שני קלפי מפתח. עוצרים במשחק מלא.",
+      "יש לנו חמישה קלפי מפתח ומלכת השליט. לפני הכרזת סלם גדול סופרים שלוש עשרה לקיחות.",
+      "השותף עצר בהנחה שיש לנו המספר הנמוך. עם המספר הגבוה, שישה שליטים, המלכה והשליטות שלנו, ההסכם מאפשר כאן להכריז סלם קטן.",
+      "שליטה ולא אורך"
+    ],
+    "attention": "עם התאמה במייג׳ור, 4♣ או 4♦ עשויים להראות שליטה. אחרי טרנספר למיינור, ארבע במיינור היא הזמנה טבעית לסלם אלא אם סוכם אחרת. רק שתי המדרגות הראשונות מתחלפות."
+  },
+  "hi": {
+    "strings": [
+      "मुख्य पत्ते",
+      "उत्तर",
+      "उदाहरण",
+      "आगे की बोली",
+      "तुरुप की बेगम",
+      "बिना",
+      "सहित",
+      "जब माइनर में फिट तय हो, गेम तक बोली लगाना अनिवार्य हो और स्लैम की संभावना हो, तो उसी माइनर में चार बोलकर मुख्य पत्ते पूछते हैं। Minorwood पर पहले सहमति ज़रूरी है। यहाँ विरोधी पास करते हैं।",
+      "4NT पूछने पर उत्तर गेम से ऊपर जा सकता है। चार इक्के और तुरुप का बादशाह गिनें। उत्तर तय क्रम में सांकेतिक हैं। पहले दो उत्तरों का सही अर्थ अपने पत्तों और पिछली बोलियों से निकालें।",
+      "नीचे दी गई सबसे सस्ती बोली से तुरुप की बेगम पूछें। पूछने वाले की 4NT अंतिम अनुबंध का प्रस्ताव है।",
+      "छोटे स्लैम से नीचे सबसे सस्ती बोली से दूसरे रंग का बादशाह दिखाएँ। दिखाना संभव न हो तो माइनर में छह बोलें। किसी अन्य रंग में बादशाह न हो तो संभव होने पर 4NT कहें।",
+      "दो मुख्य पत्ते कम हैं। गेम पर रुकें।",
+      "पाँचों मुख्य पत्ते और तुरुप की बेगम हैं। ग्रैंड स्लैम से पहले तेरह हाथ जीतना सुनिश्चित करें।",
+      "साथी कम संख्या मानकर रुका। अधिक संख्या, छह तुरुप, बेगम और हमारे नियंत्रण के आधार पर यहाँ सहमति के अनुसार छोटा स्लैम बोलें।",
+      "नियंत्रण, लंबाई नहीं"
+    ],
+    "attention": "मेजर में फिट हो तो 4♣ या 4♦ नियंत्रण दिखा सकता है। माइनर ट्रांसफ़र के बाद अलग सहमति न हो तो उसी माइनर में चार स्लैम का स्वाभाविक निमंत्रण है। केवल पहले दो उत्तर आपस में बदलते हैं।"
+  },
+  "ru": {
+    "strings": [
+      "Ключевые карты",
+      "Ответы",
+      "Примеры",
+      "Продолжения",
+      "Козырная дама",
+      "Без",
+      "С",
+      "Если минор согласован, торговля форсирует до гейма и есть интерес к шлему, заявкой четыре в согласованном миноре спрашиваем о ключевых картах. О Minorwood нужно договориться заранее. Здесь оппоненты пасуют.",
+      "Ответ на 4БК может оказаться выше гейма. Считаем четыре туза и козырного короля. Ответы даём условными ступенями. Свои карты и ход торговли помогают уточнить первые две ступени.",
+      "О козырной даме спрашиваем ближайшей заявкой по таблице. Заявка 4БК от спрашивающего предлагает окончательный контракт.",
+      "Показываем самого дешёвого бокового короля ниже малого шлема. Если показать его нельзя, назначаем шесть в миноре. Без боковых королей по возможности отвечаем 4БК.",
+      "Не хватает двух ключевых карт. Останавливаемся в гейме.",
+      "Есть все пять ключевых карт и козырная дама. Перед назначением большого шлема насчитаем тринадцать взяток.",
+      "Партнёр остановился, рассчитывая на меньшее число. Со старшим вариантом ответа, шестью козырями, дамой и нашими контролями по договорённости назначаем здесь малый шлем.",
+      "Контроль, а не длина"
+    ],
+    "attention": "При фите в мажоре 4♣ или 4♦ может показать контроль. После трансфера в минор четыре в этом миноре без иной договорённости означает натуральное приглашение к шлему. Меняются местами только первые две ступени."
+  },
+  "id": {
+    "strings": [
+      "Kartu kunci",
+      "Jawaban",
+      "Contoh",
+      "Lanjutan",
+      "Ratu truf",
+      "Tanpa",
+      "Dengan",
+      "Setelah sepakat pada warna minor dalam penawaran yang memaksa hingga game dan berminat mencari slam, kita menawar empat dalam minor itu untuk menanyakan kartu kunci. Minorwood harus disepakati dahulu. Di sini lawan selalu pas.",
+      "Jawaban atas 4NT bisa melewati game. Hitung empat as dan raja truf. Jawaban mengikuti langkah konvensional. Kartu sendiri dan riwayat penawaran memperjelas dua langkah pertama.",
+      "Tanyakan ratu truf dengan tawaran termurah sesuai tabel. Tawaran 4NT dari penanya mengusulkan kontrak akhir.",
+      "Tunjukkan raja samping termurah di bawah slam kecil. Jika tidak bisa ditunjukkan, tawar enam dalam minor. Tanpa raja samping, jawab 4NT bila masih tersedia.",
+      "Kurang dua kartu kunci. Berhenti di game.",
+      "Kelima kartu kunci dan ratu truf sudah lengkap. Hitung tiga belas trik sebelum menawar grand slam.",
+      "Pasangan berhenti dengan asumsi jumlah yang lebih kecil. Dengan jumlah yang lebih besar, enam truf, ratu dan kontrol kita, sesuai kesepakatan kita menawar slam kecil di sini.",
+      "Kontrol, bukan panjang warna"
+    ],
+    "attention": "Dengan fit mayor, 4♣ atau 4♦ bisa menunjukkan kontrol. Setelah transfer ke minor, empat dalam minor itu adalah ajakan slam alami kecuali disepakati lain. Hanya dua langkah pertama yang bertukar."
+  },
+  "ar": {
+    "strings": [
+      "الأوراق المفتاحية",
+      "الردود",
+      "أمثلة",
+      "متابعة المزايدة",
+      "ملكة الحكم",
+      "بدون",
+      "مع",
+      "بعد الاتفاق على لون صغير في مزايدة ملزمة ببلوغ الشوط، ومع وجود طموح للسْلام، نطلب عدد الأوراق المفتاحية بالمزايدة بأربعة في اللون المتفق عليه. يلزم اتفاق مسبق على Minorwood. هنا يمرر الخصمان دائماً.",
+      "قد يتجاوز الرد على 4NT مستوى الشوط. نحسب الآسات الأربعة وملك الحكم. الردود درجات اصطلاحية ونحدد المقصود بأول درجتين من أوراقنا والمزايدة السابقة.",
+      "نسأل عن ملكة الحكم بأقل مزايدة وفق الجدول. إذا أعلن السائل 4NT فهو يقترح عقداً نهائياً.",
+      "نظهر أرخص ملك جانبي دون مستوى السلام الصغير. إذا تعذر إظهاره نعلن ستة في اللون الصغير. إذا لم يكن لدينا ملك جانبي نرد بإعلان 4NT متى أمكن.",
+      "تنقصنا ورقتان مفتاحيتان. نتوقف عند الشوط.",
+      "لدينا الأوراق المفتاحية الخمس وملكة الحكم. نعد ثلاث عشرة لمّة قبل إعلان السلام الكبير.",
+      "توقف الشريك بافتراض العدد الأقل. مع العدد الأكبر وست أوراق حكم والملكة والتحكمات التي نملكها نعلن هنا السلام الصغير حسب الاتفاق.",
+      "تحكم لا يدل على الطول"
+    ],
+    "attention": "عند الاتفاق على لون كبير قد يدل 4♣ أو 4♦ على تحكم. بعد التحويل إلى لون صغير تكون المزايدة بأربعة فيه دعوة طبيعية للسلام ما لم نتفق على غير ذلك. يتبدل ترتيب أول درجتين فقط."
+  },
+  "th": {
+    "strings": [
+      "ไพ่สำคัญ",
+      "คำตอบ",
+      "ตัวอย่าง",
+      "การบิดต่อ",
+      "ควีนทรัมป์",
+      "ไม่มี",
+      "มี",
+      "เมื่อตกลงให้ดอกไมเนอร์เป็นทรัมป์แล้ว การบิดบังคับถึงเกมและสนใจสแลม ให้บิดสี่ในดอกนั้นเพื่อถามจำนวนไพ่สำคัญ ต้องตกลงใช้ Minorwood ล่วงหน้า ในบทนี้ฝ่ายตรงข้ามผ่านตลอด",
+      "คำตอบหลังถามด้วย 4NT อาจสูงเกินเกม นับเอซทั้งสี่ใบและคิงทรัมป์ ตอบเป็นขั้นตามข้อตกลง ใช้ไพ่ในมือและลำดับการบิดแยกความหมายของสองขั้นแรก",
+      "ถามควีนทรัมป์ด้วยบิดต่ำสุดตามตาราง ถ้าผู้ถามบิด 4NT เป็นการเสนอให้เล่นสัญญานี้",
+      "แสดงคิงดอกข้างที่บิดได้ต่ำสุดใต้ระดับสมอลสแลม ถ้าแสดงไม่ได้ให้บิดหกในดอกไมเนอร์ ถ้าไม่มีคิงดอกข้างให้ตอบ 4NT หากยังบิดได้",
+      "ขาดไพ่สำคัญสองใบ หยุดที่เกม",
+      "มีไพ่สำคัญครบห้าใบและควีนทรัมป์ นับให้ได้สิบสามทริกก่อนบิดแกรนด์สแลม",
+      "คู่หยุดเพราะคิดว่าเรามีจำนวนน้อย แต่เรามีจำนวนมาก พร้อมทรัมป์หกใบ ควีน และไพ่คอนโทรล จึงบิดสมอลสแลมตามข้อตกลงในมือนี้",
+      "แสดงคอนโทรล ไม่บอกความยาว"
+    ],
+    "attention": "เมื่อฟิตดอกเมเจอร์ 4♣ หรือ 4♦ อาจแสดงคอนโทรล หลังทรานสเฟอร์ไปไมเนอร์ การบิดสี่ในดอกนั้นเป็นการชวนสแลมตามธรรมชาติ เว้นแต่ตกลงเป็นอย่างอื่น สลับกันเฉพาะสองขั้นแรก"
+  },
+  "ko": {
+    "strings": [
+      "키 카드",
+      "응답",
+      "예제",
+      "후속 비드",
+      "트럼프 퀸",
+      "없음",
+      "있음",
+      "게임 포싱 경매에서 마이너 핏을 확인하고 슬램에 관심이 있으면 합의한 마이너를 4레벨로 비드해 키 카드 수를 묻습니다. Minorwood는 사전 합의가 필요합니다. 여기서는 상대가 모두 패스합니다.",
+      "4NT로 물으면 응답이 게임을 넘어갈 수 있습니다. 에이스 네 장과 트럼프 킹을 셉니다. 응답은 인위적인 단계로 하며 처음 두 단계의 실제 수는 자기 패와 경매로 판단합니다.",
+      "아래 표에서 가장 낮은 비드로 트럼프 퀸을 묻습니다. 질문자의 4NT는 최종 계약 제안입니다.",
+      "스몰 슬램 아래에서 가장 낮게 보여 줄 수 있는 사이드 킹을 알립니다. 보여 줄 수 없으면 마이너 6을 비드합니다. 사이드 킹이 없으면 가능할 때 4NT로 답합니다.",
+      "키 카드가 두 장 부족하므로 게임에서 멈춥니다.",
+      "키 카드 다섯 장과 트럼프 퀸이 모두 있습니다. 그랜드 슬램을 비드하기 전에 열세 트릭을 확인합니다.",
+      "파트너는 적은 수로 보고 멈췄습니다. 실제로는 많은 수이고 트럼프 여섯 장과 퀸, 충분한 컨트롤이 있어 여기서는 합의에 따라 스몰 슬램을 비드합니다.",
+      "길이가 아닌 컨트롤"
+    ],
+    "attention": "메이저 핏에서는 4♣나 4♦가 컨트롤을 나타낼 수 있습니다. 마이너 트랜스퍼 뒤의 4레벨 마이너는 별도 합의가 없으면 자연스러운 슬램 초대입니다. 처음 두 단계만 순서가 바뀝니다."
+  }
+}
